@@ -4,6 +4,7 @@
   "doi:10.1002/adma.74598",
   "doi:10.1002/advs.78535",
   "doi:10.1002/agg2.70509",
+  "doi:10.1002/ajb2.70299",
   "doi:10.1002/andp.70313",
   "doi:10.1002/anie.6798392",
   "doi:10.1002/ardp.70320",
@@ -910,6 +911,7 @@
   "doi:10.1093/ee/nvag125",
   "doi:10.1093/etojnl/vgag164",
   "doi:10.1093/etojnl/vgag190",
+  "doi:10.1093/etojnl/vgag228",
   "doi:10.1093/etojnl/vgag248",
   "doi:10.1093/etojnl/vgag262",
   "doi:10.1093/eurpub/ckag169.1748",
@@ -1079,6 +1081,7 @@
   "doi:10.1111/mec.70685",
   "doi:10.1111/mec.70705",
   "doi:10.1111/nph.71553",
+  "doi:10.1111/pai.70593",
   "doi:10.1111/pde.70429",
   "doi:10.1111/phen.70073",
   "doi:10.1111/plb.70277",
@@ -2083,6 +2086,7 @@
   "t:bee visitation to three clover species trifolium spp and common selfheal prunella vulgaris and establishment of these floral resources in turf",
   "t:bee yond standard maintenance 200 microgram honeybee venom immunotherapy in a high risk beekeeper",
   "t:beecf artificial bee colony based counterfactual explanations for healthcare recommendation systems",
+  "t:beehaveecoguts a new module for mechanistic predictions of lethal effects in honey bee colonies",
   "t:beehive based on natural plant and animal raw materials",
   "t:beehive derived products for wound management with a focus on diabetic wounds mechanistic insights advanced delivery strategies and translational evidence",
   "t:beekeeping in the sierra nevada de santa marta colombia entanglements transformations and more than human becoming with",
@@ -2746,6 +2750,7 @@
   "t:impact of stingless bee honey on excessive weight gain hyperglycemia and male fertility impairment in an obese diabetic rat model",
   "t:impact of the perform achieve and trade scheme on decarbonizing indian industrial production a psm did approach",
   "t:implementing honey bee surveillance for the detection of avocado sunblotch disease in california",
+  "t:importance of native specialist squash bees over non native super generalist honey bees as pollinators of cultivated squash and wild gourd",
   "t:improving the utilization rate of renewable energy in food industrial parks with electric heavy duty trucks a novel pricing theory and energy consumption quota driven electricity dispatch allocation mechanism",
   "t:in depth biological activities chemical profiling by lc ms ms of mersin t rkiye bee products pollen honey propolis royal jelly and bee bread",
   "t:in hospital sting challenge during venom immunotherapy has a high negative predictive value for subsequent sting reactions",
@@ -3300,6 +3305,7 @@
   "t:selection signatures in apis mellifera jemenitica suggest candidate genes potentially involved in energy metabolism proteostasis reproduction and cellular regulation",
   "t:self incompatibility of u s great basin sphaeralcea malvaceae and regional prevalence pollination efficacy and floral infidelity of their oligolectic diadasia bees",
   "t:self tuning hybrid bee evolution optimizer for mobile robot path planning in cluttered environments",
+  "t:sensitization profiles and risk factors in children with hymenoptera venom allergy",
   "t:sensory variability in propolis from the mexican comarca lagunera a multivariate analysis",
   "t:serial batching scheduling in a fuzzy manufacturing system using a hybrid particle swarm optimization algorithm",
   "t:serum biomarkers in hymenoptera venom allergic patients treated with an accelerated venom immunotherapy induction protocol",
@@ -3617,110 +3623,6 @@
   "t:zootherapeutic use of animals by the hrangkhol tribe of northeast india"
  ],
  "arquivo": [
-  {
-   "key": "doi:10.3897/bdj.14.e198070",
-   "titulo": "A survey of bees (Hymenoptera, Apoidea) in the Bear River Mountains in northern Utah",
-   "autores": "Lindsie M. McCabe, Byron Love, Jonathan Berenguer Uhuad Koch, Skyler J. Burrows, Kelsey K. Graham, Diana Cox-Foster",
-   "revista": "Biodiversity Data Journal",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Bees provide critical pollination services to a diversity of flowering plants, facilitating the function of terrestrial ecosystems and global food production. Here, we present a checklist of bee species collected in conjunction with a larger systematic study in the Bear River Mountains of northern Utah, United States, over the course of three consecutive summers (2020-2022). The survey was conducted on public lands managed by the United States Forest Service. We collected 8,500 bee specimens using pan traps, hand nets and trap nests, representing at least 199 bee species belonging to 33…",
-   "url": "https://doi.org/10.3897/bdj.14.e198070",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Filogenia, sistemática e biogeografia",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Solitárias"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "América do Norte"
-    ]
-   },
-   "issn": [
-    "1314-2828",
-    "1314-2836",
-    "1314-2828"
-   ],
-   "temas": [
-    "Filogenia, sistemática e biogeografia",
-    "Ninhos-isca e abelhas solitárias",
-    "Diversidade, amostragem e conservação",
-    "Polinização e agroecossistemas"
-   ]
-  },
-  {
-   "key": "doi:10.5852/ejt.2026.1092.3323",
-   "titulo": "Key to long horn bee species of the tribe Eucerini (Hymenoptera, Apoidea, Apidae) occurring in Europe",
-   "autores": "ACHIK DORCHIN, Blandine Rigaut, Denis Michez",
-   "revista": "European Journal of Taxonomy",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Europe hosts some 2180 wild bee species, representing ca 10% of the world bee diversity. The long horn bee tribe Eucerini (Hymenoptera, Apidae) is one of the most charismatic groups in this region, and is particularly diverse in the southern, Euro-Mediterranean region. While identification of most species is difficult, a comprehensive identification tool has largely been missing, but is essential for current monitoring programs. This work presents the first modern comprehensive key to species of the tribe Eucerini in Europe. Keys are provided separately for females and males, including 89 out…",
-   "url": "https://doi.org/10.5852/ejt.2026.1092.3323",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Diversidade, amostragem e conservação",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Europa"
-    ]
-   },
-   "issn": [
-    "2118-9773",
-    "2118-9773"
-   ],
-   "temas": [
-    "Diversidade, amostragem e conservação"
-   ]
-  },
-  {
-   "key": "doi:10.5252/zoosystema2026v48a21",
-   "titulo": "Neither lost nor quite forgotten: tracing 19th and early 20th century bee types in the collections of Oxford and Paris (Hymenoptera, Apoidea)",
-   "autores": "Thomas James Wood",
-   "revista": "Zoosystema",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Ni perdus ni tout à fait oubliés: à la recherche des types d'abeilles du XIXe et du début du XXe siècle dans les collections d'Oxford et de Paris (Hymenoptera, Apoidea). Les collections historiques sont un aspect indispensable de l'étude de la biodiversité, mais les types dispersés, perdus ou mal interprétés rendent cette étude difficile. Les efforts déployés pour retrouver des types méconnus d'abeilles décrites par des auteurs français, principalement dans les muséums d'Oxford et de Paris, sont ici présentés. Des lectotypes sont désignés pour les taxons suivants: Anthophora aerizusa Vachal,…",
-   "url": "https://doi.org/10.5252/zoosystema2026v48a21",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Solitárias"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "1280-9551",
-    "1638-9387",
-    "1280-9551"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
   {
    "key": "doi:10.22194/jgias/27.1943",
    "titulo": "Diversity of Stingless Bees in the Wasur National Park Area, Yanggandur Village, Merauke Regency, South Papua Province",
@@ -5402,107 +5304,6 @@
    ]
   },
   {
-   "key": "doi:10.1007/s11829-026-10277-y",
-   "titulo": "Electrophysiological responses of bumble bee pollinators to floral scents of oil pumpkin",
-   "autores": "Monica Barman, Roman Fuchs, Raimund Tenhaken, Stefan Dötterl",
-   "revista": "Arthropod-Plant Interactions",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Abstract Bumble bees are important pollinators of wild and crop plants, among them the Styrian oil pumpkin ( Cucurbita pepo subsp. pepo var. styriaca Greb.). The flowers of this economically important crop species release strong scents, dominated by 1,4-dimethoxybenzene, which are believed to be involved in the attraction of the bumble bees to the flowers. To determine the volatiles that elicit physiological responses in the antennae of Bombus terrestris , the most important bumble bee pollinator species of Styrian oil pumpkin in Europe, we performed gas chromatography-electroantennographic…",
-   "url": "https://doi.org/10.1007/s11829-026-10277-y",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Mamangavas (Bombini)"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Europa"
-    ]
-   },
-   "issn": [
-    "1872-8847",
-    "1872-8855",
-    "1872-8847"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1088/2631-8695/aea802",
-   "titulo": "Hierarchy-guided hybridisation of grey wolf and artificial bee colony optimisers for demand-side load shifting: certified optimality gaps and the consumer-flexibility requirement",
-   "autores": "Ravindra Kumar Yadav, Bhuvnesh Khokhar, Shubham Tiwari, Vikas Singh Bhadoria, Amit Agrawal, Georgios P. Fotis",
-   "revista": "Engineering Research Express",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Abstract Load shifting is the most widely adopted demand-side management technique for relieving utility peak load in smart grids, and hybrid metaheuristics are routinely proposed for the underlying scheduling problem. This paper studies that problem on a residential test system of 2604 shiftable appliances across 14 types under time-of-use pricing. The baseline appliance schedule of the standard test system is reconstructed by a documented rule and released with the complete code, data and random seeds, making the instance fully reproducible. A convex continuous relaxation of the schedule…",
-   "url": "https://doi.org/10.1088/2631-8695/aea802",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "2631-8695",
-    "2631-8695"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1002/jsfa.71079",
-   "titulo": "Flavonol aglycones as chemical markers for pollen quality assessment: a validated HS – US / UHPLC ‐ PDA study with chemometric differentiation of bee‐collected and Pinus pollens",
-   "autores": "Meihua Jiang, Shenggen Wu, Guobin Lin, Weisheng Xu, Honglin Lin",
-   "revista": "Journal of the Science of Food and Agriculture",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Abstract BACKGROUND Pollen represents a pivotal resource at the agriculture–food nexus, valued for its dual functionality as a nutraceutical and food ingredient. However, the lack of standardized quality markers impedes its reliable characterization and broader industrial application. This study aimed to establish a validated analytical framework for the comparative profiling of flavonol aglycones in pollen, addressing the critical need for objective indicators to ensure standardization and traceability within agricultural supply chains. RESULTS Thirty‐one pollen samples, comprising 19…",
-   "url": "https://doi.org/10.1002/jsfa.71079",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Polinização e agroecossistemas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "0022-5142",
-    "1097-0010",
-    "0022-5142"
-   ],
-   "temas": [
-    "Polinização e agroecossistemas"
-   ]
-  },
-  {
    "key": "doi:10.1098/rspb.2026.1217",
    "titulo": "Comparative population genomics reveal stark differences in the genomic structure and drivers of isolation for two sky island bumble bees",
    "autores": "Laura J. Jones, Lauren Catherine Ponisio, Shalene Jha",
@@ -6016,41 +5817,6 @@
    ],
    "temas": [
     "Comunicação, cognição e comportamento"
-   ]
-  },
-  {
-   "key": "doi:10.1007/s00217-026-05297-0",
-   "titulo": "Hybrid grey-box digital twin and the Bees Algorithm optimization for batch chocolate conching: industrial-scale calibration and validation under hold-window robustness",
-   "autores": "Mete Kalyoncu, Ahmet Adsiz, Muhammed Arif Şen, Mehmet Sefa Gümüş, Mert Eren AYĞAHOĞLU, Abdullah Çakan et al.",
-   "revista": "European Food Research and Technology",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "",
-   "url": "https://doi.org/10.1007/s00217-026-05297-0",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "0373-0174",
-    "1438-2377",
-    "1438-2385",
-    "0373-0174"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
    ]
   },
   {
@@ -8654,278 +8420,6 @@
    ]
   },
   {
-   "key": "doi:10.3390/s26185851",
-   "titulo": "Towards Acoustic Bioindicator Integration in AI-Based Wildfire Monitoring: A Systematic Review",
-   "autores": "Saba Mustafa, Mahsa Mohaghegh, Iman Ardekani, Abdolhossein Sarrafzadeh",
-   "revista": "Sensors",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Wildfires are becoming more frequent, severe, and long-lasting, driving rapid growth in sensor-based and artificial intelligence (AI)-enabled systems for early detection and risk assessment. This article presents a systematic literature review, based on 169 studies screened from 7511 records, of wildfire monitoring approaches using satellite and aerial remote sensing, fixed cameras, wireless sensor networks, and Internet of Things (IoT) platforms combined with machine learning (ML) and deep learning (DL) models for ignition detection, fire-weather indices, spread prediction, and burned-area…",
-   "url": "https://doi.org/10.3390/s26185851",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Revisão ou síntese",
-     "Tecnologia e monitoramento"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "1424-8220",
-    "1424-8220"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1111/nph.71553",
-   "titulo": "Exceptional diversification of floral form in a specialized pollination mutualism",
-   "autores": "Jasen W. Liu, Diego Bogarín, Oscar Alejandro Pérez-Escobar, Franco Pupulin, Adam P. Karremans, Zuleika Serracín et al.",
-   "revista": "New Phytologist",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Floral morphology plays a key role in facilitating the mechanical fit between pollinators and plant reproductive organs, allowing for successful reproduction. In this study, we test how independent origins of pollination by scent-collecting male euglossine bees ('perfume flowers') have influenced the evolutionary dynamics of floral shape across the diverse neotropical Cymbidieae orchid radiation. We characterized morphological variation across 178 species (c. 5% of total diversity) spanning 86 genera (c. 54%) and 8 subtribes (100%) to provide the first quantitative description of morphospace…",
-   "url": "https://doi.org/10.1111/nph.71553",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Neotrópico (fora do Brasil)"
-    ]
-   },
-   "issn": [
-    "0028-646X",
-    "1469-8137",
-    "0028-646X"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1080/15594491.2026.2721756",
-   "titulo": "DNA metabarcoding illuminates nestling diet of the at-risk Western Purple Martin ( Progne subis arboricola )",
-   "autores": "Lorelle M. Sherman, Joan C. Hagar, Marie I. Tosa, Jennifer Allen, Taal Levi",
-   "revista": "The Wilson Journal of Ornithology",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "The Western Purple Martin (Progne subis arboricola) is an aerial insectivore of conservation concern throughout the Pacific Northwest in the continental USA. In contrast to the widely studied eastern subspecies (Progne subis subis), there is a paucity of information on Western Purple Martin life history and ecology. Aside from anecdotal observations, there is no information on prey use or diet of the Western Purple Martin. The Purple Martin belongs to a dietary guild—aerial insectivores—in which most member species are experiencing population declines. Knowledge of diet and environmental…",
-   "url": "https://doi.org/10.1080/15594491.2026.2721756",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Genética e molecular"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "1559-4491",
-    "1938-5447",
-    "1559-4491"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.3390/app16189168",
-   "titulo": "Watermelon Weight Prediction Using Metaheuristic Algorithm-Based Artificial Neural Networks",
-   "autores": "Mehmet Safa Bingöl, Ahmet Kırnap, Şahin Yıldırım",
-   "revista": "Applied Sciences",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Traditional weight measurement methods need cutting or weighing of the fruit, and this is not practical for preharvest evaluation and market transactions. The suggested approach gives a practical solution for farmers and sellers by giving accurate weight predictions using only external characteristics. Modern technologies, especially artificial intelligence, data analytics and machine learning, are making big changes in the agricultural area. One of the machine learning models used in agriculture is Artificial Neural Networks (ANN). ANN became an important tool in analyzing agricultural data,…",
-   "url": "https://doi.org/10.3390/app16189168",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Tecnologia e monitoramento"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "2076-3417",
-    "2076-3417"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1007/s10526-026-10430-9",
-   "titulo": "Efficacy and persistence of entomopathogenic nematodes for biological control of small hive beetle under glasshouse conditions",
-   "autores": "Sitaram Aryal, Alihan Katlav, Clarissa M. House, Robert Neil Spooner-Hart, Michael Duncan, Uffe N. Nielsen et al.",
-   "revista": "BioControl",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Abstract The small hive beetle (SHB) poses a serious threat to honey bees, impacting colony health, honey production and pollination services. Entomopathogenic nematodes (EPNs) may provide effective and lasting SHB biocontrol. We assessed the efficacy in causing mortality and persistence of nine Australian isolates of four EPN species after a single application against three cohorts of SHB wandering larvae sequentially released in natural (not autoclaved) and autoclaved (sterile) soil under glasshouse conditions across 161 days. In natural soil, Heterorhabditis indica Hi.HRN was superior,…",
-   "url": "https://doi.org/10.1007/s10526-026-10430-9",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Polinização e agroecossistemas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Apis (Apini)"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "1386-6141",
-    "1573-8248",
-    "1386-6141"
-   ],
-   "temas": [
-    "Polinização e agroecossistemas"
-   ]
-  },
-  {
-   "key": "doi:10.3390/math14183347",
-   "titulo": "An Application of a Modified Metaheuristic Algorithm for Solving Capacitated Vehicle Routing Problems",
-   "autores": "Syeda Darakhshan Jabeen, Dhirendra Sharma, Sandeep Jagtap",
-   "revista": "Mathematics",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "The vehicle routing problem is one of the most often studied optimization problems. In this study, an improved artificial bee colony (ABC) algorithm is proposed which is structured specifically to address the capacitated vehicle routing problem (CVRP), a significant challenge in combinatorial optimization. The proposed algorithm integrates several novel features to improve its performance on CVRP instances. These include a unique initialization strategy that spreads non-repeated customers during initialization, an innovative dual group strategy in the employed bee phase, and an improved scout…",
-   "url": "https://doi.org/10.3390/math14183347",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "2227-7390",
-    "2227-7390"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.59978/ar04030017",
-   "titulo": "Women’s Aspirations for Income Opportunities in Indonesian Oil Palm Villages",
-   "autores": "Charlotte Reich, Annkathrin Wahbi, Oliver Mußhoff, Selina Bruns",
-   "revista": "Agricultural & Rural Studies",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "The expansion of male-dominated cash crops marginalizes women in the economic value chain, especially in Indonesia’s palm oil industry. However, research on pathways for women’s economic integration remains limited. This study addresses this gap through an exploratory empirical investigation using primary data from 65 women from selected villages in Jambi, a key province for oil palm cultivation in Indonesia. We explore women’s work aspirations in general and specifically with regard to beekeeping, an activity that may represent a complementary livelihood strategy with the potential to…",
-   "url": "https://doi.org/10.59978/ar04030017",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Ásia e Oceania"
-    ]
-   },
-   "issn": [
-    "2959-9784",
-    "2959-9784"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.22401/anjs.29.3.19",
-   "titulo": "ModifyingMeta-Heuristic Algorithm to Identify the Most Important Features for Diagnosis of the Thalassemia Data in Baghdad",
-   "autores": "Fadhaa O. Samee",
-   "revista": "Journal of Al-Nahrain University-Science",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "Machine learning feature selection is crucial for improving classification performance by breaking down high-dimensional data into manageable low-dimensional subsets. AI techniques have significantly improved the diagnosis of hematological illnesses, but little research has explored hybrid machine learning approaches that combine qualitative and quantitative data sources. This study introduces a hybrid feature selection method called ABC-PSO, which combines the strengths of artificial bee colony (ABC) and particle swarm optimization (PSO) algorithms. The method was tested against well-known…",
-   "url": "https://doi.org/10.22401/anjs.29.3.19",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Comunicação, cognição e comportamento",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Tecnologia e monitoramento"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "1814-5922",
-    "2519-0881",
-    "2663-5453",
-    "2663-5461",
-    "1814-5922"
-   ],
-   "temas": [
-    "Comunicação, cognição e comportamento",
-    "Filogenia, sistemática e biogeografia"
-   ]
-  },
-  {
    "key": "doi:10.1007/s10586-026-06628-2",
    "titulo": "Structured migration shuffled frog leaping algorithm: capacity-constrained VM-to-PM load balancing via structured PM-Wise VM migration",
    "autores": "Dorsa Nouri Khajavi, Morteza Khakzar Bafruei, Morteza Rashidi Zeglojeh",
@@ -9431,40 +8925,6 @@
    "issn": [
     "2075-4450",
     "2075-4450"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1007/s40858-026-00851-3",
-   "titulo": "Characterisation of a novel nepovirus associated with Tilia spp. in Great Britain",
-   "autores": "Amy Williams, Emma J. Back, Morgan Wodring, Kinda Alraiss, George Lawrence, Jamie Hewetson et al.",
-   "revista": "Tropical Plant Pathology",
-   "data": "2026-09-15",
-   "ano": 2026,
-   "resumo": "",
-   "url": "https://doi.org/10.1007/s40858-026-00851-3",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Europa"
-    ]
-   },
-   "issn": [
-    "1982-5676",
-    "1983-2052",
-    "1982-5676"
    ],
    "temas": [
     "Outros temas de abelhas"
@@ -59192,10 +58652,170 @@
     ],
     "fonte": "Europe PMC"
    }
+  },
+  {
+   "key": "doi:10.1002/ajb2.70299",
+   "titulo": "Importance of native, specialist squash bees over non-native, super-generalist honey bees as pollinators of cultivated squash and wild gourd",
+   "autores": "Gambel J, Martinez M, Davids J, Eastwood K, Warner J, Hung KJ et al.",
+   "revista": "MED",
+   "data": "2026-12-14",
+   "ano": 2026,
+   "resumo": "PremiseThe western honey bee (Apis mellifera) is a super-generalist in terms of floral visitation, but its performance as a pollinator varies widely among plants. For Cucurbita species (i.e., squash, pumpkins, gourds), some studies reported that non-native honey bees and native, specialist squash bees (Xenoglossa spp.) appear to be similar in terms of pollinator effectiveness; however, these studies included ineffective male squash bees and occurred primarily in agricultural settings where the squash bee's wild Cucurbita host plants are absent.MethodsWe assessed the visitation frequency and…",
+   "url": "https://doi.org/10.1002/ajb2.70299",
+   "citacoes": 0,
+   "fonte": "Europe PMC",
+   "topico": "Forrageamento e recursos florais",
+   "tipo": "novo",
+   "adicionado": "2026-12-15",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "América do Norte"
+    ]
+   },
+   "issn": [
+    "1537-2197",
+    "1537-2197"
+   ],
+   "temas": [
+    "Forrageamento e recursos florais",
+    "Polinização e agroecossistemas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "título+resumo+palavras-chave"
+     ],
+     [
+      "honey bee",
+      "título+resumo+palavras-chave"
+     ],
+     [
+      "Apis mellifera",
+      "resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "Europe PMC"
+   }
+  },
+  {
+   "key": "doi:10.1093/etojnl/vgag228",
+   "titulo": "BEEHAVEecoGUTS-A new module for mechanistic predictions of lethal effects in honey bee colonies",
+   "autores": "Lammers D, Preuss TG, Grimm V, Roeben V",
+   "revista": "MED",
+   "data": "2026-12-01",
+   "ano": 2026,
+   "resumo": "Honey bees are important pollinators of wild and cultivated plants. They are therefore a key species in the environmental risk assessment of plant protection products in the European Union. As empirical assessments of effects on honey bees on field and landscape levels are challenging, mechanistic modeling offers a powerful complement. Such models can predict exposure and effects in the field and are thus increasingly accepted within the regulatory framework. The BEEHAVEecotox model links exposure to colony effects in a mechanistic manner. It uses standard regulatory data to derive…",
+   "url": "https://doi.org/10.1093/etojnl/vgag228",
+   "citacoes": 0,
+   "fonte": "Europe PMC",
+   "topico": "Filogenia, sistemática e biogeografia",
+   "tipo": "novo",
+   "adicionado": "2026-12-15",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Modelagem ou simulação"
+    ],
+    "Região": [
+     "Europa"
+    ]
+   },
+   "issn": [
+    "0730-7268",
+    "1552-8618"
+   ],
+   "temas": [
+    "Filogenia, sistemática e biogeografia",
+    "Polinização e agroecossistemas"
+   ],
+   "completa": false,
+   "tardio": true,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "título+resumo"
+     ],
+     [
+      "honey bee",
+      "título+resumo"
+     ]
+    ],
+    "fonte": "Europe PMC"
+   }
+  },
+  {
+   "key": "doi:10.1111/pai.70593",
+   "titulo": "Sensitization profiles and risk factors in children with hymenoptera venom allergy",
+   "autores": "Gernert S, Avdalas A, Berger M, Bode SFN, Stamos K, Harner S et al.",
+   "revista": "MED",
+   "data": "2026-12-01",
+   "ano": 2026,
+   "resumo": "BackgroundHymenoptera venom allergy is a common cause of anaphylaxis in children. Data on sensitization profiles, their clinical relevance and other risk factors for severe allergic reactions in children are limited. We assessed the diagnostic value of component-resolved diagnostics (CRD) and investigated associations between sensitization profiles, severity of allergic reaction, and side effects during venom immunotherapy (VIT) in children.MethodsFour hundred and eighty-two children (2-17 years) from 19 centers in Germany and Austria with insect venom-induced anaphylaxis were included for…",
+   "url": "https://doi.org/10.1111/pai.70593",
+   "citacoes": 0,
+   "fonte": "Europe PMC",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-15",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Europa"
+    ]
+   },
+   "issn": [
+    "0905-6157",
+    "1399-3038"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": true,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo"
+     ],
+     [
+      "honeybee",
+      "resumo"
+     ],
+     [
+      "honey bee",
+      "resumo"
+     ]
+    ],
+    "fonte": "Europe PMC"
+   }
   }
  ],
  "fila_classicos": {},
- "classicos_hash": "[{\"ativo\": false, \"bloqueadas\": [], \"permitidas\": [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Journal of Chemical Ecology\", \"Ecological Entomology\", \"Neotropical Entomology\", \"Sociobiology\", \"Biological Conservation\", \"=Science\", \"=Nature\", \"Proceedings of the Royal Society B\", \"Current Biology\"]}, {\"manter_se_no_titulo\": [\"stingless\", \"Meliponini\", \"meliponine\", \"meliponiculture\"], \"onde\": \"titulo\", \"termos\": []}, {\"ate_ano\": null, \"por_topico\": 30}, [{\"contexto\": [\"thermoregulation\", \"thermal tolerance\", \"thermal limit\", \"heat stress\", \"heat wave\", \"cold tolerance\", \"critical temperature\", \"nest temperature\", \"brood temperature\", \"nest cooling\", \"fanning\", \"diapause\", \"climate change\", \"global warming\", \"urban heat island\"], \"nome\": \"Termorregulação, tolerância térmica e clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"division of labor\", \"division of labour\", \"caste\", \"queen\", \"worker reproduction\", \"eusociality\", \"eusocial\", \"sex determination\", \"age polyethism\", \"task allocation\", \"reproductive conflict\", \"haplodiploidy\", \"social evolution\"], \"nome\": \"Comportamento social, castas e divisão de trabalho\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"communication\", \"pheromone\", \"chemical communication\", \"cuticular hydrocarbons\", \"recruitment\", \"learning\", \"cognition\", \"memory\", \"olfactory\", \"sensory\", \"ethology\", \"collective behavior\", \"collective behaviour\"], \"nome\": \"Comunicação, cognição e comportamento\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"foraging\", \"foraging range\", \"flight distance\", \"flight range\", \"pollen collection\", \"pollen load\", \"pollen analysis\", \"palynology\", \"nectar\", \"floral resources\", \"floral preference\", \"host plant\", \"plant-bee interactions\", \"pollen specialization\", \"oligolectic\"], \"nome\": \"Forrageamento e recursos florais\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"nest architecture\", \"nest entrance\", \"nest defense\", \"nest defence\", \"guard bees\", \"robber\", \"cleptoparasitism\", \"cleptobiosis\", \"nest site\", \"nesting biology\", \"nest structure\", \"brood cell\", \"soldier\"], \"nome\": \"Nidificação, defesa e parasitismo\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"phylogeny\", \"phylogenetic\", \"systematics\", \"taxonomy\", \"biogeography\", \"classification\", \"species delimitation\", \"historical biogeography\", \"divergence\", \"checklist\"], \"nome\": \"Filogenia, sistemática e biogeografia\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"urban\", \"urbanization\", \"urbanisation\", \"city\", \"cities\", \"green space\", \"urban agriculture\", \"urban planning\", \"habitat fragmentation\", \"landscape ecology\"], \"nome\": \"Ecologia urbana de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nest\", \"nest box\", \"bee hotel\", \"artificial nest\", \"nesting structure\", \"solitary bee\", \"ground-nesting\", \"mason bee\"], \"nome\": \"Ninhos-isca e abelhas solitárias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\"]}, {\"contexto\": [\"biodiversity\", \"species richness\", \"bee diversity\", \"bee community\", \"sampling\", \"pan trap\", \"monitoring\", \"conservation\", \"wild bee\", \"native bee\", \"pollinator decline\", \"functional traits\", \"functional diversity\", \"species composition\", \"restoration\"], \"nome\": \"Diversidade, amostragem e conservação\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pollination service\", \"crop pollination\", \"agroecosystem\", \"greenhouse\", \"orchard\", \"buzz pollination\", \"managed pollinator\", \"pesticide\", \"neonicotinoid\", \"agriculture\"], \"nome\": \"Polinização e agroecossistemas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"species distribution model\", \"ecological niche model\", \"niche overlap\", \"range shift\", \"habitat suitability\", \"climate suitability\", \"future climate\", \"MaxEnt\"], \"nome\": \"Modelagem de distribuição e mudanças no clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pot-honey\", \"pot honey\", \"pot-pollen\", \"pot pollen\", \"bee bread\", \"honey\", \"propolis\", \"geopropolis\", \"fermentation\", \"microbiota\", \"microbial\", \"yeast\", \"lactic acid bacteria\", \"artificial diet\", \"colony management\", \"rearing\"], \"nome\": \"Meliponicultura, mel e pólen\", \"termos\": [\"stingless bee\", \"Meliponini\", \"meliponiculture\", \"stingless beekeeping\"]}, {\"contexto\": [\"Internet of Things\", \"IoT\", \"sensor\", \"sensors\", \"precision beekeeping\", \"precision bee farming\", \"hive monitoring\", \"colony monitoring\", \"remote monitoring\", \"bee counting\", \"automated monitoring\", \"activity recording\"], \"nome\": \"Monitoramento eletrônico de colmeias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"max\": 60, \"min\": 1, \"nome\": \"Outros temas de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}], [{\"nome\": \"Abelha\", \"opcoes\": [{\"nome\": \"Sem ferrão (Meliponini)\", \"termos\": [\"stingless bee\", \"Meliponini\", \"Meliponinae\", \"meliponine\", \"meliponiculture\", \"Melipona\", \"Trigona\", \"Tetragonula\", \"Tetragonisca\", \"Scaptotrigona\", \"Plebeia\", \"Frieseomelitta\", \"Nannotrigona\", \"Partamona\", \"Geotrigona\", \"Lestrimelitta\", \"Heterotrigona\", \"Austroplebeia\", \"Leurotrigona\", \"Friesella\", \"Meliponula\", \"Axestotrigona\", \"Cephalotrigona\", \"Oxytrigona\", \"Paratrigona\", \"Schwarziana\", \"Scaptotrigona\", \"Trigonisca\", \"Plebeina\", \"Dactylurina\", \"Lisotrigona\", \"Tetrigona\", \"Geniotrigona\", \"Lepidotrigona\", \"Homotrigona\", \"Hypotrigona\"]}, {\"nome\": \"Mamangavas (Bombini)\", \"termos\": [\"Bombus\", \"bumble bee\", \"bumblebee\", \"Bombini\"]}, {\"nome\": \"Apis (Apini)\", \"termos\": [\"Apini\", \"Apis mellifera\", \"Apis cerana\", \"Apis dorsata\", \"Apis florea\", \"Apis laboriosa\", \"Apis andreniformis\", \"Apis koschevnikovi\", \"honey bee\", \"honeybee\"]}, {\"nome\": \"Solitárias\", \"termos\": [\"solitary bee\", \"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nesting\", \"ground-nesting\", \"mason bee\", \"leafcutter bee\", \"leaf-cutter bee\", \"carpenter bee\", \"mining bee\", \"bee hotel\", \"Osmia\", \"Megachile\", \"Xylocopa\", \"Andrena\", \"Anthophora\", \"Centris\"]}, {\"nome\": \"Abelhas das orquídeas (Euglossini)\", \"termos\": [\"orchid bee\", \"Euglossini\", \"Euglossa\", \"Eulaema\", \"Eufriesea\", \"Exaerete\"]}], \"rotulo_sem\": \"Sem grupo identificado\"}, {\"nome\": \"Tipo de estudo\", \"opcoes\": [{\"nome\": \"Revisão ou síntese\", \"termos\": [\"systematic review\", \"literature review\", \"meta-analysis\", \"metaanalysis\", \"meta-analytic\", \"bibliometric\", \"state of the art\"], \"termos_titulo\": [\"review\", \"overview\", \"synthesis\", \"primer\", \"perspective\"]}, {\"nome\": \"Experimento ou campo\", \"termos\": [\"field experiment\", \"field study\", \"field survey\", \"laboratory experiment\", \"experimental\", \"in situ\", \"field observations\", \"we measured\", \"we tested\"]}, {\"nome\": \"Modelagem ou simulação\", \"termos\": [\"species distribution model\", \"niche model\", \"mathematical model\", \"agent-based\", \"simulation\", \"modelling\", \"modeling\", \"MaxEnt\"]}, {\"nome\": \"Filogenia e taxonomia\", \"termos\": [\"phylogeny\", \"phylogenetic\", \"taxonomy\", \"systematics\", \"new species\", \"species delimitation\", \"molecular phylogeny\", \"biogeography\"]}, {\"nome\": \"Genética e molecular\", \"termos\": [\"genome\", \"genomic\", \"transcriptome\", \"transcriptomic\", \"RNA-seq\", \"microsatellite\", \"DNA barcoding\", \"metabarcoding\", \"proteomic\", \"epigenetic\", \"genetic\"]}, {\"nome\": \"Tecnologia e monitoramento\", \"termos\": [\"sensor\", \"Internet of Things\", \"IoT\", \"machine learning\", \"deep learning\", \"computer vision\", \"monitoring system\", \"RFID\"]}], \"rotulo_sem\": \"Não identificado\"}, {\"nome\": \"Região\", \"opcoes\": [{\"nome\": \"Brasil\", \"termos\": [\"Brazil\", \"Brazilian\", \"Brasil\", \"brasileira\", \"São Paulo\", \"Amazon\", \"Amazonia\", \"Atlantic Forest\", \"Mata Atlântica\", \"Cerrado\", \"Caatinga\", \"Pantanal\"]}, {\"nome\": \"Neotrópico (fora do Brasil)\", \"termos\": [\"Neotropical\", \"Neotropics\", \"Mexico\", \"Colombia\", \"Costa Rica\", \"Argentina\", \"Peru\", \"Ecuador\", \"Venezuela\", \"Central America\", \"South America\", \"Latin America\", \"Panama\", \"Bolivia\", \"Paraguay\", \"Chile\", \"Guatemala\", \"French Guiana\"]}, {\"nome\": \"América do Norte\", \"termos\": [\"North America\", \"United States\", \"Canada\", \"California\", \"Florida\", \"Texas\"]}, {\"nome\": \"Europa\", \"termos\": [\"Europe\", \"European\", \"Germany\", \"France\", \"Spain\", \"Italy\", \"United Kingdom\", \"Britain\", \"Netherlands\", \"Sweden\", \"Poland\", \"Switzerland\", \"Portugal\"]}, {\"nome\": \"Ásia e Oceania\", \"termos\": [\"Asia\", \"Asian\", \"China\", \"Japan\", \"India\", \"Malaysia\", \"Thailand\", \"Indonesia\", \"Australia\", \"New Zealand\", \"Vietnam\", \"Philippines\", \"Taiwan\", \"Korea\", \"Borneo\", \"Sri Lanka\"]}, {\"nome\": \"África\", \"termos\": [\"Africa\", \"African\", \"Kenya\", \"South Africa\", \"Tanzania\", \"Nigeria\", \"Ethiopia\", \"Uganda\", \"Ghana\", \"Cameroon\"]}], \"rotulo_sem\": \"Região não citada\"}], {\"arquivo\": \"scopus.csv\", \"ativo\": true, \"somente_ativas\": true, \"tipos\": [\"Journal\"]}, [1797211866.1805305, 3191406], \"amplo\", [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Sociobiology\", \"Journal of Apicultural Research\", \"Neotropical Entomology\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Biological Conservation\", {\"nome\": \"Science\", \"so_abelhas\": true}, {\"nome\": \"Nature\", \"so_abelhas\": true}, {\"nome\": \"Current Biology\", \"so_abelhas\": true}, {\"nome\": \"Proceedings of the Royal Society B\", \"so_abelhas\": true}]]",
+ "classicos_hash": "[{\"ativo\": false, \"bloqueadas\": [], \"permitidas\": [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Journal of Chemical Ecology\", \"Ecological Entomology\", \"Neotropical Entomology\", \"Sociobiology\", \"Biological Conservation\", \"=Science\", \"=Nature\", \"Proceedings of the Royal Society B\", \"Current Biology\"]}, {\"manter_se_no_titulo\": [\"stingless\", \"Meliponini\", \"meliponine\", \"meliponiculture\"], \"onde\": \"titulo\", \"termos\": []}, {\"ate_ano\": null, \"por_topico\": 30}, [{\"contexto\": [\"thermoregulation\", \"thermal tolerance\", \"thermal limit\", \"heat stress\", \"heat wave\", \"cold tolerance\", \"critical temperature\", \"nest temperature\", \"brood temperature\", \"nest cooling\", \"fanning\", \"diapause\", \"climate change\", \"global warming\", \"urban heat island\"], \"nome\": \"Termorregulação, tolerância térmica e clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"division of labor\", \"division of labour\", \"caste\", \"queen\", \"worker reproduction\", \"eusociality\", \"eusocial\", \"sex determination\", \"age polyethism\", \"task allocation\", \"reproductive conflict\", \"haplodiploidy\", \"social evolution\"], \"nome\": \"Comportamento social, castas e divisão de trabalho\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"communication\", \"pheromone\", \"chemical communication\", \"cuticular hydrocarbons\", \"recruitment\", \"learning\", \"cognition\", \"memory\", \"olfactory\", \"sensory\", \"ethology\", \"collective behavior\", \"collective behaviour\"], \"nome\": \"Comunicação, cognição e comportamento\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"foraging\", \"foraging range\", \"flight distance\", \"flight range\", \"pollen collection\", \"pollen load\", \"pollen analysis\", \"palynology\", \"nectar\", \"floral resources\", \"floral preference\", \"host plant\", \"plant-bee interactions\", \"pollen specialization\", \"oligolectic\"], \"nome\": \"Forrageamento e recursos florais\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"nest architecture\", \"nest entrance\", \"nest defense\", \"nest defence\", \"guard bees\", \"robber\", \"cleptoparasitism\", \"cleptobiosis\", \"nest site\", \"nesting biology\", \"nest structure\", \"brood cell\", \"soldier\"], \"nome\": \"Nidificação, defesa e parasitismo\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"phylogeny\", \"phylogenetic\", \"systematics\", \"taxonomy\", \"biogeography\", \"classification\", \"species delimitation\", \"historical biogeography\", \"divergence\", \"checklist\"], \"nome\": \"Filogenia, sistemática e biogeografia\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"urban\", \"urbanization\", \"urbanisation\", \"city\", \"cities\", \"green space\", \"urban agriculture\", \"urban planning\", \"habitat fragmentation\", \"landscape ecology\"], \"nome\": \"Ecologia urbana de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nest\", \"nest box\", \"bee hotel\", \"artificial nest\", \"nesting structure\", \"solitary bee\", \"ground-nesting\", \"mason bee\"], \"nome\": \"Ninhos-isca e abelhas solitárias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\"]}, {\"contexto\": [\"biodiversity\", \"species richness\", \"bee diversity\", \"bee community\", \"sampling\", \"pan trap\", \"monitoring\", \"conservation\", \"wild bee\", \"native bee\", \"pollinator decline\", \"functional traits\", \"functional diversity\", \"species composition\", \"restoration\"], \"nome\": \"Diversidade, amostragem e conservação\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pollination service\", \"crop pollination\", \"agroecosystem\", \"greenhouse\", \"orchard\", \"buzz pollination\", \"managed pollinator\", \"pesticide\", \"neonicotinoid\", \"agriculture\"], \"nome\": \"Polinização e agroecossistemas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"species distribution model\", \"ecological niche model\", \"niche overlap\", \"range shift\", \"habitat suitability\", \"climate suitability\", \"future climate\", \"MaxEnt\"], \"nome\": \"Modelagem de distribuição e mudanças no clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pot-honey\", \"pot honey\", \"pot-pollen\", \"pot pollen\", \"bee bread\", \"honey\", \"propolis\", \"geopropolis\", \"fermentation\", \"microbiota\", \"microbial\", \"yeast\", \"lactic acid bacteria\", \"artificial diet\", \"colony management\", \"rearing\"], \"nome\": \"Meliponicultura, mel e pólen\", \"termos\": [\"stingless bee\", \"Meliponini\", \"meliponiculture\", \"stingless beekeeping\"]}, {\"contexto\": [\"Internet of Things\", \"IoT\", \"sensor\", \"sensors\", \"precision beekeeping\", \"precision bee farming\", \"hive monitoring\", \"colony monitoring\", \"remote monitoring\", \"bee counting\", \"automated monitoring\", \"activity recording\"], \"nome\": \"Monitoramento eletrônico de colmeias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"max\": 60, \"min\": 1, \"nome\": \"Outros temas de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}], [{\"nome\": \"Abelha\", \"opcoes\": [{\"nome\": \"Sem ferrão (Meliponini)\", \"termos\": [\"stingless bee\", \"Meliponini\", \"Meliponinae\", \"meliponine\", \"meliponiculture\", \"Melipona\", \"Trigona\", \"Tetragonula\", \"Tetragonisca\", \"Scaptotrigona\", \"Plebeia\", \"Frieseomelitta\", \"Nannotrigona\", \"Partamona\", \"Geotrigona\", \"Lestrimelitta\", \"Heterotrigona\", \"Austroplebeia\", \"Leurotrigona\", \"Friesella\", \"Meliponula\", \"Axestotrigona\", \"Cephalotrigona\", \"Oxytrigona\", \"Paratrigona\", \"Schwarziana\", \"Scaptotrigona\", \"Trigonisca\", \"Plebeina\", \"Dactylurina\", \"Lisotrigona\", \"Tetrigona\", \"Geniotrigona\", \"Lepidotrigona\", \"Homotrigona\", \"Hypotrigona\"]}, {\"nome\": \"Mamangavas (Bombini)\", \"termos\": [\"Bombus\", \"bumble bee\", \"bumblebee\", \"Bombini\"]}, {\"nome\": \"Apis (Apini)\", \"termos\": [\"Apini\", \"Apis mellifera\", \"Apis cerana\", \"Apis dorsata\", \"Apis florea\", \"Apis laboriosa\", \"Apis andreniformis\", \"Apis koschevnikovi\", \"honey bee\", \"honeybee\"]}, {\"nome\": \"Solitárias\", \"termos\": [\"solitary bee\", \"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nesting\", \"ground-nesting\", \"mason bee\", \"leafcutter bee\", \"leaf-cutter bee\", \"carpenter bee\", \"mining bee\", \"bee hotel\", \"Osmia\", \"Megachile\", \"Xylocopa\", \"Andrena\", \"Anthophora\", \"Centris\"]}, {\"nome\": \"Abelhas das orquídeas (Euglossini)\", \"termos\": [\"orchid bee\", \"Euglossini\", \"Euglossa\", \"Eulaema\", \"Eufriesea\", \"Exaerete\"]}], \"rotulo_sem\": \"Sem grupo identificado\"}, {\"nome\": \"Tipo de estudo\", \"opcoes\": [{\"nome\": \"Revisão ou síntese\", \"termos\": [\"systematic review\", \"literature review\", \"meta-analysis\", \"metaanalysis\", \"meta-analytic\", \"bibliometric\", \"state of the art\"], \"termos_titulo\": [\"review\", \"overview\", \"synthesis\", \"primer\", \"perspective\"]}, {\"nome\": \"Experimento ou campo\", \"termos\": [\"field experiment\", \"field study\", \"field survey\", \"laboratory experiment\", \"experimental\", \"in situ\", \"field observations\", \"we measured\", \"we tested\"]}, {\"nome\": \"Modelagem ou simulação\", \"termos\": [\"species distribution model\", \"niche model\", \"mathematical model\", \"agent-based\", \"simulation\", \"modelling\", \"modeling\", \"MaxEnt\"]}, {\"nome\": \"Filogenia e taxonomia\", \"termos\": [\"phylogeny\", \"phylogenetic\", \"taxonomy\", \"systematics\", \"new species\", \"species delimitation\", \"molecular phylogeny\", \"biogeography\"]}, {\"nome\": \"Genética e molecular\", \"termos\": [\"genome\", \"genomic\", \"transcriptome\", \"transcriptomic\", \"RNA-seq\", \"microsatellite\", \"DNA barcoding\", \"metabarcoding\", \"proteomic\", \"epigenetic\", \"genetic\"]}, {\"nome\": \"Tecnologia e monitoramento\", \"termos\": [\"sensor\", \"Internet of Things\", \"IoT\", \"machine learning\", \"deep learning\", \"computer vision\", \"monitoring system\", \"RFID\"]}], \"rotulo_sem\": \"Não identificado\"}, {\"nome\": \"Região\", \"opcoes\": [{\"nome\": \"Brasil\", \"termos\": [\"Brazil\", \"Brazilian\", \"Brasil\", \"brasileira\", \"São Paulo\", \"Amazon\", \"Amazonia\", \"Atlantic Forest\", \"Mata Atlântica\", \"Cerrado\", \"Caatinga\", \"Pantanal\"]}, {\"nome\": \"Neotrópico (fora do Brasil)\", \"termos\": [\"Neotropical\", \"Neotropics\", \"Mexico\", \"Colombia\", \"Costa Rica\", \"Argentina\", \"Peru\", \"Ecuador\", \"Venezuela\", \"Central America\", \"South America\", \"Latin America\", \"Panama\", \"Bolivia\", \"Paraguay\", \"Chile\", \"Guatemala\", \"French Guiana\"]}, {\"nome\": \"América do Norte\", \"termos\": [\"North America\", \"United States\", \"Canada\", \"California\", \"Florida\", \"Texas\"]}, {\"nome\": \"Europa\", \"termos\": [\"Europe\", \"European\", \"Germany\", \"France\", \"Spain\", \"Italy\", \"United Kingdom\", \"Britain\", \"Netherlands\", \"Sweden\", \"Poland\", \"Switzerland\", \"Portugal\"]}, {\"nome\": \"Ásia e Oceania\", \"termos\": [\"Asia\", \"Asian\", \"China\", \"Japan\", \"India\", \"Malaysia\", \"Thailand\", \"Indonesia\", \"Australia\", \"New Zealand\", \"Vietnam\", \"Philippines\", \"Taiwan\", \"Korea\", \"Borneo\", \"Sri Lanka\"]}, {\"nome\": \"África\", \"termos\": [\"Africa\", \"African\", \"Kenya\", \"South Africa\", \"Tanzania\", \"Nigeria\", \"Ethiopia\", \"Uganda\", \"Ghana\", \"Cameroon\"]}], \"rotulo_sem\": \"Região não citada\"}], {\"arquivo\": \"scopus.csv\", \"ativo\": true, \"somente_ativas\": true, \"tipos\": [\"Journal\"]}, [1797318909.7882664, 3191406], \"amplo\", [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Sociobiology\", \"Journal of Apicultural Research\", \"Neotropical Entomology\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Biological Conservation\", {\"nome\": \"Science\", \"so_abelhas\": true}, {\"nome\": \"Nature\", \"so_abelhas\": true}, {\"nome\": \"Current Biology\", \"so_abelhas\": true}, {\"nome\": \"Proceedings of the Royal Society B\", \"so_abelhas\": true}]]",
  "nomes_topicos": [
   "Comportamento social, castas e divisão de trabalho",
   "Comunicação, cognição e comportamento",
