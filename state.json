@@ -603,6 +603,7 @@
   "doi:10.1016/j.hydromet.2026.106991",
   "doi:10.1016/j.ibmb.2026.104688",
   "doi:10.1016/j.ibmb.2026.104690",
+  "doi:10.1016/j.ibmb.2026.104714",
   "doi:10.1016/j.icheatmasstransfer.2026.113189",
   "doi:10.1016/j.ijadhadh.2026.104518",
   "doi:10.1016/j.ijbiomac.2026.153715",
@@ -753,6 +754,7 @@
   "doi:10.1016/j.ympev.2026.108701",
   "doi:10.1016/s0262-4079(26)01315-1",
   "doi:10.1016/s0262-4079(26)01319-9",
+  "doi:10.1016/s1473-3099(26)00646-8",
   "doi:10.1017/aer.2026.10251",
   "doi:10.1017/s0007485326101291",
   "doi:10.1017/s0007485326101497",
@@ -919,6 +921,7 @@
   "doi:10.1080/01916122.2026.2714156",
   "doi:10.1080/01916122.2026.2753624",
   "doi:10.1080/01916122.2026.2771909",
+  "doi:10.1080/01916122.2026.2784109",
   "doi:10.1080/02626667.2026.2738837",
   "doi:10.1080/03075079.2026.2755380",
   "doi:10.1080/03235408.2026.2747965",
@@ -1055,6 +1058,7 @@
   "doi:10.1108/edi-09-2025-0640",
   "doi:10.1108/ils-02-2025-0024",
   "doi:10.1108/raf-10-2025-0400",
+  "doi:10.1108/sasbe-07-2026-0695",
   "doi:10.1108/sasbe-11-2025-0723",
   "doi:10.1109/jbhi.2025.3578419",
   "doi:10.1109/jsen.2026.3720513",
@@ -1118,6 +1122,7 @@
   "doi:10.1111/een.70170",
   "doi:10.1111/een.70172",
   "doi:10.1111/een.70179",
+  "doi:10.1111/een.70182",
   "doi:10.1111/ejn.70712",
   "doi:10.1111/eth.70124",
   "doi:10.1111/gcb.71074",
@@ -1202,6 +1207,7 @@
   "doi:10.1146/annurev-psych-021726-103815",
   "doi:10.1155/ijod/5895286",
   "doi:10.1155/sci5/5200183",
+  "doi:10.1155/vmi/2320361",
   "doi:10.1155/vmi/7416436",
   "doi:10.1158/2643-3230.bcd-26-0385",
   "doi:10.1159/000553302",
@@ -1341,6 +1347,13 @@
   "doi:10.14746/pss.2026.30.0b",
   "doi:10.15199/48.2026.10.34",
   "doi:10.15446/abc.v31n2.124267",
+  "doi:10.15446/acag.v75n1.127198",
+  "doi:10.15446/acag.v75n1.128203",
+  "doi:10.15446/acag.v75n1.128204",
+  "doi:10.15446/acag.v75n1.128227",
+  "doi:10.15446/acag.v75n1.128231",
+  "doi:10.15446/acag.v75n1.128235",
+  "doi:10.15446/acag.v75n1.128253",
   "doi:10.15451/ec2026-11-15-27-1-25",
   "doi:10.15517/9gqvfy52",
   "doi:10.15517/bdnsad89",
@@ -1576,6 +1589,7 @@
   "doi:10.3390/agriengineering8110451",
   "doi:10.3390/agrochemicals5040048",
   "doi:10.3390/analytica7040073",
+  "doi:10.3390/ani0004704033",
   "doi:10.3390/ani0004775908",
   "doi:10.3390/ani16182909",
   "doi:10.3390/ani16182936",
@@ -1674,6 +1688,7 @@
   "doi:10.3390/ijms272210368",
   "doi:10.3390/ijms272311084",
   "doi:10.3390/ijms272411582",
+  "doi:10.3390/insects0004711255",
   "doi:10.3390/insects17070733",
   "doi:10.3390/insects17080769",
   "doi:10.3390/insects17080786",
@@ -1915,6 +1930,7 @@
   "doi:10.5424/sjar/2026242-21783",
   "doi:10.5424/sjar/2026242-22140",
   "doi:10.5507/ro.2026.023",
+  "doi:10.5511/plantbiotechnology.26.1102a",
   "doi:10.55230/mabjournal.v55i3.3838",
   "doi:10.5543/tkda.2026.83835",
   "doi:10.55446/ije.2026.3670",
@@ -2158,6 +2174,7 @@
   "t:an extended adaptive cuckoo search technique for test case optimization",
   "t:an in depth review on antimicrobial efficacy of melittin in vivo",
   "t:an integrated large language model assisted heuristic approach for sustainable design of a pesticide packaging waste collection system",
+  "t:an integrated microclimate aware decision support framework for balancing outdoor thermal stress and operational carbon emissions in precinct retrofit",
   "t:an intelligent disassembly sequence optimisation framework for end of life ev batteries using adaptive operator selection",
   "t:an intelligent framework for multi stage exergy optimization of turbofan engines regarding deep reinforcement learning and monte carlo analysis",
   "t:an interrupted development model and web application for predicting timing of megachile rotundata emergence for synchronization with peak floral bloom",
@@ -2343,6 +2360,7 @@
   "t:biology of halyomorpha halys stal from azerbaijan",
   "t:biomimetic reinforcement learning based on animal behaviors an intelligent decision architecture for lithium ion battery thermal management in electric vehicles",
   "t:bioprospecting of lactic acid bacteria from the gut microbiota of apis mellifera and tetragonisca angustula and their effects on gut integrity and metabolic profiles of stingless bees",
+  "t:biosynthesis of prenylated flavonoids by two membrane bound prenyltransferases in glandular trichomes of macaranga tanarius",
   "t:biparental care is a resilient evolutionarily strategy persisting across multiple species of small carpenter bees despite low paternity",
   "t:black boxed ecologies urban environmental art and the politics of visibility in the urbanocene",
   "t:black hole shadows and weak gravitational lensing in charged bumblebee gravity plasma effects and eht constraints",
@@ -2512,6 +2530,7 @@
   "t:corrigendum to stingless bee propolis loaded alginate zinc nanogels enhanced propolis bioavailability and effects on melanoma cells migration int j biol macromol volume 330 part 2 2025",
   "t:corruption and black economic empowerment bee does bee influence corruption",
   "t:coupling grain boundary opening and surface access to gas transport during unloading of irradiated uo2",
+  "t:cr a de apis mellifera l y abejas nativas sin aguij n meliponini en la zona de reserva campesina del guaviare colombia aportes para el desarrollo sostenible",
   "t:creation and validation of the 8 item brief emotional eating scale bees 8 version 1 0 in youth and adults",
   "t:crop load links gustatory and feeding responses to foraging specialization in honey bees",
   "t:crop varietal mixtures alter pollinator foraging patterns across sunflower varieties",
@@ -2722,6 +2741,7 @@
   "t:era26 res 201 evaluation of cx3cr1 expressing itregs as a new cell therapy to treat acute glomerulonephritis",
   "t:escaping the heat vicariant speciation and physiological traits explain high elevation species niches in tropical bees",
   "t:essential oil loaded solid lipid nanoparticles as sustainable biopesticides ecotoxicological and plant physiological assessment",
+  "t:establishing a citizen science based bumblebee monitoring program conceptual and practical insights from a multi country european synthesis",
   "t:establishing indicators of propolis content collected by honey and stingless bees in thailand",
   "t:establishment and evaluation of a rearing method for tropilaelaps mercedesae using gelatin capsules",
   "t:estimating metabolic rates for small terrestrial arthropods using stop flow gas respirometry and overwintering megachile rotundata",
@@ -3041,6 +3061,7 @@
   "t:insect pollinators and fruit crop production a comprehensive review",
   "t:insect responses to landscape composition and cross taxon species richness correlations a systematic review and meta analysis",
   "t:insect visitation increases seed abundance and quality in invasive russian olive elaeagnus angustifolia",
+  "t:insect visitors of onopordum dissectum asteraceae in morocco",
   "t:insects derived antifungal peptides and compounds a review of their potential and mechanisms",
   "t:insects in classical music",
   "t:insects select flight speeds that coincide with low metabolic energy expenditure",
@@ -3072,6 +3093,7 @@
   "t:intelligent multi objective optimization abc algorithm based on dynamic weights and average cognitive strategy",
   "t:intelligent parameter estimation for the power law non homogeneous poisson process using a hybrid ann abc framework",
   "t:intensive arable farming calls for resilient wild bee restoration amid severe abundance fluctuations",
+  "t:interacci n de tetragonisca angustula latreille 1811 apidae meliponini con recursos florales disponibles en un sistema agroforestal de tena cundinamarca andes orientales de colombia",
   "t:interannual variability in the physicochemical and mineral composition of honey bee venom under different nutritional regimes and meteorological conditions",
   "t:intercropping flowers in maize promotes wild bee diversity with minor yield loss in a research trial in germany",
   "t:interfacial synergistic effects of lignin titanium dioxide composites in emulsified asphalt and their anti aging performance",
@@ -3324,6 +3346,7 @@
   "t:not all crickets are equal selective shrike predation highlights the conservation value of diverse arthropod communities to grassland birds",
   "t:novel approach for intrusion detection in iot networks based on resnet abc chatterjee algorithm",
   "t:novel bee derived ingredients for future food systems processing technologies food applications and industrialization challenges",
+  "t:novel circ 002691 regulates food wanting through the mir 375 3p ddc axis in apis mellifera",
   "t:novel dsrna designs increase the stability and bioefficacy of rnai based pesticides for varroa destructor",
   "t:novel highly potent and environmentally benign molluscicides for pomacea canaliculata control discovery mechanism and field validation",
   "t:novel isoxazoline amide derivatives with diaryl sulfide fragment as potential insecticides",
@@ -3441,6 +3464,7 @@
   "t:pollen nutrient content insect visitation and morphological characteristics of warm season turfgrasses",
   "t:pollen release during buzz pollination depends on vibration amplitude and floral vibration transmission but not on spectral composition",
   "t:pollen source gathered by managed honey bees and unmanaged wild bees implications for wild bees conservation in the insular ecosystems of the tuscan archipelago national park",
+  "t:pollen spectrum and floral resources associated with honey of scaptotrigona nigrohirta nogueira santos silva 2022 in the eastern amazon",
   "t:pollination biology and reproductive adaptation of hibiscus mutabilis linnaeus malvaceae seasonal variation in floral traits pollinator assemblages and breeding system",
   "t:pollination biology of scaphyglottis micrantha orchidaceae laeliinae evidence for protandry and self incompatibility in a rewarding bee pollinated orchid",
   "t:pollination ecology of a threatened lupine from the core to northern edge of its geographic range",
@@ -3543,6 +3567,8 @@
   "t:reconsidering the classification of varroa destructor feeding behavior toward a concept of intrasomatic ectoparasitism",
   "t:reconstructing the glacial interglacial biogeographic history of closely related north american andrena fabricius 1775 bees",
   "t:reconstruction of speciation by modification of major effect genes in petunia",
+  "t:recurrent episodes of presumed anaphylaxis associated hemoperitoneum in a dog a case report",
+  "t:recursos florales usados por tetragonisca angustula latreille 1811 an lisis melisopalinol gico y calendario floral en un campus universitario de colombia",
   "t:red green blue random lasers for high resolution speckle free color imaging in scattering environments",
   "t:redox regulating propolis and honey containing hydrogels in osteoarthritis",
   "t:reduced tillage in organic farming increases both the potential services and disservices provided by arable weed communities",
@@ -3557,6 +3583,7 @@
   "t:repeated exposure of bumblebee workers to field realistic doses of di 2 ethylhexyl and di n butyl phthalates lowers worker survival and induces obesity related phenotypes in workers and brood",
   "t:repeated field treatment selects for reduced susceptibility to acaricides in varroa destructor",
   "t:reported acaricide use and varroa destructor infestation in south korean apiaries findings from the 2025 national active surveillance program",
+  "t:reproductive biology and pollination dependence of passiflora maliformis l passifloraceae in commercial orchards of colombia",
   "t:reproductive biology floral morphology and pollinator assemblages divergence in the columnar cacti complex echinopsis chiloensis colla friedrich and g d rowley cactaceae",
   "t:repurposing simple educational robots for secondary schools",
   "t:rescate de colonias en estado cr tico de plebeia droryana hymenoptera apidae en misiones argentina evaluaci n de t cnicas de manejo para su supervivencia y multiplicaci n",
@@ -3569,6 +3596,7 @@
   "t:response surface guided multi objective optimization of cr nr blend mechanical and rheological properties using artificial bee colony algorithm",
   "t:response surface optimization of paver blocks combining waste glass as fine aggregate replacement and aloe vera gel as a bio admixture",
   "t:restoring arundo donax invaded patches to improve pollinator habitat along the lower rio grande riparian corridor",
+  "t:resurgence of mpox in brazil",
   "t:rethinking probiotics for honey bee health host adaptation strain specificity and ecological compatibility",
   "t:rethinking urbanization effects on pollinators a comprehensive review",
   "t:retina inspired photopic adaptive synaptic transistor with enhanced retention for in sensor denoising and accurate recognition",
@@ -3634,6 +3662,7 @@
   "t:silent battles intra gender power struggles and the scorpion loop in women s academic leadership",
   "t:single cell transcriptomic characterization of ame 711 a continuous honey bee apis mellifera derived cell line",
   "t:single frequency 192 6 nm duv source based on an ld pumped 770 nm alexandrite regenerative amplifier",
+  "t:sites occupied by endangered and highly infected rusty patched bumble bees are not refugia from pesticides or pathogens",
   "t:six new species of kelita sandhouse 1943 hymenoptera apoidea apidae from northern chile",
   "t:slavic literary bibliographies as a challenge in the digital age",
   "t:sleeping behaviour of male pseudapis oxybeloides smith 1875 hymenoptera halictidae",
@@ -3825,6 +3854,7 @@
   "t:the wing of nephrotoma appendiculata as a natural microsystem observation simulation and its inspiration for micro air vehicle wing design",
   "t:therapeutic and epigenetic effects of bee venom on acute toxoplasmosis in mice a parasitological histopathological and microrna analysis",
   "t:therapeutic effects of propolis supplementation on the inflammatory state oxidative stress and uremic toxins in dialysis patients a systematic review",
+  "t:therapeutic efficacy of bee venom on biochemical genotoxicity and histopathological parameters in alloxan induced diabetic mice",
   "t:therapeutic potential of propolis in ulcerative colitis a review of preclinical evidence",
   "t:thermal plasticity of beneficial insects under global warming from survival to ecological function",
   "t:thermal processing alters elemental bioavailability from mealworm flour",
@@ -3907,6 +3937,7 @@
   "t:using opportunistic citizen science data to compare land cover composition around nest sites of common ground nesting bees",
   "t:using the solitary pollinator lt i gt osmia lignaria lt i gt to bridge agricultural practice and ecological theory",
   "t:using wild bees as indicators of landscape composition and bee diversity insights from contrasting clustering approaches",
+  "t:uso de recursos no florales por abejas urbanas respuestas al color y tama o del grano de ma z en comederos para aves",
   "t:uv absorbing white attracts more non syrphid flower visiting flies than uv reflecting white",
   "t:uv aging resistance of nano zno sbr modified asphalt interfacial evolution and adhesion performance prediction",
   "t:valorization of corn straw bio oil as a partial substitute for petroleum asphalt selective interactions between bio oil components and asphalt fractions",
@@ -3931,6 +3962,7 @@
   "t:virus occurrence in ants ecological drivers and network shared with syntopic managed and wild bees",
   "t:virus specific impacts on honey bee flight performance are mediated by the octopamine pathway",
   "t:vis nir spectroscopy combined with machine learning for internal bruise detection in potatoes a comparative study of spectral preprocessing strategies",
+  "t:visitantes florales potenciales polinizadores de espeletia hartwegiana sch bip ex cuatrec asteraceae en el sector san rafael en el parque nacional natural purac cauca colombia",
   "t:visual inertial integration enables bumblebees to land on rapidly moving flowers",
   "t:vocal consistency is associated with auditory perceptual ability in a songbird",
   "t:volatile profiling of brazilian apis mellifera honey by hs spme gc ms with exploratory in silico insights into fkbp52 hsp90 associated interfaces",
@@ -3970,42 +4002,6 @@
   "t:zootherapeutic use of animals by the hrangkhol tribe of northeast india"
  ],
  "arquivo": [
-  {
-   "key": "doi:10.22194/jgias/27.1943",
-   "titulo": "Diversity of Stingless Bees in the Wasur National Park Area, Yanggandur Village, Merauke Regency, South Papua Province",
-   "autores": "Jefri S embiring, Desmina Hutabarat",
-   "revista": "Journal of Global Innovations in Agricultural Sciences",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "Stingless bees (Meliponini) are eusocial insects widely distributed across tropical and subtropical regions, including Indonesia. This study aimed to identify the diversity of stingless bee species in Wasur National Park, focusing on their morphological characteristics, mitochondrial DNA variation, daily behavioral patterns, and nest structures. Exploratory surveys were conducted using road sampling and standard transect methods. Species identification was performed through both morphological and molecular approaches, employing mitochondrial Cytochrome Oxidase Subunit I (COI) gene analysis.…",
-   "url": "https://doi.org/10.22194/jgias/27.1943",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Comportamento social, castas e divisão de trabalho",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem ferrão (Meliponini)"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Ásia e Oceania"
-    ]
-   },
-   "issn": [
-    "2788-4538",
-    "2788-4546",
-    "2788-4538"
-   ],
-   "temas": [
-    "Comportamento social, castas e divisão de trabalho",
-    "Nidificação, defesa e parasitismo",
-    "Diversidade, amostragem e conservação"
-   ]
-  },
   {
    "key": "doi:10.1021/acsomega.6c07697",
    "titulo": "Chemical Fingerprinting for Authentication and Compositional Characterization of Cocos nucifera Bee Pollen",
@@ -4931,40 +4927,6 @@
    ],
    "temas": [
     "Forrageamento e recursos florais"
-   ]
-  },
-  {
-   "key": "doi:10.22194/jgias/27.1757",
-   "titulo": "Diversity of Undergrowth Plants as Food Sources for Kululut Bees (Trigona Spp.) in the Seed Garden of Palangka Raya University",
-   "autores": "Sosilawaty Sosilawaty, Fouad Fauzi",
-   "revista": "Journal of Global Innovations in Agricultural Sciences",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "The study seeks to determine the diversity of understory plants and their contribution as food sources for the stingless bees (Trigona spp.) in the Semai Seed Garden and how they might be utilized in agroforestry systems based on biodiversity. The data were gathered using purposive random sampling from 20 subplots (2 × 2 m) in four plot lines. One hundred eleven species of plants and 887 plants were recorded. Rhodomytrus tomentosa had the highest Importance Value Index (IVI) at 55.34% followed by Nephrolepis sp. (34.94%), Scleria sumatrensis (16.79%), and Stenochlaena palustris (16.00%). The…",
-   "url": "https://doi.org/10.22194/jgias/27.1757",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Diversidade, amostragem e conservação",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem ferrão (Meliponini)"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "2788-4538",
-    "2788-4546",
-    "2788-4538"
-   ],
-   "temas": [
-    "Diversidade, amostragem e conservação"
    ]
   },
   {
@@ -6493,208 +6455,6 @@
    ],
    "temas": [
     "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1038/s41598-026-71796-5",
-   "titulo": "Antiviral action of different molecules obtained from invertebrates against avian coronavirus",
-   "autores": "Ronaldo Zucatelli Mendonça, R. M. Nascimento, A. C. O. Fernandes, M. I. P. de Almeida, G. Negri, P. I. Silva Júnior",
-   "revista": "Scientific Reports",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "Abstract Incidences of emerging/re-emerging deadly viral infections have significantly affected human health. For this reason, the search for new products against these agents has become an urgent need. The bioprospecting for bioactive molecules obtained from invertebrates, or their products, sources of research for new antibiotics and antivirals. Honey and propolis obtained from bees and stingless bees demonstrated antimicrobials, anti-inflammatory, antitumor, healing proprieties and several other functions. However, bioactive have also been obtained from other invertebrates, such as…",
-   "url": "https://doi.org/10.1038/s41598-026-71796-5",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Meliponicultura, mel e pólen",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem ferrão (Meliponini)"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "2045-2322",
-    "2045-2322"
-   ],
-   "temas": [
-    "Meliponicultura, mel e pólen"
-   ]
-  },
-  {
-   "key": "doi:10.3897/bdj.14.e206796",
-   "titulo": "First record of Aximopsis s.l. (Hymenoptera, Eurytomidae) from China, with description of a new species parasitising the larvae of the coastal pollinator Ceratina smaragdula (Hymenoptera, Apidae)",
-   "autores": "Zixuan Li, Y. Miles Zhang, Zhixuan Liu, Shixiao Luo, Huayan Chen",
-   "revista": "Biodiversity Data Journal",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "The genus Aximopsis sensu lato (Hymenoptera, Eurytomidae) is a cosmopolitan group of parasitoid wasps, currently comprising 43 described species. The genus is defined by a suite of homoplastic morphological characters and its taxonomic boundaries remain unstable, with recent molecular phylogenies indicating paraphyly. The nodularis species group, which accounts for approximately half of the known species, includes parasitoids of various endophytic insects. While host associations with small carpenter bees of the genus Ceratina (Apidae) have been documented for a few eurytomid species in…",
-   "url": "https://doi.org/10.3897/bdj.14.e206796",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Solitárias"
-    ],
-    "Tipo de estudo": [
-     "Filogenia e taxonomia"
-    ],
-    "Região": [
-     "Ásia e Oceania"
-    ]
-   },
-   "issn": [
-    "1314-2828",
-    "1314-2836",
-    "1314-2828"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1111/plb.70288",
-   "titulo": "A dual pollination strategy combining perfume attraction and food deception in Galeandra blanchetii E.S. Rand (Orchidaceae)",
-   "autores": "D. M. Camara, Alessandro Wagner Coelho Ferreira, Ana Paula Souza Caetano, Arthur Domingos‐Melo, Sinzinando Albuquerque‐Lima, Paulo Milet‐Pinheiro et al.",
-   "revista": "Plant Biology",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "The evolutionary origin of the perfume flower syndrome remains unclear. Orchids of the subtribe Catasetinae help elucidate the evolution of this syndrome, but knowledge gaps regarding the pollination biology of Galeandra hinder a full understanding of the process. This study addresses this gap by investigating G. blanchetii, an epiphytic Catasetinae species endemic to Brazil. We explored its floral and reproductive biology, including floral anatomy, scent characterization and pollinator mechanical fit, to clarify the role of floral signals in pollinator attraction. We found epidermal…",
-   "url": "https://doi.org/10.1111/plb.70288",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Brasil"
-    ]
-   },
-   "issn": [
-    "1435-8603",
-    "1438-8677",
-    "1435-8603"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.15517/bdnsad89",
-   "titulo": "Buzz pollination frequency match and pollen release responses in six Solanum (Solanaceae) species along an elevational gradient in Costa Rica",
-   "autores": "Róger Andrés Hernández-Jiménez, Kevin Espinoza-Requenez, Gerardo Ávalos",
-   "revista": "Revista de Biología Tropical",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "Introduction: In the buzz-pollination syndrome, bees use vibrations generated by their thoracic muscles to release pollen concealed within poricidal anthers. Flowers adapted to this syndrome have structures that respond to specific vibration frequencies, releasing pollen onto visiting pollinators. Objective: To analyze the match between the vibration frequencies produced by floral visitors and those that trigger pollen release in six Solanum species along an elevational gradient. We hypothesized that Solanum anthers are adapted to release pollen at frequencies that coincide with the thoracic…",
-   "url": "https://doi.org/10.15517/bdnsad89",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Polinização e agroecossistemas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Neotrópico (fora do Brasil)"
-    ]
-   },
-   "issn": [
-    "0034-7744",
-    "2215-2075",
-    "0034-7744"
-   ],
-   "temas": [
-    "Polinização e agroecossistemas"
-   ]
-  },
-  {
-   "key": "doi:10.1111/plb.70299",
-   "titulo": "Floral intra‐individual variation differs between morphs and is linked to pollen deposition in self‐incompatible distylous plants",
-   "autores": "Renata Trevizan, Victoria Ferrero, Francismeire Jane Telles, L. Oliveira, Lílian Rodrigues Ferreira de Melo, Felipe Wanderley Amorim et al.",
-   "revista": "Plant Biology",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "Flowers are expected to exhibit lower trait variability than vegetative traits, thereby enhancing precise pollination and reproductive success, especially in self-incompatible species that rely on cross-pollination. This is particularly important in distylous plants, which have two co-dependent flower morphs with reciprocal positioning of sexual structures (L- and S-morph). However, the influence of intra-individual floral variation on the reproductive process has often been neglected, even though this variation underlies selection for precise floral adjustment. This study investigated the…",
-   "url": "https://doi.org/10.1111/plb.70299",
-   "citacoes": 0,
-   "fonte": "OpenAlex",
-   "topico": "Outros temas de abelhas",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem grupo identificado"
-    ],
-    "Tipo de estudo": [
-     "Não identificado"
-    ],
-    "Região": [
-     "Região não citada"
-    ]
-   },
-   "issn": [
-    "1435-8603",
-    "1438-8677",
-    "1435-8603"
-   ],
-   "temas": [
-    "Outros temas de abelhas"
-   ]
-  },
-  {
-   "key": "doi:10.1590/0001-3765202420250124",
-   "titulo": "Pollen niche of Melipona (Michmelia) scutellaris Latreille, 1811 in the tropical forest: a palynological perspective",
-   "autores": "Bastos BP, Santos MESD, Silva M, Ferreira PA, Ramalho M, Dórea MC",
-   "revista": "MED",
-   "data": "2026-09-25",
-   "ano": 2026,
-   "resumo": "Mutualistic interactions between plants and bees are essential for tropical forests. This study analyzes the spatiotemporal variation in the pollen niche of Melipona scutellaris, a generalist stingless bee native to the Atlantic Forest. Pollen was collected over 17 months at four replicates in the Michelin Ecological Reserve, Northeastern Brazil. Samples were processed using standard acetolysis, and ecological indices were analyzed. Sixty-one pollen types were found in this bee diet, with foraging concentrated on a few of them. Despite its generalist behavior, the concentration of pollen…",
-   "url": "https://doi.org/10.1590/0001-3765202420250124",
-   "citacoes": 0,
-   "fonte": "Europe PMC",
-   "topico": "Forrageamento e recursos florais",
-   "tipo": "novo",
-   "adicionado": "2026-10-08",
-   "facetas": {
-    "Abelha": [
-     "Sem ferrão (Meliponini)"
-    ],
-    "Tipo de estudo": [
-     "Revisão ou síntese"
-    ],
-    "Região": [
-     "Brasil"
-    ]
-   },
-   "issn": [
-    "0001-3765",
-    "1678-2690"
-   ],
-   "temas": [
-    "Forrageamento e recursos florais"
    ]
   },
   {
@@ -65389,6 +65149,839 @@
     ],
     "fonte": "OpenAlex"
    }
+  },
+  {
+   "key": "doi:10.1111/een.70182",
+   "titulo": "Sites occupied by endangered and highly infected rusty patched bumble bees are not refugia from pesticides or pathogens",
+   "autores": "John M. Mola, Justin E. Palmer, Ravi Timsina, Ben M. Sadd, Michelle L. Hladik, Ian S. Pearse",
+   "revista": "Ecological Entomology",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Declines of bumble bee species, key pollinators in natural and agricultural systems, have caused a major concern and led to worldwide conservation actions. The rusty patched bumble bee (Bombus affinis) has been a flagship case in North America. Bombus affinis, once common throughout eastern North America, is now restricted to a patchwork of sites throughout the upper Midwest and Appalachia. We hypothesized that sites at which B. affinis persists are refugia from key stressors of pesticides and pathogens, which in turn may be prevalent based on landscape features such as proximity to…",
+   "url": "https://doi.org/10.1111/een.70182",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Ecologia urbana de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Mamangavas (Bombini)"
+    ],
+    "Tipo de estudo": [
+     "Experimento ou campo"
+    ],
+    "Região": [
+     "América do Norte"
+    ]
+   },
+   "issn": [
+    "0307-6946",
+    "1365-2311"
+   ],
+   "temas": [
+    "Ecologia urbana de abelhas",
+    "Diversidade, amostragem e conservação",
+    "Polinização e agroecossistemas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.1111/een.70182",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "título+resumo+palavras-chave"
+     ],
+     [
+      "bumble bee",
+      "título+resumo+palavras-chave"
+     ],
+     [
+      "Bombus",
+      "resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.128227",
+   "titulo": "Cría de Apis mellifera L. y abejas nativas sin aguijón (Meliponini) en la Zona de Reserva Campesina del Guaviare (Colombia): aportes para el desarrollo sostenible",
+   "autores": "Carlos Anibal Acosta Suárez, Paula María Montoya‐Pfeiffer, Hooz Angela Mendivelso",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Knowledge of beekeeping is essential for promoting its sustainable development, particularly in Guaviare (Colombia), where information remains limited. This study integrated production and ecological data to assess beekeeping in the Guaviare Peasant Reserve Zone, considering the characterization of production systems managed by 13 beekeepers and stingless bee keepers, landscape composition, the availability of floral resources, and their association with honey production across 16 apiaries. Beekeeping was primarily carried out by experienced producers relying on family labor. Apis mellifera…",
+   "url": "https://doi.org/10.15446/acag.v75n1.128227",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Forrageamento e recursos florais",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem ferrão (Meliponini)",
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Neotrópico (fora do Brasil)"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Forrageamento e recursos florais",
+    "Diversidade, amostragem e conservação",
+    "Polinização e agroecossistemas",
+    "Meliponicultura, mel e pólen"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.128227",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Meliponini",
+      "título"
+     ],
+     [
+      "Apis mellifera",
+      "título+resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.128253",
+   "titulo": "Interacción de Tetragonisca angustula (Latreille, 1811) (Apidae: Meliponini) con recursos florales disponibles en un sistema agroforestal de Tena, Cundinamarca, Andes orientales de Colombia",
+   "autores": "Elizabeth Centeno Martínez, Jenny Liliana García Morantes, Diego Alexander Hernández-Contreras",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Stingless bees are important pollinators in tropical ecosystems because of their contribution to biodiversity and the provision of ecosystem services. This study aimed to determine the floral resources used by Tetragonisca angustula in a coffee-based agroforestry system at La Palmera farm in Tena, Cundinamarca, in the eastern Colombian Andes. Vegetation was characterized using line transects, and pollen loads collected from the corbiculae of worker bees sampled between July and November 2019 were analyzed. Plant and palynological diversity were estimated using the Shannon-Wiener and Simpson…",
+   "url": "https://doi.org/10.15446/acag.v75n1.128253",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Forrageamento e recursos florais",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem ferrão (Meliponini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Neotrópico (fora do Brasil)"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Forrageamento e recursos florais",
+    "Diversidade, amostragem e conservação",
+    "Polinização e agroecossistemas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.128253",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Apidae",
+      "título"
+     ],
+     [
+      "Meliponini",
+      "título"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.1080/01916122.2026.2784109",
+   "titulo": "Pollen spectrum and floral resources associated with honey of Scaptotrigona nigrohirta Nogueira & Santos-Silva, 2022 in the eastern Amazon",
+   "autores": "Raylana Rodrigues da Fonseca, Vanessa Holanda Righetti de Abreu, Vanessa Ribeiro Matos, Ely Simone Cajueiro Gurgel",
+   "revista": "Palynology",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "1) ABSTRACTMelissopalynological analysis of stingless bee honey provides valuable insights into foraging preferences, trophic niche dynamics, and essential floral resources for sustainable meliponiculture in tropical ecosystems. This study characterized the pollen spectrum of Scaptotrigona nigrohirta Nogueira & Santos-Silva, 2022 honey in two traditional communities (Carão and Aldeia Solimões) within the Tapajós-Arapiuns Extractive Reserve, Brazilian Amazon. Samples were processed using standard acetolysis, and pollen grains were identified and grouped into conventional frequency classes.…",
+   "url": "https://doi.org/10.1080/01916122.2026.2784109",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Forrageamento e recursos florais",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem ferrão (Meliponini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Brasil"
+    ]
+   },
+   "issn": [
+    "0191-6122",
+    "1558-9188"
+   ],
+   "temas": [
+    "Forrageamento e recursos florais",
+    "Diversidade, amostragem e conservação",
+    "Meliponicultura, mel e pólen"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Scaptotrigona",
+      "título+resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.1016/j.ibmb.2026.104714",
+   "titulo": "Novel_circ_002691 regulates food wanting through the miR-375-3p/Ddc axis in Apis mellifera",
+   "autores": "Zun Wu, Zhuo Chen, Shuting Pu, Zhaoyang Zeng, Lingling He, Songkun Su et al.",
+   "revista": "Insect Biochemistry and Molecular Biology",
+   "data": "2026-12-01",
+   "ano": 2026,
+   "resumo": "The honeybee (Apis mellifera) is a key pollinator in global agriculture, and its foraging behavior influences crop production and ecosystem stability. Food wanting is a fundamental motivational state that drives foraging decisions, yet the circular RNAs (circRNAs) involved in its regulation and their underlying mechanisms remain largely unknown. Brain transcriptomic analysis of fed and starved honeybees identified 7,317 circRNAs, of which 142 were differentially expressed between the two feeding states. Competing endogenous RNA (ceRNA) network analysis revealed that the target genes of these…",
+   "url": "https://doi.org/10.1016/j.ibmb.2026.104714",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Comunicação, cognição e comportamento",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Experimento ou campo",
+     "Genética e molecular"
+    ],
+    "Região": [
+     "Região não citada"
+    ]
+   },
+   "issn": [
+    "0965-1748",
+    "1879-0240"
+   ],
+   "temas": [
+    "Comunicação, cognição e comportamento",
+    "Forrageamento e recursos florais",
+    "Polinização e agroecossistemas"
+   ],
+   "completa": false,
+   "tardio": true,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "palavras-chave"
+     ],
+     [
+      "honeybee",
+      "resumo"
+     ],
+     [
+      "honey bee",
+      "palavras-chave"
+     ],
+     [
+      "Apis mellifera",
+      "título+resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.127198",
+   "titulo": "Reproductive biology and pollination dependence of Passiflora maliformis L. (Passifloraceae) in commercial orchards of Colombia",
+   "autores": "John Ocampo, Johanna Torres, Adalberto Rodríguez-Carlosama",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-23",
+   "ano": 2026,
+   "resumo": "Passiflora maliformis L. (stone granadilla or cholupa) is a promising tropical fruit crop in Colombia due to its pleasant taste and nutritional content. Despite its importance, knowledge of its floral biology and pollination system remains limited. The study aimed to evaluate anthesis, floral visitors, and fruit set under five pollination treatments in commercial orchards (farms) located in Rivera, Huila, Colombia, at elevations of 595 m, 648 m and 898 m a. s. l. Anthesis followed a brief and synchronized morning pattern: flower opening began at 06:00 h, peaked between 07:00 h and 08:00 h (82…",
+   "url": "https://doi.org/10.15446/acag.v75n1.127198",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Diversidade, amostragem e conservação",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)",
+     "Solitárias",
+     "Abelhas das orquídeas (Euglossini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Neotrópico (fora do Brasil)"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Diversidade, amostragem e conservação",
+    "Polinização e agroecossistemas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.127198",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Apis mellifera",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Eulaema",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Xylocopa",
+      "resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.3390/insects0004711255",
+   "titulo": "Establishing a Citizen-Science-Based Bumblebee Monitoring Program: Conceptual and Practical Insights from a Multi-Country European Synthesis",
+   "autores": "Katharina Thierolf, Frank Sommerlandt, Demetra Rákosy, Kristin Szydlik, Win Vertommen, Pieter Vanormelingen et al.",
+   "revista": "Insects",
+   "data": "2026-12-23",
+   "ano": 2026,
+   "resumo": "Changing environmental conditions increasingly necessitate long-term collection of biodiversity data to assess and mitigate risks associated with the loss of ecosystem services. For ecosystem-service-providing organisms with extensive distribution ranges, cross-border monitoring data are particularly critical to enable robust assessments of population dynamics. Bumblebees are major pollinators of crops and wild plants in Europe, and many species exhibit such pan-continental population structures. Over recent years, several national citizen-science monitoring programs for bumblebees have been…",
+   "url": "https://doi.org/10.3390/insects0004711255",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Mamangavas (Bombini)"
+    ],
+    "Tipo de estudo": [
+     "Revisão ou síntese"
+    ],
+    "Região": [
+     "Europa"
+    ]
+   },
+   "issn": [
+    "2075-4450"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://www.mdpi.com/2075-4450/18/1/2/pdf",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bumblebee",
+      "título+resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.128235",
+   "titulo": "Insect visitors of Onopordum dissectum (Asteraceae) in Morocco",
+   "autores": "Aissa Saidi, Rachid Bouharroud, Rachid Boukhanfer",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Morocco harbors high Mediterranean biodiversity and important ecological resources. This study analyzed the insect visitors of Onopordum dissectum Murb. subsp. Dissectum (Asteraceae), a native species occurring in the Sous-Massa region, through morning observations of insects visiting its flowers. Several species belonging to four distinct taxonomic orders were identified. Coleoptera included Blitopertha lineolata, Hoplia Africana, Oxythyrea funesta, Prionychus anthracinus, and Protaetia morio; Hymenoptera included Apis mellifera, Andrena spp., Bombus terrestris, Dasypoda spp., Polistes…",
+   "url": "https://doi.org/10.15446/acag.v75n1.128235",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Mamangavas (Bombini)",
+     "Apis (Apini)",
+     "Solitárias"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Região não citada"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.128235",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "Apis mellifera",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Bombus",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Andrena",
+      "resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.128231",
+   "titulo": "Uso de recursos no florales por abejas urbanas: respuestas al color y tamaño del grano de maíz en comederos para aves",
+   "autores": "Maria José Arango Rodríguez, Luisa María Cortés García, Valeria Valencia Agudelo, Oscar Humberto Marín‐Gómez",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Urban expansion has transformed resource availability for pollinators, which may supplement their diets with artificial sources such as those provided at bird feeders. Under optimal foraging theory, the physical characteristics of a resource may influence its selection by bees. This study evaluated the effects of corn grain color and particle size on the visitation rate of three bee species to bird feeders on the campus of Universidad del Quindío, Armenia, Colombia. A factorial design with four treatments combining color (yellow or white) and particle size (crushed or powdered) was used, and…",
+   "url": "https://doi.org/10.15446/acag.v75n1.128231",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Forrageamento e recursos florais",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem ferrão (Meliponini)",
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Neotrópico (fora do Brasil)"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Forrageamento e recursos florais",
+    "Ecologia urbana de abelhas",
+    "Diversidade, amostragem e conservação"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.128231",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Meliponini",
+      "resumo"
+     ],
+     [
+      "Apis mellifera",
+      "resumo+palavras-chave"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.1155/vmi/2320361",
+   "titulo": "Therapeutic Efficacy of Bee Venom on Biochemical, Genotoxicity, and Histopathological Parameters in Alloxan-Induced Diabetic Mice",
+   "autores": "Ethaeb AM, Hussen TJ, Al-Shaeli SJJ, Gharban HAJ",
+   "revista": "MED",
+   "data": "2026-12-23",
+   "ano": 2026,
+   "resumo": "BackgroundBee venom (BV) has recently been emerging as novel therapy for diabetes; however, its efficacy requires accurate validation.ObjectivesThe study evaluated the BV effect in diabetes mice by measuring insulin and glucose levels, hepatic and renal function markers, oxidant/antioxidant markers, DNA damage, and histopathological changes in hepatic and renal tissues.MethodsAdult 20 male mice were divided equally into four groups of five mice per group: control (CG), diabetic (DG), diabetic treated with a low dose of BV (LBVG; 0.5 mg/kg body weight, intraperitoneally [IP]), and diabetic…",
+   "url": "https://doi.org/10.1155/vmi/2320361",
+   "citacoes": 0,
+   "fonte": "Europe PMC",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem grupo identificado"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Região não citada"
+    ]
+   },
+   "issn": [
+    "2090-8113",
+    "2042-0048"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "título"
+     ]
+    ],
+    "fonte": "Europe PMC"
+   }
+  },
+  {
+   "key": "doi:10.3390/ani0004704033",
+   "titulo": "Recurrent Episodes of Presumed Anaphylaxis-Associated Hemoperitoneum in a Dog: A Case Report",
+   "autores": "Selapoom Pairor, Nitid Markmee, Chitasuda Ounprasert, Piyathip Chuchalermporn, Nutnicha Prakaikowit, Phongsak Chanloinapha et al.",
+   "revista": "Animals",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "A 10-month-old intact female crossbreed dog presented with acute lethargy, weakness, and hypotension following possible contact with a honeycomb and honey bees. Abdominal ultrasonography showed peritoneal effusion and gallbladder wall edema. Grossly bloody, non-clotting fluid and comparative peritoneal-fluid and peripheral packed cell volume (PCV) findings were suggestive of hemoperitoneum. Initial PCV was within the reference interval; plasma protein was decreased and alanine aminotransferase (ALT) activity markedly increased. Coagulation times and fibrinogen were within reference intervals…",
+   "url": "https://doi.org/10.3390/ani0004704033",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Região não citada"
+    ]
+   },
+   "issn": [
+    "2076-2615"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.3390/ani0004704033",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "honey bee",
+      "resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.128204",
+   "titulo": "Recursos florales usados por Tetragonisca angustula (Latreille, 1811): análisis melisopalinológico y calendario floral en un campus universitario de Colombia",
+   "autores": "Angie Alexandra Arboleda González, Jhon Alejandro Gonzalez Jacobo, Hilda Rocío Mosquera-Mosquera, Leidy Salamanca",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Stingless bees (Meliponini) play a pivotal role in the pollination of tropical ecosystems; however, knowledge of their trophic interactions in Colombian urban landscapes remains limited. This study aimed to identify the floral resources used by Tetragonisca angustula (Latreille, 1811) through melissopalynological analysis and to assess their temporal availability using a floral calendar on the campus of the Unidad Central del Valle del Cauca (UCEVA), Tuluá, Colombia, within a remnant of tropical dry forest. A floristic inventory recorded 1414 trees representing 81 species and 29 botanical…",
+   "url": "https://doi.org/10.15446/acag.v75n1.128204",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Forrageamento e recursos florais",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem ferrão (Meliponini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Neotrópico (fora do Brasil)"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Forrageamento e recursos florais",
+    "Ecologia urbana de abelhas",
+    "Diversidade, amostragem e conservação",
+    "Meliponicultura, mel e pólen"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.128204",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "bee",
+      "resumo+palavras-chave"
+     ],
+     [
+      "Meliponini",
+      "resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.15446/acag.v75n1.128203",
+   "titulo": "Visitantes florales: potenciales polinizadores de Espeletia hartwegiana Sch. Bip. ex Cuatrec. (Asteraceae) en el sector San Rafael en el Parque Nacional Natural Puracé, Cauca, Colombia",
+   "autores": "Cristiam Eduardo Castro-Cardozo, Diomar Castro Fierro, María Cristina Gallego-Ropero",
+   "revista": "Acta Agronómica",
+   "data": "2026-12-23",
+   "ano": 2026,
+   "resumo": "Currently, páramo ecosystems face increasing threats from climate change and anthropogenic activities such as livestock grazing, mining, and agricultural expansion. Species such as frailejones are particularly vulnerable to these pressures, as their ecological interactions, including pollination, may also be affected. In this context, this study aimed to evaluate the composition, structure, and pollen loads of the floral visitor and potential pollinator community in the San Rafael sector of Puracé National Natural Park in October 2023 and February 2024. Data were collected through manual…",
+   "url": "https://doi.org/10.15446/acag.v75n1.128203",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Mamangavas (Bombini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Neotrópico (fora do Brasil)"
+    ]
+   },
+   "issn": [
+    "0120-2812",
+    "2323-0118"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.15446/acag.v75n1.128203",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "Apidae",
+      "resumo"
+     ],
+     [
+      "Bombus",
+      "resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.1108/sasbe-07-2026-0695",
+   "titulo": "An integrated microclimate-aware decision support framework for balancing outdoor thermal stress and operational carbon emissions in precinct retrofit",
+   "autores": "Azadeh Taghvaie, Behzad Rismanchi, Dominik Holzer, Subbu Sethuvenkatraman",
+   "revista": "Smart and Sustainable Built Environment",
+   "data": "2026-12-25",
+   "ano": 2026,
+   "resumo": "Purpose Urban microclimate acts as a coupling mechanism between pedestrian thermal stress and building-related operational CO2e emissions. Although building retrofit interventions can influence both performance outcomes, retrofit decision-making often remains fragmented across assessment domains and retrofit variables. This study aims to develop a microclimate-aware decision support framework for precinct retrofit to balance outdoor thermal stress and operational CO2e emissions. Design/methodology/approach A parametric co-simulation and sampling pipeline was developed by integrating Python…",
+   "url": "https://doi.org/10.1108/sasbe-07-2026-0695",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Modelagem ou simulação"
+    ],
+    "Região": [
+     "Região não citada"
+    ]
+   },
+   "issn": [
+    "2046-6099",
+    "2046-6102"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.1108/sasbe-07-2026-0695",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "honeybee",
+      "resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.5511/plantbiotechnology.26.1102a",
+   "titulo": "Biosynthesis of prenylated flavonoids by two membrane-bound prenyltransferases in glandular trichomes of Macaranga tanarius",
+   "autores": "Ryosuke Munakata, Yoko Maeda, Ryo Shimizu, Akifumi Sugiyama, Shigenori Kumazawa, Shuichi Fukumoto et al.",
+   "revista": "Plant Biotechnology",
+   "data": "2026-12-24",
+   "ano": 2026,
+   "resumo": "Macaranga tanarius (Euphorbiaceae), a myrmecophilic plant grown in subtropical countries, was identified as a source of Okinawan propolis, a honeybee product, which is glandular trichomes developed on the surface of the fruits. This tissue contains a high amount of characteristic geranylated flavonoids known as nymphaeols (nymphaeol A–C and isonymphaeol B), which exhibit strong antioxidant activity. In this study, we characterized the structure of glandular trichomes of M. tanarius, showing that they are sac-like structures containing drupelet-like aggregates of secretary cells, and a…",
+   "url": "https://doi.org/10.5511/plantbiotechnology.26.1102a",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Apis (Apini)"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Região não citada"
+    ]
+   },
+   "issn": [
+    "1342-4580",
+    "1347-6114"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "https://doi.org/10.5511/plantbiotechnology.26.1102a",
+   "motivo": {
+    "via": "busca",
+    "achou": [
+     [
+      "honeybee",
+      "resumo"
+     ]
+    ],
+    "fonte": "OpenAlex"
+   }
+  },
+  {
+   "key": "doi:10.1016/s1473-3099(26)00646-8",
+   "titulo": "Resurgence of mpox in Brazil",
+   "autores": "Tony Kirby",
+   "revista": "The Lancet Infectious Diseases",
+   "data": "2026-12-23",
+   "ano": 2026,
+   "resumo": "",
+   "url": "https://doi.org/10.1016/s1473-3099(26)00646-8",
+   "citacoes": 0,
+   "fonte": "OpenAlex",
+   "topico": "Outros temas de abelhas",
+   "tipo": "novo",
+   "adicionado": "2026-12-25",
+   "facetas": {
+    "Abelha": [
+     "Sem grupo identificado"
+    ],
+    "Tipo de estudo": [
+     "Não identificado"
+    ],
+    "Região": [
+     "Brasil"
+    ]
+   },
+   "issn": [
+    "1473-3099",
+    "1474-4457"
+   ],
+   "temas": [
+    "Outros temas de abelhas"
+   ],
+   "completa": false,
+   "tardio": false,
+   "oa_url": "",
+   "motivo": {
+    "via": "busca",
+    "achou": [],
+    "fonte": "OpenAlex"
+   }
   }
  ],
  "fila_classicos": {
@@ -65412,7 +66005,7 @@
     "resumo": "Bees are subject to numerous pressures in the modern world. The abundance and diversity of flowers has declined; bees are chronically exposed to cocktails of agrochemicals, and they are simultaneously exposed to novel parasites accidentally spread by humans. Climate change is likely to exacerbate these problems in the future. Stressors do not act in isolation; for example, pesticide exposure can impair both detoxification mechanisms and immune responses, rendering bees more susceptible to parasites. It seems certain that chronic exposure to multiple interacting stressors is driving honey bee c",
     "doi": "10.1126/science.1255957",
     "url": "https://doi.org/10.1126/science.1255957",
-    "citacoes": 5039,
+    "citacoes": 5042,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -65457,7 +66050,7 @@
      "contexto": [
       "climate change"
      ],
-     "citacoes": 5039
+     "citacoes": 5042
     }
    },
    {
@@ -65525,7 +66118,7 @@
     "resumo": "Honeybees Can't Do It Alone The majority of food crops require pollination to set fruit with the honeybee providing a pollination workhorse, with both feral and managed populations an integral component of crop management (see the Perspective by Tylianakis, published online 28 February). Garibaldi et al. (p. 1608, published online 28 February) now show that wild pollinators are also a vital part of our crop systems. In more than 40 important crops grown worldwide, wild pollinators improved pollination efficiency, increasing fruit set by twice that facilitated by honeybees. Burkle et al. (p. 16",
     "doi": "10.1126/science.1230200",
     "url": "https://doi.org/10.1126/science.1230200",
-    "citacoes": 3533,
+    "citacoes": 3537,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -65568,7 +66161,7 @@
      "contexto": [
       "climate change"
      ],
-     "citacoes": 3533
+     "citacoes": 3537
     }
    },
    {
@@ -65589,7 +66182,7 @@
     "resumo": "Honeybees Can't Do It Alone The majority of food crops require pollination to set fruit with the honeybee providing a pollination workhorse, with both feral and managed populations an integral component of crop management (see the Perspective by Tylianakis, published online 28 February). Garibaldi et al. (p. 1608, published online 28 February) now show that wild pollinators are also a vital part of our crop systems. In more than 40 important crops grown worldwide, wild pollinators improved pollination efficiency, increasing fruit set by twice that facilitated by honeybees. Burkle et al. (p. 16",
     "doi": "10.1126/science.1232728",
     "url": "https://doi.org/10.1126/science.1232728",
-    "citacoes": 1400,
+    "citacoes": 1402,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -65634,7 +66227,7 @@
      "contexto": [
       "climate change"
      ],
-     "citacoes": 1400
+     "citacoes": 1402
     }
    },
    {
@@ -65652,7 +66245,7 @@
     "resumo": "",
     "doi": "10.1007/s10098-010-0338-9",
     "url": "https://doi.org/10.1007/s10098-010-0338-9",
-    "citacoes": 1121,
+    "citacoes": 1122,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -65694,7 +66287,7 @@
      "tema": "Termorregulação, tolerância térmica e clima",
      "termos": [],
      "contexto": [],
-     "citacoes": 1121
+     "citacoes": 1122
     }
    },
    {
@@ -65912,7 +66505,7 @@
     "resumo": "",
     "doi": "10.1051/apido:2006026",
     "url": "https://doi.org/10.1051/apido:2006026",
-    "citacoes": 701,
+    "citacoes": 702,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -65950,7 +66543,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 701
+     "citacoes": 702
     }
    },
    {
@@ -66107,7 +66700,7 @@
     "resumo": "A honey bee colony is characterized by high genetic diversity among its workers, generated by high levels of multiple mating by its queen. Few clear benefits of this genetic diversity are known. Here we show that brood nest temperatures in genetically diverse colonies (i.e., those sired by several males) tend to be more stable than in genetically uniform ones (i.e., those sired by one male). One reason this increased stability arises is because genetically determined diversity in workers' temperature response thresholds modulates the hive-ventilating behavior of individual workers, preventing ",
     "doi": "10.1126/science.1096340",
     "url": "https://doi.org/10.1126/science.1096340",
-    "citacoes": 579,
+    "citacoes": 580,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -66148,7 +66741,7 @@
       "thermoregulation",
       "nest temperature"
      ],
-     "citacoes": 579
+     "citacoes": 580
     }
    },
    {
@@ -66305,7 +66898,7 @@
     "resumo": "The widespread contamination of ecosystems with pesticides around the world is evident (Shunthirasingham et al. 2010, Hoferkamp et al. 2010, Stehle & Schulz 2015a, Ferrario et al. 2017, Hvězdová et al. 2018, Silva et al. 2019). Pesticide effects on the physiology, activity and diversity of various aquatic and terrestrial non-target organisms is addressed by numerous studies, and many new aspects are also described in this Research Topic (hyperlink: https://www.frontiersin.org/research-topics/4605/non-target-effects-of-pesticides-on-organisms-inhabiting-agroecosystems).We currently observe a de",
     "doi": "10.3389/fenvs.2019.00177",
     "url": "https://doi.org/10.3389/fenvs.2019.00177",
-    "citacoes": 446,
+    "citacoes": 447,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -66353,7 +66946,7 @@
      "contexto": [
       "climate change"
      ],
-     "citacoes": 446
+     "citacoes": 447
     }
    },
    {
@@ -66566,7 +67159,7 @@
     "resumo": "To investigate the possible consequences of brood-temperature regulation in honey bee colonies on the quality of behavioral performance of adults, we placed honey bee pupae in incubators and allowed them to develop at temperatures held constant at 32 degrees C, 34.5 degrees C, and 36 degrees C. This temperature range occurs naturally within hives. On emergence, the young adult bees were marked and introduced into foster colonies housed in normal and observation hives and allowed to live out their lives. No obvious difference in within-hive behavior was noted between the temperature-treated bee",
     "doi": "10.1073/pnas.1232346100",
     "url": "https://doi.org/10.1073/pnas.1232346100",
-    "citacoes": 411,
+    "citacoes": 412,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -66606,7 +67199,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 411
+     "citacoes": 412
     }
    },
    {
@@ -66707,7 +67300,7 @@
     "resumo": "Bumble bees represent one of the most important groups of pollinators. In addition to their ecological and economic relevance, they are also a highly charismatic group which can help to increase the interest of people in realizing, enjoying and conserving natural systems. However, like most animals, bum- ble bees are sensitive to climate. In this atlas, maps depicting potential risks of climate change for bumble bees are shown together with informative summary statistics, ecological background information and a picture of each European species. Thanks to the EU FP7 project STEP, the authors ga",
     "doi": "10.3897/biorisk.10.4749",
     "url": "https://doi.org/10.3897/biorisk.10.4749",
-    "citacoes": 373,
+    "citacoes": 374,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -66749,7 +67342,7 @@
      "contexto": [
       "climate change"
      ],
-     "citacoes": 373
+     "citacoes": 374
     }
    },
    {
@@ -67605,7 +68198,7 @@
     "resumo": "",
     "doi": "10.1038/nature05260",
     "url": "https://doi.org/10.1038/nature05260",
-    "citacoes": 2111,
+    "citacoes": 2112,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -67656,7 +68249,7 @@
      "tema": "Comportamento social, castas e divisão de trabalho",
      "termos": [],
      "contexto": [],
-     "citacoes": 2111
+     "citacoes": 2112
     }
    },
    {
@@ -67870,7 +68463,7 @@
     "resumo": "",
     "doi": "10.1038/nature11585",
     "url": "https://doi.org/10.1038/nature11585",
-    "citacoes": 1282,
+    "citacoes": 1283,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -67911,7 +68504,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1282
+     "citacoes": 1283
     }
    },
    {
@@ -68085,7 +68678,7 @@
     "resumo": "In recent years, honeybees (Apis mellifera) have been strangely disappearing from their hives, and strong colonies have suddenly become weak and died. The precise aetiology underlying the disappearance of the bees remains a mystery. However, during the same period, Nosema ceranae, a microsporidium of the Asian bee Apis cerana, seems to have colonized A. mellifera, and it's now frequently detected all over the world in both healthy and weak honeybee colonies. For first time, we show that natural N. ceranae infection can cause the sudden collapse of bee colonies, establishing a direct correlatio",
     "doi": "10.1111/j.1462-2920.2008.01687.x",
     "url": "https://doi.org/10.1111/j.1462-2920.2008.01687.x",
-    "citacoes": 947,
+    "citacoes": 948,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -68127,7 +68720,7 @@
      "contexto": [
       "queen"
      ],
-     "citacoes": 947
+     "citacoes": 948
     }
    },
    {
@@ -68147,7 +68740,7 @@
     "resumo": "",
     "doi": "10.1016/j.leaqua.2015.12.007",
     "url": "https://doi.org/10.1016/j.leaqua.2015.12.007",
-    "citacoes": 940,
+    "citacoes": 941,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -68189,7 +68782,7 @@
      "contexto": [
       "queen"
      ],
-     "citacoes": 940
+     "citacoes": 941
     }
    },
    {
@@ -68219,7 +68812,7 @@
     "resumo": "",
     "doi": "10.1051/apido/2010014",
     "url": "https://doi.org/10.1051/apido/2010014",
-    "citacoes": 873,
+    "citacoes": 874,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -68262,7 +68855,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 873
+     "citacoes": 874
     }
    },
    {
@@ -68743,7 +69336,7 @@
     "resumo": "Research on aging shows that regulatory pathways of fertility and senescence are closely interlinked. However, evolutionary theories on social species propose that lifelong care for offspring can shape the course of senescence beyond the restricted context of reproductive capability. These observations suggest that control circuits of aging are remodeled in social organisms with continuing care for offspring. Here, we studied a circuit of aging in the honey bee (Apis mellifera). The bee is characterized by the presence of a long-lived reproductive queen caste and a shorter-lived caste of femal",
     "doi": "10.1073/pnas.0502681103",
     "url": "https://doi.org/10.1073/pnas.0502681103",
-    "citacoes": 691,
+    "citacoes": 692,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -68788,7 +69381,7 @@
       "caste",
       "queen"
      ],
-     "citacoes": 691
+     "citacoes": 692
     }
    },
    {
@@ -68807,7 +69400,7 @@
     "resumo": "",
     "doi": "10.1038/40130",
     "url": "https://doi.org/10.1038/40130",
-    "citacoes": 634,
+    "citacoes": 635,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -68844,7 +69437,7 @@
      "tema": "Comportamento social, castas e divisão de trabalho",
      "termos": [],
      "contexto": [],
-     "citacoes": 634
+     "citacoes": 635
     }
    },
    {
@@ -69312,7 +69905,7 @@
     "resumo": "A honey bee colony is characterized by high genetic diversity among its workers, generated by high levels of multiple mating by its queen. Few clear benefits of this genetic diversity are known. Here we show that brood nest temperatures in genetically diverse colonies (i.e., those sired by several males) tend to be more stable than in genetically uniform ones (i.e., those sired by one male). One reason this increased stability arises is because genetically determined diversity in workers' temperature response thresholds modulates the hive-ventilating behavior of individual workers, preventing ",
     "doi": "10.1126/science.1096340",
     "url": "https://doi.org/10.1126/science.1096340",
-    "citacoes": 579,
+    "citacoes": 580,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -69352,7 +69945,7 @@
      "contexto": [
       "queen"
      ],
-     "citacoes": 579
+     "citacoes": 580
     }
    },
    {
@@ -69513,7 +70106,7 @@
     "resumo": "Insect guts present distinctive environments for microbial colonization, and bacteria in the gut potentially provide many beneficial services to their hosts. Insects display a wide range in degree of dependence on gut bacteria for basic functions. Most insect guts contain relatively few microbial species as compared to mammalian guts, but some insects harbor large gut communities of specialized bacteria. Others are colonized only opportunistically and sparsely by bacteria common in other environments. Insect digestive tracts vary extensively in morphology and physicochemical properties, factor",
     "doi": "10.1111/1574-6976.12025",
     "url": "https://doi.org/10.1111/1574-6976.12025",
-    "citacoes": 2965,
+    "citacoes": 2969,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -69560,7 +70153,7 @@
      "contexto": [
       "communication"
      ],
-     "citacoes": 2965
+     "citacoes": 2969
     }
    },
    {
@@ -69640,7 +70233,7 @@
     "resumo": "Neonicotinoid insecticides are successfully applied to control pests in a variety of agricultural crops; however, they may not only affect pest insects but also non-target organisms such as pollinators. This review summarizes, for the first time, 15 years of research on the hazards of neonicotinoids to bees including honey bees, bumble bees and solitary bees. The focus of the paper is on three different key aspects determining the risks of neonicotinoid field concentrations for bee populations: (1) the environmental neonicotinoid residue levels in plants, bees and bee products in relation to p",
     "doi": "10.1007/s10646-012-0863-x",
     "url": "https://doi.org/10.1007/s10646-012-0863-x",
-    "citacoes": 1315,
+    "citacoes": 1319,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -69691,7 +70284,7 @@
       "learning",
       "memory"
      ],
-     "citacoes": 1315
+     "citacoes": 1319
     }
    },
    {
@@ -69711,7 +70304,7 @@
     "resumo": "",
     "doi": "10.1038/nature11585",
     "url": "https://doi.org/10.1038/nature11585",
-    "citacoes": 1282,
+    "citacoes": 1283,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -69752,7 +70345,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1282
+     "citacoes": 1283
     }
    },
    {
@@ -69770,7 +70363,7 @@
     "resumo": "In recent years, the concept of self-organization has been used to understand collective behaviour of animals. The central tenet of self-organization is that simple repeated interactions between individuals can produce complex adaptive patterns at the level of the group. Inspiration comes from patterns seen in physical systems, such as spiralling chemical waves, which arise without complexity at the level of the individual units of which the system is composed. The suggestion is that biological structures such as termite mounds, ant trail networks and even human crowds can be explained in term",
     "doi": "10.1098/rstb.2005.1733",
     "url": "https://doi.org/10.1098/rstb.2005.1733",
-    "citacoes": 1221,
+    "citacoes": 1224,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -69813,7 +70406,7 @@
       "pheromone",
       "collective behaviour"
      ],
-     "citacoes": 1221
+     "citacoes": 1224
     }
    },
    {
@@ -69909,7 +70502,7 @@
     "resumo": "The desire to understand how the brain generates and patterns behavior has driven rapid methodological innovation in tools to quantify natural animal behavior. While advances in deep learning and computer vision have enabled markerless pose estimation in individual animals, extending these to multiple animals presents unique challenges for studies of social behaviors or animals in their natural environments. Here we present Social LEAP Estimates Animal Poses (SLEAP), a machine learning system for multi-animal pose tracking. This system enables versatile workflows for data labeling, model train",
     "doi": "10.1038/s41592-022-01426-1",
     "url": "https://doi.org/10.1038/s41592-022-01426-1",
-    "citacoes": 1194,
+    "citacoes": 1195,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -69954,7 +70547,7 @@
      "contexto": [
       "learning"
      ],
-     "citacoes": 1194
+     "citacoes": 1195
     }
    },
    {
@@ -70119,7 +70712,7 @@
     "resumo": "",
     "doi": "10.1016/0149-7634(94)90023-x",
     "url": "https://doi.org/10.1016/0149-7634(94)90023-x",
-    "citacoes": 991,
+    "citacoes": 993,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -70156,7 +70749,7 @@
      "tema": "Comunicação, cognição e comportamento",
      "termos": [],
      "contexto": [],
-     "citacoes": 991
+     "citacoes": 993
     }
    },
    {
@@ -70175,7 +70768,7 @@
     "resumo": "In a fragmented, dry subtropical forest in northwestern Argentina, we compared pollination levels, fruit set, and seed set among small (<1 ha) forest fragments, large (>2 ha) fragments, and continuous forest in 16 plant species representing a wide range of pollination systems, breeding systems, and growth forms. For three species, Prosopis nigra (Mimosoideae), Cercidium australe (Caesalpinoideae), and Atamisquea emarginata (Capparaceae), the three treatments were replicated across four sites; we achieved less replication for other species. Because comparisons between forest and fragment popula",
     "doi": "10.2307/1939538",
     "url": "https://doi.org/10.2307/1939538",
-    "citacoes": 977,
+    "citacoes": 978,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -70221,7 +70814,7 @@
      "contexto": [
       "recruitment"
      ],
-     "citacoes": 977
+     "citacoes": 978
     }
    },
    {
@@ -70240,7 +70833,7 @@
     "resumo": "1. Waggle dances of honey‐bees (Apis mellifera L.) were decoded to determine where and how far the bees foraged during the blooming of heather (Calluna vulgaris L.) in August 1996 using a hive located in Sheffield, UK, east of the heather moors. The median distance foraged was 6·1 km, and the mean 5·5 km. Only 10% of the bees foraged within 0·5 km of the hive whereas 50% went more than 6 km, 25% more than 7·5 km and 10% more than 9·5 km from the hive. 2. These results are in sharp contrast with previous studies in which foraging distances were much closer to the hive. In May 1997 the mean fora",
     "doi": "10.1046/j.1365-2435.2000.00443.x",
     "url": "https://doi.org/10.1046/j.1365-2435.2000.00443.x",
-    "citacoes": 955,
+    "citacoes": 956,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -70279,7 +70872,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 955
+     "citacoes": 956
     }
    },
    {
@@ -70670,7 +71263,7 @@
     "resumo": "",
     "doi": "10.1007/bf00175101",
     "url": "https://doi.org/10.1007/bf00175101",
-    "citacoes": 690,
+    "citacoes": 691,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -70708,7 +71301,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 690
+     "citacoes": 691
     }
    },
    {
@@ -71176,7 +71769,7 @@
     "resumo": "",
     "doi": "10.1038/nature03526",
     "url": "https://doi.org/10.1038/nature03526",
-    "citacoes": 608,
+    "citacoes": 609,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -71212,7 +71805,7 @@
      "tema": "Comunicação, cognição e comportamento",
      "termos": [],
      "contexto": [],
-     "citacoes": 608
+     "citacoes": 609
     }
    },
    {
@@ -71232,7 +71825,7 @@
     "resumo": "In swarm robotics multiple robots collectively solve problems by forming advantageous structures and behaviors similar to the ones observed in natural systems, such as swarms of bees, birds, or fish. However, the step to industrial applications has not yet been made successfully. Literature is light on real-world swarm applications that apply actual swarm algorithms. Typically, only parts of swarm algorithms are used which we refer to as basic swarm behaviors. In this paper we collect and categorize these behaviors into spatial organization, navigation, decision making, and miscellaneous. This",
     "doi": "10.3389/frobt.2020.00036",
     "url": "https://doi.org/10.3389/frobt.2020.00036",
-    "citacoes": 604,
+    "citacoes": 605,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -71274,7 +71867,7 @@
      "contexto": [
       "communication"
      ],
-     "citacoes": 604
+     "citacoes": 605
     }
    },
    {
@@ -71549,7 +72142,7 @@
     "resumo": "",
     "doi": "10.1007/s00442-007-0752-9",
     "url": "https://doi.org/10.1007/s00442-007-0752-9",
-    "citacoes": 2207,
+    "citacoes": 2208,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -71591,7 +72184,7 @@
       "foraging",
       "foraging range"
      ],
-     "citacoes": 2207
+     "citacoes": 2208
     }
    },
    {
@@ -71708,7 +72301,7 @@
     "resumo": "",
     "doi": "10.1038/nature05260",
     "url": "https://doi.org/10.1038/nature05260",
-    "citacoes": 2111,
+    "citacoes": 2112,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -71759,7 +72352,7 @@
      "tema": "Forrageamento e recursos florais",
      "termos": [],
      "contexto": [],
-     "citacoes": 2111
+     "citacoes": 2112
     }
    },
    {
@@ -71786,7 +72379,7 @@
     "resumo": "Bad News for Bees Neonicotinoid insecticides were introduced in the early 1990s and have become one of the most widely used crop pesticides in the world. These compounds act on the insect central nervous system, and they have been shown to be persistent in the environment and in plant tissues. Recently, there have been controversial connections made between neonicotinoids and pollinator deaths, but the mechanisms underlying these potential deaths have remained unknown. Whitehorn et al. (p. 351, published online 29 March) exposed developing colonies of bumble bees to low levels of the neonicoti",
     "doi": "10.1126/science.1215039",
     "url": "https://doi.org/10.1126/science.1215039",
-    "citacoes": 1902,
+    "citacoes": 1903,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -71831,7 +72424,7 @@
      "contexto": [
       "foraging"
      ],
-     "citacoes": 1902
+     "citacoes": 1903
     }
    },
    {
@@ -72025,7 +72618,7 @@
     "resumo": "Most ecological processes and interactions depend on scales much larger than a single habitat, and therefore it is important to link spatial patterns and ecological processes at a landscape scale. Here, we analyzed the effects of landscape context on the distribution of bees (Hymenoptera: Apoidea) at multiple spatial scales with respect to the following hypotheses: (1) Local abundance and diversity of bees increase with increasing proportion of the surrounding seminatural habitats. (2) Solitary wild bees, bumble bees, and honey bees respond to landscape context at different spatial scales. We ",
     "doi": "10.1890/0012-9658(2002)083[1421:sdeolc]2.0.co;2",
     "url": "https://doi.org/10.1890/0012-9658(2002)083[1421:sdeolc]2.0.co;2",
-    "citacoes": 1597,
+    "citacoes": 1598,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -72071,7 +72664,7 @@
      "contexto": [
       "foraging"
      ],
-     "citacoes": 1597
+     "citacoes": 1598
     }
    },
    {
@@ -72154,7 +72747,7 @@
     "resumo": "",
     "doi": "10.1051/apido/2010012",
     "url": "https://doi.org/10.1051/apido/2010012",
-    "citacoes": 1451,
+    "citacoes": 1453,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -72198,7 +72791,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1451
+     "citacoes": 1453
     }
    },
    {
@@ -72219,7 +72812,7 @@
     "resumo": "Neonicotinoid insecticides are successfully applied to control pests in a variety of agricultural crops; however, they may not only affect pest insects but also non-target organisms such as pollinators. This review summarizes, for the first time, 15 years of research on the hazards of neonicotinoids to bees including honey bees, bumble bees and solitary bees. The focus of the paper is on three different key aspects determining the risks of neonicotinoid field concentrations for bee populations: (1) the environmental neonicotinoid residue levels in plants, bees and bee products in relation to p",
     "doi": "10.1007/s10646-012-0863-x",
     "url": "https://doi.org/10.1007/s10646-012-0863-x",
-    "citacoes": 1315,
+    "citacoes": 1319,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -72269,7 +72862,7 @@
      "contexto": [
       "foraging"
      ],
-     "citacoes": 1315
+     "citacoes": 1319
     }
    },
    {
@@ -72289,7 +72882,7 @@
     "resumo": "",
     "doi": "10.1038/nature11585",
     "url": "https://doi.org/10.1038/nature11585",
-    "citacoes": 1282,
+    "citacoes": 1283,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -72330,7 +72923,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1282
+     "citacoes": 1283
     }
    },
    {
@@ -72404,7 +72997,7 @@
     "resumo": "In recent years, the concept of self-organization has been used to understand collective behaviour of animals. The central tenet of self-organization is that simple repeated interactions between individuals can produce complex adaptive patterns at the level of the group. Inspiration comes from patterns seen in physical systems, such as spiralling chemical waves, which arise without complexity at the level of the individual units of which the system is composed. The suggestion is that biological structures such as termite mounds, ant trail networks and even human crowds can be explained in term",
     "doi": "10.1098/rstb.2005.1733",
     "url": "https://doi.org/10.1098/rstb.2005.1733",
-    "citacoes": 1221,
+    "citacoes": 1224,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -72446,7 +73039,7 @@
      "contexto": [
       "foraging"
      ],
-     "citacoes": 1221
+     "citacoes": 1224
     }
    },
    {
@@ -72472,7 +73065,7 @@
     "resumo": "Gordon Allen‐Wardell, BeeMaster, Inc., 1665, E. 18th St., #209, Tucson, AZ 85719, U.S.A. Peter Bernhardt, Department of Biology, St. Louis University, 3507, LaClede, St. Louis, MO 63101‐2010, U.S.A. Ron Bitner, International Pollination Systems, 16645, Plum Rd., Caldwell, ID 83605, U.S.A. Alberto Burquez, Instituto de Ecologia, Unam, Apartado Postal Hermosilo, Sonora 83000, Mexico Stephen Buchmann, USDA/ARS, 2000, E. Allen Rd., Tucson, AZ 85719, U.S.A. James Cane, USDA/ARS Bee Biology and Systematics Lab, Utah State University, Logan, UT 84322‐5310, U.S.A. Paul Allen Cox, National Tropical Bot",
     "doi": "10.1111/j.1523-1739.1998.97154.x",
     "url": "https://doi.org/10.1111/j.1523-1739.1998.97154.x",
-    "citacoes": 1208,
+    "citacoes": 1209,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -72515,7 +73108,7 @@
      "contexto": [
       "nectar"
      ],
-     "citacoes": 1208
+     "citacoes": 1209
     }
    },
    {
@@ -72533,7 +73126,7 @@
     "resumo": "'Coevolution' may be usefully defined as an evolutionary change in a trait of the individuals in one population in response to a trait of the individuals of a second population, followed by an evolutionary response by the second population to the change in the first. 'Diffuse coevolution' occurs when either or both populations in the above definition are represented by an array of populations that generate a selective pressure as a group. Ehrlich and Raven's (1964) classic paper on the interactions of butterflies and plants was the first essay explicitly focused on coevolution. However, they d",
     "doi": "10.1111/j.1558-5646.1980.tb04849.x",
     "url": "https://doi.org/10.1111/j.1558-5646.1980.tb04849.x",
-    "citacoes": 1207,
+    "citacoes": 1208,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -72574,7 +73167,7 @@
      "contexto": [
       "host plant"
      ],
-     "citacoes": 1207
+     "citacoes": 1208
     }
    },
    {
@@ -72657,7 +73250,7 @@
     "resumo": "Honey bee colonies are highly dependent upon the availability of floral resources from which they get the nutrients (notably pollen) necessary to their development and survival. However, foraging areas are currently affected by the intensification of agriculture and landscape alteration. Bees are therefore confronted to disparities in time and space of floral resource abundance, type and diversity, which might provide inadequate nutrition and endanger colonies. The beneficial influence of pollen availability on bee health is well-established but whether quality and diversity of pollen diets ca",
     "doi": "10.1371/journal.pone.0072016",
     "url": "https://doi.org/10.1371/journal.pone.0072016",
-    "citacoes": 1179,
+    "citacoes": 1180,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -72705,7 +73298,7 @@
       "foraging",
       "floral resources"
      ],
-     "citacoes": 1179
+     "citacoes": 1180
     }
    },
    {
@@ -72725,7 +73318,7 @@
     "resumo": "Swarm intelligence algorithms are a subset of the artificial intelligence (AI) field, which is increasing popularity in resolving different optimization problems and has been widely utilized in various applications. In the past decades, numerous swarm intelligence algorithms have been developed, including ant colony optimization (ACO), particle swarm optimization (PSO), artificial fish swarm (AFS), bacterial foraging optimization (BFO), and artificial bee colony (ABC). This review tries to review the most representative swarm intelligence algorithms in chronological order by highlighting the f",
     "doi": "10.1109/jas.2021.1004129",
     "url": "https://doi.org/10.1109/jas.2021.1004129",
-    "citacoes": 1148,
+    "citacoes": 1149,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -72765,7 +73358,7 @@
      "contexto": [
       "foraging"
      ],
-     "citacoes": 1148
+     "citacoes": 1149
     }
    },
    {
@@ -72971,6 +73564,69 @@
     }
    },
    {
+    "titulo": "Maximum foraging ranges in solitary bees: only few individuals have the capability to cover long foraging distances",
+    "autores": [
+     "Antonia Zurbuchen",
+     "Lisa Landert",
+     "Jeannine Klaiber",
+     "Antoine Müller",
+     "Silke Hein",
+     "Silvia Dorn"
+    ],
+    "revista": "Biological Conservation",
+    "issn": [
+     "0006-3207",
+     "1873-2917"
+    ],
+    "data": "2010-01-07",
+    "ano": 2010,
+    "resumo": "",
+    "doi": "10.1016/j.biocon.2009.12.003",
+    "url": "https://doi.org/10.1016/j.biocon.2009.12.003",
+    "citacoes": 1030,
+    "fonte": "OpenAlex",
+    "tipo": "article",
+    "palavras": [
+     "solitary bees",
+     "pollen foraging",
+     "host plants",
+     "body size",
+     "habitat conservation",
+     "distance threshold",
+     "Plant and animal studies",
+     "Insect and Arachnid Ecology and Behavior",
+     "Hymenoptera taxonomy and phylogeny"
+    ],
+    "oa": false,
+    "oa_url": "",
+    "criado": "2016-06-24T00:00:00",
+    "fonte_id": "S80660208",
+    "key": "doi:10.1016/j.biocon.2009.12.003",
+    "facetas": {
+     "Abelha": [
+      "Solitárias"
+     ],
+     "Tipo de estudo": [
+      "Não identificado"
+     ],
+     "Região": [
+      "Região não citada"
+     ]
+    },
+    "motivo": {
+     "via": "classico",
+     "tema": "Forrageamento e recursos florais",
+     "termos": [
+      "bee"
+     ],
+     "contexto": [
+      "foraging",
+      "foraging range"
+     ],
+     "citacoes": 1030
+    }
+   },
+   {
     "titulo": "The area requirements of an ecosystem service: crop pollination by native bee communities in California",
     "autores": [
      "Claire Kremen",
@@ -73035,69 +73691,6 @@
     }
    },
    {
-    "titulo": "Maximum foraging ranges in solitary bees: only few individuals have the capability to cover long foraging distances",
-    "autores": [
-     "Antonia Zurbuchen",
-     "Lisa Landert",
-     "Jeannine Klaiber",
-     "Antoine Müller",
-     "Silke Hein",
-     "Silvia Dorn"
-    ],
-    "revista": "Biological Conservation",
-    "issn": [
-     "0006-3207",
-     "1873-2917"
-    ],
-    "data": "2010-01-07",
-    "ano": 2010,
-    "resumo": "",
-    "doi": "10.1016/j.biocon.2009.12.003",
-    "url": "https://doi.org/10.1016/j.biocon.2009.12.003",
-    "citacoes": 1029,
-    "fonte": "OpenAlex",
-    "tipo": "article",
-    "palavras": [
-     "solitary bees",
-     "pollen foraging",
-     "host plants",
-     "body size",
-     "habitat conservation",
-     "distance threshold",
-     "Plant and animal studies",
-     "Insect and Arachnid Ecology and Behavior",
-     "Hymenoptera taxonomy and phylogeny"
-    ],
-    "oa": false,
-    "oa_url": "",
-    "criado": "2016-06-24T00:00:00",
-    "fonte_id": "S80660208",
-    "key": "doi:10.1016/j.biocon.2009.12.003",
-    "facetas": {
-     "Abelha": [
-      "Solitárias"
-     ],
-     "Tipo de estudo": [
-      "Não identificado"
-     ],
-     "Região": [
-      "Região não citada"
-     ]
-    },
-    "motivo": {
-     "via": "classico",
-     "tema": "Forrageamento e recursos florais",
-     "termos": [
-      "bee"
-     ],
-     "contexto": [
-      "foraging",
-      "foraging range"
-     ],
-     "citacoes": 1029
-    }
-   },
-   {
     "titulo": "Long‐range foraging by the honey‐bee, Apis mellifera L.",
     "autores": [
      "Madeleine Beekman",
@@ -73113,7 +73706,7 @@
     "resumo": "1. Waggle dances of honey‐bees (Apis mellifera L.) were decoded to determine where and how far the bees foraged during the blooming of heather (Calluna vulgaris L.) in August 1996 using a hive located in Sheffield, UK, east of the heather moors. The median distance foraged was 6·1 km, and the mean 5·5 km. Only 10% of the bees foraged within 0·5 km of the hive whereas 50% went more than 6 km, 25% more than 7·5 km and 10% more than 9·5 km from the hive. 2. These results are in sharp contrast with previous studies in which foraging distances were much closer to the hive. In May 1997 the mean fora",
     "doi": "10.1046/j.1365-2435.2000.00443.x",
     "url": "https://doi.org/10.1046/j.1365-2435.2000.00443.x",
-    "citacoes": 955,
+    "citacoes": 956,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -73154,7 +73747,7 @@
      "contexto": [
       "foraging"
      ],
-     "citacoes": 955
+     "citacoes": 956
     }
    },
    {
@@ -73241,7 +73834,7 @@
     "resumo": "",
     "doi": "10.1007/s004420050949",
     "url": "https://doi.org/10.1007/s004420050949",
-    "citacoes": 932,
+    "citacoes": 933,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -73283,7 +73876,7 @@
      "tema": "Forrageamento e recursos florais",
      "termos": [],
      "contexto": [],
-     "citacoes": 932
+     "citacoes": 933
     }
    },
    {
@@ -73314,7 +73907,7 @@
     "resumo": "Insect pollinators provide a crucial ecosystem service, but are under threat. Urban areas could be important for pollinators, though their value relative to other habitats is poorly known. We compared pollinator communities using quantified flower-visitation networks in 36 sites (each 1 km(2)) in three landscapes: urban, farmland and nature reserves. Overall, flower-visitor abundance and species richness did not differ significantly between the three landscape types. Bee abundance did not differ between landscapes, but bee species richness was higher in urban areas than farmland. Hoverfly abun",
     "doi": "10.1098/rspb.2014.2849",
     "url": "https://doi.org/10.1098/rspb.2014.2849",
-    "citacoes": 917,
+    "citacoes": 918,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -73355,7 +73948,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 917
+     "citacoes": 918
     }
    },
    {
@@ -73434,7 +74027,7 @@
     "resumo": "",
     "doi": "10.1051/apido/2010018",
     "url": "https://doi.org/10.1051/apido/2010018",
-    "citacoes": 862,
+    "citacoes": 863,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -73478,7 +74071,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 862
+     "citacoes": 863
     }
    }
   ],
@@ -73632,7 +74225,7 @@
     "resumo": "",
     "doi": "10.1051/apido:2006026",
     "url": "https://doi.org/10.1051/apido:2006026",
-    "citacoes": 701,
+    "citacoes": 702,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -73672,7 +74265,7 @@
      "contexto": [
       "nesting biology"
      ],
-     "citacoes": 701
+     "citacoes": 702
     }
    },
    {
@@ -74162,7 +74755,7 @@
     "resumo": "",
     "doi": "10.1007/bf02223477",
     "url": "https://doi.org/10.1007/bf02223477",
-    "citacoes": 408,
+    "citacoes": 410,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -74202,7 +74795,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 408
+     "citacoes": 410
     }
    },
    {
@@ -74283,7 +74876,7 @@
     "resumo": "",
     "doi": "10.1007/s002650050536",
     "url": "https://doi.org/10.1007/s002650050536",
-    "citacoes": 398,
+    "citacoes": 399,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -74321,7 +74914,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 398
+     "citacoes": 399
     }
    },
    {
@@ -75397,7 +75990,7 @@
     "resumo": "",
     "doi": "10.1016/0006-3207(92)91201-3",
     "url": "https://doi.org/10.1016/0006-3207(92)91201-3",
-    "citacoes": 6548,
+    "citacoes": 6551,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -75439,7 +76032,7 @@
      "contexto": [
       "phylogenetic"
      ],
-     "citacoes": 6548
+     "citacoes": 6551
     }
    },
    {
@@ -75457,7 +76050,7 @@
     "resumo": "",
     "doi": "10.1016/s0163-7258(02)00298-x",
     "url": "https://doi.org/10.1016/s0163-7258(02)00298-x",
-    "citacoes": 3444,
+    "citacoes": 3445,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -75500,7 +76093,7 @@
      "tema": "Filogenia, sistemática e biogeografia",
      "termos": [],
      "contexto": [],
-     "citacoes": 3444
+     "citacoes": 3445
     }
    },
    {
@@ -75522,7 +76115,7 @@
     "resumo": "Mutually beneficial interactions between flowering plants and animal pollinators represent a critical 'ecosystem service' under threat of anthropogenic extinction. We explored probable patterns of extinction in two large networks of plants and flower visitors by simulating the removal of pollinators and consequent loss of the plants that depend upon them for reproduction. For each network, we removed pollinators at random, systematically from least-linked (most specialized) to most-linked (most generalized), and systematically from most- to least-linked. Plant species diversity declined most r",
     "doi": "10.1098/rspb.2004.2909",
     "url": "https://doi.org/10.1098/rspb.2004.2909",
-    "citacoes": 1528,
+    "citacoes": 1529,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -75566,7 +76159,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1528
+     "citacoes": 1529
     }
    },
    {
@@ -75608,7 +76201,7 @@
     "resumo": "Biodiversity loss from deforestation may be partly offset by the expansion of secondary forests and plantation forestry in the tropics. However, our current knowledge of the value of these habitats for biodiversity conservation is limited to very few taxa, and many studies are severely confounded by methodological shortcomings. We examined the conservation value of tropical primary, secondary, and plantation forests for 15 taxonomic groups using a robust and replicated sample design that minimized edge effects. Different taxa varied markedly in their response to patterns of land use in terms o",
     "doi": "10.1073/pnas.0703333104",
     "url": "https://doi.org/10.1073/pnas.0703333104",
-    "citacoes": 1458,
+    "citacoes": 1459,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -75653,7 +76246,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1458
+     "citacoes": 1459
     }
    },
    {
@@ -75759,7 +76352,7 @@
     "resumo": "Gordon Allen‐Wardell, BeeMaster, Inc., 1665, E. 18th St., #209, Tucson, AZ 85719, U.S.A. Peter Bernhardt, Department of Biology, St. Louis University, 3507, LaClede, St. Louis, MO 63101‐2010, U.S.A. Ron Bitner, International Pollination Systems, 16645, Plum Rd., Caldwell, ID 83605, U.S.A. Alberto Burquez, Instituto de Ecologia, Unam, Apartado Postal Hermosilo, Sonora 83000, Mexico Stephen Buchmann, USDA/ARS, 2000, E. Allen Rd., Tucson, AZ 85719, U.S.A. James Cane, USDA/ARS Bee Biology and Systematics Lab, Utah State University, Logan, UT 84322‐5310, U.S.A. Paul Allen Cox, National Tropical Bot",
     "doi": "10.1111/j.1523-1739.1998.97154.x",
     "url": "https://doi.org/10.1111/j.1523-1739.1998.97154.x",
-    "citacoes": 1208,
+    "citacoes": 1209,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -75802,7 +76395,7 @@
      "contexto": [
       "systematics"
      ],
-     "citacoes": 1208
+     "citacoes": 1209
     }
    },
    {
@@ -75957,7 +76550,7 @@
     "resumo": "The desire to understand how the brain generates and patterns behavior has driven rapid methodological innovation in tools to quantify natural animal behavior. While advances in deep learning and computer vision have enabled markerless pose estimation in individual animals, extending these to multiple animals presents unique challenges for studies of social behaviors or animals in their natural environments. Here we present Social LEAP Estimates Animal Poses (SLEAP), a machine learning system for multi-animal pose tracking. This system enables versatile workflows for data labeling, model train",
     "doi": "10.1038/s41592-022-01426-1",
     "url": "https://doi.org/10.1038/s41592-022-01426-1",
-    "citacoes": 1194,
+    "citacoes": 1195,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -76000,7 +76593,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1194
+     "citacoes": 1195
     }
    },
    {
@@ -76090,7 +76683,7 @@
     "resumo": "Bee pollinators are currently recorded with many different sampling methods. However, the relative performances of these methods have not been systematically evaluated and compared. In response to the strong need to record ongoing shifts in pollinator diversity and abundance, global and regional pollinator initiatives must adopt standardized sampling protocols when developing large‐scale and long‐term monitoring schemes. We systematically evaluated the performance of six sampling methods (observation plots, pan traps, standardized and variable transect walks, trap nests with reed internodes or",
     "doi": "10.1890/07-1292.1",
     "url": "https://doi.org/10.1890/07-1292.1",
-    "citacoes": 1032,
+    "citacoes": 1034,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -76131,7 +76724,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1032
+     "citacoes": 1034
     }
    },
    {
@@ -76175,7 +76768,7 @@
     "resumo": "Flies are one of four superradiations of insects (along with beetles, wasps, and moths) that account for the majority of animal life on Earth. Diptera includes species known for their ubiquity (Musca domestica house fly), their role as pests (Anopheles gambiae malaria mosquito), and their value as model organisms across the biological sciences (Drosophila melanogaster). A resolved phylogeny for flies provides a framework for genomic, developmental, and evolutionary studies by facilitating comparisons across model organisms, yet recent research has suggested that fly relationships have been obs",
     "doi": "10.1073/pnas.1012675108",
     "url": "https://doi.org/10.1073/pnas.1012675108",
-    "citacoes": 1019,
+    "citacoes": 1020,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -76224,7 +76817,7 @@
      "contexto": [
       "phylogeny"
      ],
-     "citacoes": 1019
+     "citacoes": 1020
     }
    },
    {
@@ -76247,7 +76840,7 @@
     "resumo": "Niche complementarity is a commonly invoked mechanism underlying the positive relationship between biodiversity and ecosystem functioning, but little empirical evidence exists for complementarity among pollinator species. This study related differences in three functional traits of pollinating bees (flower height preference, daily time of flower visitation and within-flower behaviour) to the seed set of the obligate cross-pollinated pumpkin Cucurbita moschata Duch. ex Poir. across a land-use intensity gradient from tropical rainforest and agroforests to grassland in Indonesia. Bee richness and",
     "doi": "10.1098/rspb.2008.0405",
     "url": "https://doi.org/10.1098/rspb.2008.0405",
-    "citacoes": 999,
+    "citacoes": 1000,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -76286,7 +76879,7 @@
      "contexto": [
       "classification"
      ],
-     "citacoes": 999
+     "citacoes": 1000
     }
    },
    {
@@ -76372,7 +76965,7 @@
     "resumo": "Propolis is a honeybee product with broad clinical applications. Current literature describes that propolis is collected from plant resins. From a systematic database search, 241 compounds were identified in propolis for the first time between 2000 and 2012; and they belong to such diverse chemical classes as flavonoids, phenylpropanoids, terpenenes, stilbenes, lignans, coumarins, and their prenylated derivatives, showing a pattern consistent with around 300 previously reported compounds. The chemical characteristics of propolis are linked to the diversity of geographical location, plant sourc",
     "doi": "10.3390/molecules191219610",
     "url": "https://doi.org/10.3390/molecules191219610",
-    "citacoes": 988,
+    "citacoes": 989,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -76415,7 +77008,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 988
+     "citacoes": 989
     }
    },
    {
@@ -76767,7 +77360,7 @@
     "resumo": "",
     "doi": "10.1007/s00442-011-1965-5",
     "url": "https://doi.org/10.1007/s00442-011-1965-5",
-    "citacoes": 739,
+    "citacoes": 740,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -76806,7 +77399,7 @@
      "tema": "Filogenia, sistemática e biogeografia",
      "termos": [],
      "contexto": [],
-     "citacoes": 739
+     "citacoes": 740
     }
    },
    {
@@ -77155,7 +77748,7 @@
     "resumo": "",
     "doi": "10.1016/j.swevo.2016.12.005",
     "url": "https://doi.org/10.1016/j.swevo.2016.12.005",
-    "citacoes": 653,
+    "citacoes": 654,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77198,7 +77791,7 @@
      "tema": "Filogenia, sistemática e biogeografia",
      "termos": [],
      "contexto": [],
-     "citacoes": 653
+     "citacoes": 654
     }
    },
    {
@@ -77296,7 +77889,7 @@
     "resumo": "Orchids are the most diverse family of angiosperms, with over 25 000 species,more than mammals, birds and reptiles combined. Tests of hypotheses to account for such diversity have been stymied by the lack of a fully resolved broad-scale phylogeny. Here,we provide such a phylogeny, based on 75 chloroplast genes for 39 species representing all orchid subfamilies and 16 of 17 tribes, time-calibrated against 17 angiosperm fossils. Asupermatrix analysis places an additional 144 species based on three plastid genes. Orchids appear to have arisen roughly 112 million years ago (Mya); the subfamilies O",
     "doi": "10.1098/rspb.2015.1553",
     "url": "https://doi.org/10.1098/rspb.2015.1553",
-    "citacoes": 616,
+    "citacoes": 617,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77343,7 +77936,7 @@
      "contexto": [
       "phylogeny"
      ],
-     "citacoes": 616
+     "citacoes": 617
     }
    },
    {
@@ -77434,7 +78027,7 @@
     "resumo": "Gordon Allen‐Wardell, BeeMaster, Inc., 1665, E. 18th St., #209, Tucson, AZ 85719, U.S.A. Peter Bernhardt, Department of Biology, St. Louis University, 3507, LaClede, St. Louis, MO 63101‐2010, U.S.A. Ron Bitner, International Pollination Systems, 16645, Plum Rd., Caldwell, ID 83605, U.S.A. Alberto Burquez, Instituto de Ecologia, Unam, Apartado Postal Hermosilo, Sonora 83000, Mexico Stephen Buchmann, USDA/ARS, 2000, E. Allen Rd., Tucson, AZ 85719, U.S.A. James Cane, USDA/ARS Bee Biology and Systematics Lab, Utah State University, Logan, UT 84322‐5310, U.S.A. Paul Allen Cox, National Tropical Bot",
     "doi": "10.1111/j.1523-1739.1998.97154.x",
     "url": "https://doi.org/10.1111/j.1523-1739.1998.97154.x",
-    "citacoes": 1208,
+    "citacoes": 1209,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77477,7 +78070,7 @@
      "contexto": [
       "habitat fragmentation"
      ],
-     "citacoes": 1208
+     "citacoes": 1209
     }
    },
    {
@@ -77662,7 +78255,7 @@
     "resumo": "Electron and photon performance measurements with the ATLAS detector using the 2015–2017 LHC proton-proton collision data, Aad, G., Abbott, B., Abbott, D.C., Abud, A. Abed, Abeling, K., Abhayasinghe, D.K., Abidi, S.H., AbouZeid, O.S., Abraham, N.L., Abramowicz, H., Abreu, H., Abulaiti, Y., Acharya, B.S., Achkar, B., Adachi, S., Adam, L., Bourdarios, C. Adam, Adamczyk, L., Adamek, L., Adelman, J., Adersberger, M., Adiguzel, A., Adorni, S., Adye, T., Affolder, A.A., Afik, Y., Agapopoulou, C., Agaras, M.N., Aggarwal, A., Agheorghiesei, C., Aguilar-Saavedra, J.A., Ahmadov, F., Ahmed, W.S., Ai, X.,",
     "doi": "10.1088/1748-0221/14/12/p12006",
     "url": "https://doi.org/10.1088/1748-0221/14/12/p12006",
-    "citacoes": 1022,
+    "citacoes": 1023,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77700,7 +78293,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1022
+     "citacoes": 1023
     }
    },
    {
@@ -77720,7 +78313,7 @@
     "resumo": "",
     "doi": "10.1007/s004420050949",
     "url": "https://doi.org/10.1007/s004420050949",
-    "citacoes": 932,
+    "citacoes": 933,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77762,7 +78355,7 @@
      "tema": "Ecologia urbana de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 932
+     "citacoes": 933
     }
    },
    {
@@ -77793,7 +78386,7 @@
     "resumo": "Insect pollinators provide a crucial ecosystem service, but are under threat. Urban areas could be important for pollinators, though their value relative to other habitats is poorly known. We compared pollinator communities using quantified flower-visitation networks in 36 sites (each 1 km(2)) in three landscapes: urban, farmland and nature reserves. Overall, flower-visitor abundance and species richness did not differ significantly between the three landscape types. Bee abundance did not differ between landscapes, but bee species richness was higher in urban areas than farmland. Hoverfly abun",
     "doi": "10.1098/rspb.2014.2849",
     "url": "https://doi.org/10.1098/rspb.2014.2849",
-    "citacoes": 917,
+    "citacoes": 918,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77836,7 +78429,7 @@
      "contexto": [
       "urban"
      ],
-     "citacoes": 917
+     "citacoes": 918
     }
    },
    {
@@ -77876,7 +78469,7 @@
     "resumo": "Research on urban insect pollinators is changing views on the biological value and ecological importance of cities. The abundance and diversity of native bee species in urban landscapes that are absent in nearby rural lands evidence the biological value and ecological importance of cities and have implications for biodiversity conservation. Lagging behind this revised image of the city are urban conservation programs that historically have invested in education and outreach rather than programs designed to achieve high-priority species conservation results. We synthesized research on urban bee",
     "doi": "10.1111/cobi.12840",
     "url": "https://doi.org/10.1111/cobi.12840",
-    "citacoes": 856,
+    "citacoes": 858,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77922,7 +78515,7 @@
       "city",
       "cities"
      ],
-     "citacoes": 856
+     "citacoes": 858
     }
    },
    {
@@ -77941,7 +78534,7 @@
     "resumo": "Summary In intensively farmed agricultural landscapes, many species are confined to very small uncultivated areas such as field margins. However, it has been suggested that these small habitat elements cannot support viable populations of all the species observed there. Instead, species richness and abundance in these small habitat fragments may, at least partly, be dependent on dispersal from larger semi‐natural grassland fragments. We tested this hypothesis for butterflies and bumble bees in 12 independent landscapes in a region of intense agriculture in southern Sweden. In each landscape we",
     "doi": "10.1111/j.1365-2664.2006.01250.x",
     "url": "https://doi.org/10.1111/j.1365-2664.2006.01250.x",
-    "citacoes": 724,
+    "citacoes": 725,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -77987,7 +78580,7 @@
      "contexto": [
       "habitat fragmentation"
      ],
-     "citacoes": 724
+     "citacoes": 725
     }
    },
    {
@@ -78257,146 +78850,6 @@
     }
    },
    {
-    "titulo": "Cohort Profile: Growing Up in Singapore Towards healthy Outcomes (GUSTO) birth cohort study",
-    "autores": [
-     "Shu‐E Soh",
-     "Mya Thway Tint",
-     "Peter David Gluckman",
-     "Keith M. Godfrey",
-     "Anne Rifkin‐Graboi",
-     "Yiong‐Huak Chan",
-     "Walter Stünkel",
-     "Joanna Dawn Holbrook",
-     "Kenneth Y. C. Kwek",
-     "Yap Seng Chong",
-     "Seang‐Mei Saw",
-     "the GUSTO Study Group",
-     "A. Sheppard",
-     "A. Chinnadurai",
-     "Anne C. Ferguson‐Smith",
-     "Anne E. N. Goh",
-     "Arijit Biswas",
-     "Airu Chia",
-     "Birit F. P. Broekman",
-     "Borys Shuter",
-     "S. Cai",
-     "C. Ngo",
-     "Chai Kiat Chng",
-     "Shang Chee Chong",
-     "Christiani Jeyakumar Henry",
-     "M. C. Chua",
-     "Cornelia Yin Ing Chee",
-     "Y. T. D. Goh",
-     "Dennis M. Bier",
-     "Chunming Ding",
-     "Dominic Fok",
-     "Eric Andrew Finkelstein",
-     "Fabian K. P. Yap",
-     "G. S. H. Yeo",
-     "Wee Meng Han",
-     "Huilei Chen",
-     "Hugo PS Van Bever",
-     "Hazel M. Inskip",
-     "Iliana Magiati",
-     "I. B. Y. Wong",
-     "Jeevesh Kapur",
-     "Jenny L. Richmond",
-     "Jerry Kok Yen Chan",
-     "Joshua J. Gooley",
-     "Krishnamoorthy Niduvaje",
-     "B. W. Lee",
-     "Yung Seng Lee",
-     "Leher Singh",
-     "S B Lim",
-     "Lourdes Mary Daniel",
-     "S. F. Loh",
-     "Yen-Ling Low",
-     "Lynette Pei‐Chi Shek",
-     "Marielle Valerie Fortier",
-     "Mark A. Hanson",
-     "Mary Foong‐Fong Chong",
-     "Michael Joseph Meaney",
-     "Susan M. B. Morton",
-     "Wei Wei Pang",
-     "Pratibha Keshav Agarwal",
-     "Anqi Qiu",
-     "Boon-Long Quah",
-     "Rob M. van Dam",
-     "D. Stringer",
-     "Salome Antonette Rebello",
-     "W. C. So",
-     "Chin‐Ying Stephen Hsu",
-     "Lin Lin Su",
-     "Jun Tang",
-     "Kok Hian Tan",
-     "Sing‐Huang Tan",
-     "O. H. Teoh",
-     "Victor Samuel Rajadurai",
-     "P.C. Wong",
-     "Sudhakar Kundapur Venkatesh"
-    ],
-    "revista": "International Journal of Epidemiology",
-    "issn": [
-     "0300-5771",
-     "1464-3685"
-    ],
-    "data": "2013-08-02",
-    "ano": 2013,
-    "resumo": "Modern lifestyles and nutritional transition have given rise to an emerging epidemic of obesity and type 2 diabetes in developed and developing countries.1,2 In general, metabolic compromise is seen in South Asians at relatively lower levels of obesity compared with Europeans, with Chinese having an intermediate relationship, suggesting that the patterns of development of obesity and metabolic function in different Asian populations merits focused investigation.3 The prevalence of type 2 diabetes in Singapore has increased from 1.9% in 1975 to 11.2% in 2010, and is now one of the highest in th",
-    "doi": "10.1093/ije/dyt125",
-    "url": "https://doi.org/10.1093/ije/dyt125",
-    "citacoes": 537,
-    "fonte": "OpenAlex",
-    "tipo": "article",
-    "palavras": [
-     "epigenetic biomarkers",
-     "maternal nutrition",
-     "developmental programming",
-     "obesity",
-     "type 2 diabetes",
-     "insulin resistance",
-     "non-communicable diseases",
-     "body composition",
-     "early life experience",
-     "allergic diseases",
-     "retinal vasculature",
-     "retinopathy",
-     "retinal thickness",
-     "retinal vessel diameter",
-     "retinal vessel density",
-     "retinal microvasculature",
-     "Birth, Development, and Health",
-     "Epigenetics and DNA Methylation",
-     "Gestational Diabetes Research and Management"
-    ],
-    "oa": false,
-    "oa_url": "",
-    "criado": "2016-06-24T00:00:00",
-    "fonte_id": "S13389975",
-    "key": "doi:10.1093/ije/dyt125",
-    "facetas": {
-     "Abelha": [
-      "Sem grupo identificado"
-     ],
-     "Tipo de estudo": [
-      "Genética e molecular"
-     ],
-     "Região": [
-      "Europa",
-      "Ásia e Oceania"
-     ]
-    },
-    "motivo": {
-     "via": "classico",
-     "tema": "Ecologia urbana de abelhas",
-     "termos": [],
-     "contexto": [
-      "city"
-     ],
-     "citacoes": 537
-    }
-   },
-   {
     "titulo": "Performance of the ATLAS muon triggers in Run 2",
     "autores": [
      "Georges Aad",
@@ -78509,7 +78962,7 @@
     "resumo": "Performance of the ATLAS muon triggers in Run 2, Aad, G., Abbott, B., Abbott, D.C., Abud, A. Abed, Abeling, K., Abhayasinghe, D.K., Abidi, S.H., AbouZeid, O.S., Abraham, N.L., Abramowicz, H., Abreu, H., Abulaiti, Y., Acharya, B.S., Achkar, B., Adam, L., Bourdarios, C. Adam, Adamczyk, L., Adamek, L., Adelman, J., Adersberger, M., Adiguzel, A., Adorni, S., Adye, T., Affolder, A.A., Afik, Y., Agapopoulou, C., Agaras, M.N., Aggarwal, A., Agheorghiesei, C., Aguilar-Saavedra, J.A., Ahmad, A., Ahmadov, F., Ahmed, W.S., Ai, X., Aielli, G., Akatsuka, S., Åkesson, T.P.A., Akilli, E., Akimov, A.V., Khour",
     "doi": "10.1088/1748-0221/15/09/p09015",
     "url": "https://doi.org/10.1088/1748-0221/15/09/p09015",
-    "citacoes": 532,
+    "citacoes": 533,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -78546,7 +78999,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 532
+     "citacoes": 533
     }
    },
    {
@@ -78718,7 +79171,7 @@
     "resumo": "Urbanization within the Tucson Basin of Arizona during the past 50+ years has fragmented the original desert scrub into patches of different sizes and ages. These remnant patches and the surrounding desert are dominated by Larrea tridentata (creosote bush), a long-lived shrub whose flowers are visited by > 120 native bee species across its range. Twenty-one of these bee species restrict their pollen foraging to L. tridentata. To evaluate the response of this bee fauna to fragmentation, we compared species incidence and abundance patterns for the bee guild visiting L. tridentata at 59 habitat f",
     "doi": "10.1890/1051-0761(2006)016[0632:crwadb]2.0.co;2",
     "url": "https://doi.org/10.1890/1051-0761(2006)016[0632:crwadb]2.0.co;2",
-    "citacoes": 490,
+    "citacoes": 491,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -78766,7 +79219,7 @@
       "city",
       "habitat fragmentation"
      ],
-     "citacoes": 490
+     "citacoes": 491
     }
    },
    {
@@ -79256,7 +79709,7 @@
     "resumo": "Previous article Next article Adaptation in Natural and Artificial Systems (John H. Holland)Jeffrey R. SampsonJeffrey R. Sampsonhttps://doi.org/10.1137/1018105PDFBibTexSections ToolsAdd to favoritesExport CitationTrack CitationsEmail SectionsAbout\"Adaptation in Natural and Artificial Systems (John H. Holland).\" SIAM Review, 18(3), pp. 529–530 Previous article Next article FiguresRelatedReferencesCited byDetails Multi-Modal Haptic Rendering Based on Genetic Algorithm24 November 2022 | Electronics, Vol. 11, No. 23 Cross Ref Intelligent injury prediction for traumatic airway obstruction4 November",
     "doi": "10.1137/1018105",
     "url": "https://doi.org/10.1137/1018105",
-    "citacoes": 427,
+    "citacoes": 428,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -79303,7 +79756,7 @@
       "urban",
       "urban planning"
      ],
-     "citacoes": 427
+     "citacoes": 428
     }
    },
    {
@@ -79788,6 +80241,77 @@
      ],
      "citacoes": 363
     }
+   },
+   {
+    "titulo": "EDITOR'S CHOICE: Enhancing gardens as habitats for flower‐visiting aerial insects (pollinators): should we plant native or exotic species?",
+    "autores": [
+     "Andrew Salisbury",
+     "James Andrew Armitage",
+     "Helen Bostock",
+     "Joe N. Perry",
+     "Mark Tatchell",
+     "Ken A. Thompson"
+    ],
+    "revista": "Journal of Applied Ecology",
+    "issn": [
+     "0021-8901",
+     "1365-2664"
+    ],
+    "data": "2015-08-11",
+    "ano": 2015,
+    "resumo": "Summary Domestic gardens typically consist of a mixture of native and non‐native plants which support biodiversity and provide valuable ecosystem services, particularly in urban environments. Many gardeners wish to encourage biodiversity by choosing appropriate plant taxa. The value of native and non‐native plants in supporting animal biodiversity is, however, largely unknown. The relative value of native and non‐native garden plants to invertebrates was investigated in a replicated field experiment. Plots (deliberately akin to garden borders) were planted with one of three treatments, represe",
+    "doi": "10.1111/1365-2664.12499",
+    "url": "https://doi.org/10.1111/1365-2664.12499",
+    "citacoes": 357,
+    "fonte": "OpenAlex",
+    "tipo": "article",
+    "palavras": [
+     "native plants",
+     "non-native plants",
+     "flower-visiting insects",
+     "pollinator habitat",
+     "urban biodiversity",
+     "floral resources",
+     "bumblebees",
+     "hoverflies",
+     "Apis mellifera",
+     "solitary bees",
+     "flowering season",
+     "plant origin",
+     "garden design",
+     "Plant and animal studies",
+     "Ecology and Vegetation Dynamics Studies",
+     "Insect and Arachnid Ecology and Behavior"
+    ],
+    "oa": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2664.12499",
+    "criado": "2016-06-24T00:00:00",
+    "fonte_id": "S82098733",
+    "key": "doi:10.1111/1365-2664.12499",
+    "facetas": {
+     "Abelha": [
+      "Mamangavas (Bombini)",
+      "Apis (Apini)",
+      "Solitárias"
+     ],
+     "Tipo de estudo": [
+      "Experimento ou campo"
+     ],
+     "Região": [
+      "Região não citada"
+     ]
+    },
+    "motivo": {
+     "via": "classico",
+     "tema": "Ecologia urbana de abelhas",
+     "termos": [
+      "bee"
+     ],
+     "contexto": [
+      "urban"
+     ],
+     "citacoes": 357
+    }
    }
   ],
   "Ninhos-isca e abelhas solitárias": [
@@ -79953,7 +80477,7 @@
     "resumo": "Mutually beneficial interactions between flowering plants and animal pollinators represent a critical 'ecosystem service' under threat of anthropogenic extinction. We explored probable patterns of extinction in two large networks of plants and flower visitors by simulating the removal of pollinators and consequent loss of the plants that depend upon them for reproduction. For each network, we removed pollinators at random, systematically from least-linked (most specialized) to most-linked (most generalized), and systematically from most- to least-linked. Plant species diversity declined most r",
     "doi": "10.1098/rspb.2004.2909",
     "url": "https://doi.org/10.1098/rspb.2004.2909",
-    "citacoes": 1528,
+    "citacoes": 1529,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -79999,7 +80523,7 @@
      "contexto": [
       "solitary bee"
      ],
-     "citacoes": 1528
+     "citacoes": 1529
     }
    },
    {
@@ -80158,7 +80682,7 @@
     "resumo": "",
     "doi": "10.1038/nature14420",
     "url": "https://doi.org/10.1038/nature14420",
-    "citacoes": 1329,
+    "citacoes": 1330,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -80204,7 +80728,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1329
+     "citacoes": 1330
     }
    },
    {
@@ -80225,7 +80749,7 @@
     "resumo": "Neonicotinoid insecticides are successfully applied to control pests in a variety of agricultural crops; however, they may not only affect pest insects but also non-target organisms such as pollinators. This review summarizes, for the first time, 15 years of research on the hazards of neonicotinoids to bees including honey bees, bumble bees and solitary bees. The focus of the paper is on three different key aspects determining the risks of neonicotinoid field concentrations for bee populations: (1) the environmental neonicotinoid residue levels in plants, bees and bee products in relation to p",
     "doi": "10.1007/s10646-012-0863-x",
     "url": "https://doi.org/10.1007/s10646-012-0863-x",
-    "citacoes": 1315,
+    "citacoes": 1319,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -80275,7 +80799,7 @@
      "contexto": [
       "solitary bee"
      ],
-     "citacoes": 1315
+     "citacoes": 1319
     }
    },
    {
@@ -80382,7 +80906,7 @@
     "resumo": "",
     "doi": "10.1038/nature05429",
     "url": "https://doi.org/10.1038/nature05429",
-    "citacoes": 1165,
+    "citacoes": 1167,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -80423,7 +80947,7 @@
      "tema": "Ninhos-isca e abelhas solitárias",
      "termos": [],
      "contexto": [],
-     "citacoes": 1165
+     "citacoes": 1167
     }
    },
    {
@@ -80445,7 +80969,7 @@
     "resumo": "The worldwide decline of pollinators may negatively affect the fruit set of wild and cultivated plants. Here, we show that fruit set of the self-fertilizing highland coffee (Coffea arabica) is highly variable and related to bee pollination. In a comparison of 24 agroforestry systems in Indonesia, the fruit set of coffee could be predicted by the number of flower-visiting bee species, and it ranged from ca. 60% (three species) to 90% (20 species). Diversity, not abundance, explained variation in fruit set, so the collective role of a species-rich bee community was important for pollination succ",
     "doi": "10.1098/rspb.2002.2306",
     "url": "https://doi.org/10.1098/rspb.2002.2306",
-    "citacoes": 1070,
+    "citacoes": 1072,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -80490,7 +81014,7 @@
      "contexto": [
       "solitary bee"
      ],
-     "citacoes": 1070
+     "citacoes": 1072
     }
    },
    {
@@ -80523,7 +81047,7 @@
     "resumo": "Bee pollinators are currently recorded with many different sampling methods. However, the relative performances of these methods have not been systematically evaluated and compared. In response to the strong need to record ongoing shifts in pollinator diversity and abundance, global and regional pollinator initiatives must adopt standardized sampling protocols when developing large‐scale and long‐term monitoring schemes. We systematically evaluated the performance of six sampling methods (observation plots, pan traps, standardized and variable transect walks, trap nests with reed internodes or",
     "doi": "10.1890/07-1292.1",
     "url": "https://doi.org/10.1890/07-1292.1",
-    "citacoes": 1032,
+    "citacoes": 1034,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -80566,7 +81090,7 @@
      "contexto": [
       "trap nest"
      ],
-     "citacoes": 1032
+     "citacoes": 1034
     }
    },
    {
@@ -80589,7 +81113,7 @@
     "resumo": "",
     "doi": "10.1016/j.biocon.2009.12.003",
     "url": "https://doi.org/10.1016/j.biocon.2009.12.003",
-    "citacoes": 1029,
+    "citacoes": 1030,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -80628,7 +81152,7 @@
      "contexto": [
       "solitary bee"
      ],
-     "citacoes": 1029
+     "citacoes": 1030
     }
    },
    {
@@ -81463,7 +81987,7 @@
     "resumo": "Urbanization within the Tucson Basin of Arizona during the past 50+ years has fragmented the original desert scrub into patches of different sizes and ages. These remnant patches and the surrounding desert are dominated by Larrea tridentata (creosote bush), a long-lived shrub whose flowers are visited by > 120 native bee species across its range. Twenty-one of these bee species restrict their pollen foraging to L. tridentata. To evaluate the response of this bee fauna to fragmentation, we compared species incidence and abundance patterns for the bee guild visiting L. tridentata at 59 habitat f",
     "doi": "10.1890/1051-0761(2006)016[0632:crwadb]2.0.co;2",
     "url": "https://doi.org/10.1890/1051-0761(2006)016[0632:crwadb]2.0.co;2",
-    "citacoes": 490,
+    "citacoes": 491,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -81509,7 +82033,7 @@
       "cavity-nesting",
       "ground-nesting"
      ],
-     "citacoes": 490
+     "citacoes": 491
     }
    },
    {
@@ -81795,7 +82319,7 @@
     "resumo": "Within mosaic landscapes, many organisms depend on attributes of the environment that operate over scales ranging from a single habitat patch to the entire landscape. One such attribute is resource distribution. Organisms' reliance on resources from within a local patch vs. those found among habitats throughout the landscape will depend on local habitat quality, patch quality, and landscape composition. The ability of individuals to move among complementary habitat types to obtain various resources may be a critical mechanism underlying the dynamics of animal populations and ultimately the lev",
     "doi": "10.1890/06-0269",
     "url": "https://doi.org/10.1890/06-0269",
-    "citacoes": 468,
+    "citacoes": 469,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -81841,7 +82365,7 @@
      "contexto": [
       "solitary bee"
      ],
-     "citacoes": 468
+     "citacoes": 469
     }
    }
   ],
@@ -81864,7 +82388,7 @@
     "resumo": "The importance of intellectual talent to achievement in all professional domains is well established, but less is known about other individual differences that predict success. The authors tested the importance of 1 noncognitive trait: grit. Defined as perseverance and passion for long-term goals, grit accounted for an average of 4% of the variance in success outcomes, including educational attainment among 2 samples of adults (N=1,545 and N=690), grade point average among Ivy League undergraduates (N=138), retention in 2 classes of United States Military Academy, West Point, cadets (N=1,218 a",
     "doi": "10.1037/0022-3514.92.6.1087",
     "url": "https://doi.org/10.1037/0022-3514.92.6.1087",
-    "citacoes": 10212,
+    "citacoes": 10220,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -81905,7 +82429,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 10212
+     "citacoes": 10220
     }
    },
    {
@@ -81931,7 +82455,7 @@
     "resumo": "The extent of our reliance on animal pollination for world crop production for human food has not previously been evaluated and the previous estimates for countries or continents have seldom used primary data. In this review, we expand the previous estimates using novel primary data from 200 countries and found that fruit, vegetable or seed production from 87 of the leading global food crops is dependent upon animal pollination, while 28 crops do not rely upon animal pollination. However, global production volumes give a contrasting perspective, since 60% of global production comes from crops ",
     "doi": "10.1098/rspb.2006.3721",
     "url": "https://doi.org/10.1098/rspb.2006.3721",
-    "citacoes": 9856,
+    "citacoes": 9864,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -81973,7 +82497,7 @@
      "contexto": [
       "wild bee"
      ],
-     "citacoes": 9856
+     "citacoes": 9864
     }
    },
    {
@@ -81991,7 +82515,7 @@
     "resumo": "",
     "doi": "10.1016/0006-3207(92)91201-3",
     "url": "https://doi.org/10.1016/0006-3207(92)91201-3",
-    "citacoes": 6548,
+    "citacoes": 6551,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82033,7 +82557,7 @@
      "contexto": [
       "conservation"
      ],
-     "citacoes": 6548
+     "citacoes": 6551
     }
    },
    {
@@ -82055,7 +82579,7 @@
     "resumo": "Bees are subject to numerous pressures in the modern world. The abundance and diversity of flowers has declined; bees are chronically exposed to cocktails of agrochemicals, and they are simultaneously exposed to novel parasites accidentally spread by humans. Climate change is likely to exacerbate these problems in the future. Stressors do not act in isolation; for example, pesticide exposure can impair both detoxification mechanisms and immune responses, rendering bees more susceptible to parasites. It seems certain that chronic exposure to multiple interacting stressors is driving honey bee c",
     "doi": "10.1126/science.1255957",
     "url": "https://doi.org/10.1126/science.1255957",
-    "citacoes": 5039,
+    "citacoes": 5042,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -82100,7 +82624,7 @@
      "contexto": [
       "monitoring"
      ],
-     "citacoes": 5039
+     "citacoes": 5042
     }
    },
    {
@@ -82198,7 +82722,7 @@
     "resumo": "",
     "doi": "10.1038/nature10947",
     "url": "https://doi.org/10.1038/nature10947",
-    "citacoes": 3926,
+    "citacoes": 3930,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -82242,7 +82766,7 @@
      "tema": "Diversidade, amostragem e conservação",
      "termos": [],
      "contexto": [],
-     "citacoes": 3926
+     "citacoes": 3930
     }
    },
    {
@@ -82262,7 +82786,7 @@
     "resumo": "Ecosystem services are critical to human survival; in selected cases, maintaining these services provides a powerful argument for conserving biodiversity. Yet, the ecological and economic underpinnings of most services are poorly understood, impeding their conservation and management. For centuries, farmers have imported colonies of European honey bees (Apis mellifera) to fields and orchards for pollination services. These colonies are becoming increasingly scarce, however, because of diseases, pesticides, and other impacts. Native bee communities also provide pollination services, but the amo",
     "doi": "10.1073/pnas.262413599",
     "url": "https://doi.org/10.1073/pnas.262413599",
-    "citacoes": 2475,
+    "citacoes": 2477,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82311,7 +82835,7 @@
       "native bee",
       "restoration"
      ],
-     "citacoes": 2475
+     "citacoes": 2477
     }
    },
    {
@@ -82400,7 +82924,7 @@
     "resumo": "",
     "doi": "10.1007/s00442-007-0752-9",
     "url": "https://doi.org/10.1007/s00442-007-0752-9",
-    "citacoes": 2207,
+    "citacoes": 2208,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82439,7 +82963,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 2207
+     "citacoes": 2208
     }
    },
    {
@@ -82536,7 +83060,7 @@
     "resumo": "Dirichlet process (DP) mixture models are the cornerstone of nonparametric Bayesian statistics, and the development of Monte-Carlo Markov chain (MCMC) sampling methods for DP mixtures has enabled the application of nonparametric Bayesian methods to a variety of practical data analysis problems. However, MCMC sampling can be prohibitively slow, and it is important to explore alternatives. One class of alternatives is provided by variational methods, a class of deterministic algorithms that convert inference problems into optimization problems (Opper and Saad 2001; Wainwright and Jordan 2003). T",
     "doi": "10.1214/06-ba104",
     "url": "https://doi.org/10.1214/06-ba104",
-    "citacoes": 1835,
+    "citacoes": 1836,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82573,7 +83097,7 @@
      "contexto": [
       "sampling"
      ],
-     "citacoes": 1835
+     "citacoes": 1836
     }
    },
    {
@@ -82672,7 +83196,7 @@
     "resumo": "BACKGROUND: Recent declines in honey bees for crop pollination threaten fruit, nut, vegetable and seed production in the United States. A broad survey of pesticide residues was conducted on samples from migratory and other beekeepers across 23 states, one Canadian province and several agricultural cropping systems during the 2007-08 growing seasons. METHODOLOGY/PRINCIPAL FINDINGS: We have used LC/MS-MS and GC/MS to analyze bees and hive matrices for pesticide residues utilizing a modified QuEChERS method. We have found 121 different pesticides and metabolites within 887 wax, pollen, bee and as",
     "doi": "10.1371/journal.pone.0009754",
     "url": "https://doi.org/10.1371/journal.pone.0009754",
-    "citacoes": 1798,
+    "citacoes": 1799,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82720,7 +83244,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1798
+     "citacoes": 1799
     }
    },
    {
@@ -82740,7 +83264,7 @@
     "resumo": "",
     "doi": "10.1051/apido:2000102",
     "url": "https://doi.org/10.1051/apido:2000102",
-    "citacoes": 1723,
+    "citacoes": 1722,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82774,7 +83298,7 @@
      "tema": "Diversidade, amostragem e conservação",
      "termos": [],
      "contexto": [],
-     "citacoes": 1723
+     "citacoes": 1722
     }
    },
    {
@@ -82903,7 +83427,7 @@
     "resumo": "Most ecological processes and interactions depend on scales much larger than a single habitat, and therefore it is important to link spatial patterns and ecological processes at a landscape scale. Here, we analyzed the effects of landscape context on the distribution of bees (Hymenoptera: Apoidea) at multiple spatial scales with respect to the following hypotheses: (1) Local abundance and diversity of bees increase with increasing proportion of the surrounding seminatural habitats. (2) Solitary wild bees, bumble bees, and honey bees respond to landscape context at different spatial scales. We ",
     "doi": "10.1890/0012-9658(2002)083[1421:sdeolc]2.0.co;2",
     "url": "https://doi.org/10.1890/0012-9658(2002)083[1421:sdeolc]2.0.co;2",
-    "citacoes": 1597,
+    "citacoes": 1598,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -82950,7 +83474,7 @@
       "species richness",
       "wild bee"
      ],
-     "citacoes": 1597
+     "citacoes": 1598
     }
    },
    {
@@ -83112,7 +83636,7 @@
     "resumo": "Biodiversity loss from deforestation may be partly offset by the expansion of secondary forests and plantation forestry in the tropics. However, our current knowledge of the value of these habitats for biodiversity conservation is limited to very few taxa, and many studies are severely confounded by methodological shortcomings. We examined the conservation value of tropical primary, secondary, and plantation forests for 15 taxonomic groups using a robust and replicated sample design that minimized edge effects. Different taxa varied markedly in their response to patterns of land use in terms o",
     "doi": "10.1073/pnas.0703333104",
     "url": "https://doi.org/10.1073/pnas.0703333104",
-    "citacoes": 1458,
+    "citacoes": 1459,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -83161,7 +83685,7 @@
       "species richness",
       "conservation"
      ],
-     "citacoes": 1458
+     "citacoes": 1459
     }
    },
    {
@@ -83410,7 +83934,7 @@
     "resumo": "Pollinators may be declining globally, a matter of concern because animal pollination is required by most of the world's plant species, including many crop plants. Human land use and the loss of native habitats is thought to be an important driver of decline for wild, native pollinators, yet the findings of published studies on this topic have never been quantitatively synthesized. Here we use meta-analysis to synthesize the literature on how bees, the most important group of pollinators, are affected by human disturbances such as habitat loss, grazing, logging, and agriculture. We obtained 13",
     "doi": "10.1890/08-1245.1",
     "url": "https://doi.org/10.1890/08-1245.1",
-    "citacoes": 1369,
+    "citacoes": 1370,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -83455,7 +83979,7 @@
       "species richness",
       "pollinator decline"
      ],
-     "citacoes": 1369
+     "citacoes": 1370
     }
    },
    {
@@ -83483,7 +84007,7 @@
     "resumo": "",
     "doi": "10.1038/nature14420",
     "url": "https://doi.org/10.1038/nature14420",
-    "citacoes": 1329,
+    "citacoes": 1330,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -83531,7 +84055,7 @@
      "contexto": [
       "wild bee"
      ],
-     "citacoes": 1329
+     "citacoes": 1330
     }
    },
    {
@@ -83760,7 +84284,7 @@
     "resumo": "Gordon Allen‐Wardell, BeeMaster, Inc., 1665, E. 18th St., #209, Tucson, AZ 85719, U.S.A. Peter Bernhardt, Department of Biology, St. Louis University, 3507, LaClede, St. Louis, MO 63101‐2010, U.S.A. Ron Bitner, International Pollination Systems, 16645, Plum Rd., Caldwell, ID 83605, U.S.A. Alberto Burquez, Instituto de Ecologia, Unam, Apartado Postal Hermosilo, Sonora 83000, Mexico Stephen Buchmann, USDA/ARS, 2000, E. Allen Rd., Tucson, AZ 85719, U.S.A. James Cane, USDA/ARS Bee Biology and Systematics Lab, Utah State University, Logan, UT 84322‐5310, U.S.A. Paul Allen Cox, National Tropical Bot",
     "doi": "10.1111/j.1523-1739.1998.97154.x",
     "url": "https://doi.org/10.1111/j.1523-1739.1998.97154.x",
-    "citacoes": 1208,
+    "citacoes": 1209,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -83807,7 +84331,7 @@
       "pollinator decline",
       "restoration"
      ],
-     "citacoes": 1208
+     "citacoes": 1209
     }
    },
    {
@@ -83887,7 +84411,7 @@
     "resumo": "",
     "doi": "10.1038/nature05429",
     "url": "https://doi.org/10.1038/nature05429",
-    "citacoes": 1165,
+    "citacoes": 1167,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -83928,7 +84452,7 @@
      "tema": "Diversidade, amostragem e conservação",
      "termos": [],
      "contexto": [],
-     "citacoes": 1165
+     "citacoes": 1167
     }
    },
    {
@@ -84018,7 +84542,7 @@
     "resumo": "The extent of our reliance on animal pollination for world crop production for human food has not previously been evaluated and the previous estimates for countries or continents have seldom used primary data. In this review, we expand the previous estimates using novel primary data from 200 countries and found that fruit, vegetable or seed production from 87 of the leading global food crops is dependent upon animal pollination, while 28 crops do not rely upon animal pollination. However, global production volumes give a contrasting perspective, since 60% of global production comes from crops ",
     "doi": "10.1098/rspb.2006.3721",
     "url": "https://doi.org/10.1098/rspb.2006.3721",
-    "citacoes": 9856,
+    "citacoes": 9864,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -84060,7 +84584,7 @@
      "contexto": [
       "pollination service"
      ],
-     "citacoes": 9856
+     "citacoes": 9864
     }
    },
    {
@@ -84082,7 +84606,7 @@
     "resumo": "Bees are subject to numerous pressures in the modern world. The abundance and diversity of flowers has declined; bees are chronically exposed to cocktails of agrochemicals, and they are simultaneously exposed to novel parasites accidentally spread by humans. Climate change is likely to exacerbate these problems in the future. Stressors do not act in isolation; for example, pesticide exposure can impair both detoxification mechanisms and immune responses, rendering bees more susceptible to parasites. It seems certain that chronic exposure to multiple interacting stressors is driving honey bee c",
     "doi": "10.1126/science.1255957",
     "url": "https://doi.org/10.1126/science.1255957",
-    "citacoes": 5039,
+    "citacoes": 5042,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -84127,7 +84651,7 @@
      "contexto": [
       "pesticide"
      ],
-     "citacoes": 5039
+     "citacoes": 5042
     }
    },
    {
@@ -84220,7 +84744,7 @@
     "resumo": "Ecosystem services are critical to human survival; in selected cases, maintaining these services provides a powerful argument for conserving biodiversity. Yet, the ecological and economic underpinnings of most services are poorly understood, impeding their conservation and management. For centuries, farmers have imported colonies of European honey bees (Apis mellifera) to fields and orchards for pollination services. These colonies are becoming increasingly scarce, however, because of diseases, pesticides, and other impacts. Native bee communities also provide pollination services, but the amo",
     "doi": "10.1073/pnas.262413599",
     "url": "https://doi.org/10.1073/pnas.262413599",
-    "citacoes": 2475,
+    "citacoes": 2477,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -84269,7 +84793,7 @@
       "orchard",
       "pesticide"
      ],
-     "citacoes": 2475
+     "citacoes": 2477
     }
    },
    {
@@ -84293,7 +84817,7 @@
     "resumo": "Bumble bees (Bombus) are vitally important pollinators of wild plants and agricultural crops worldwide. Fragmentary observations, however, have suggested population declines in several North American species. Despite rising concern over these observations in the United States, highlighted in a recent National Academy of Sciences report, a national assessment of the geographic scope and possible causal factors of bumble bee decline is lacking. Here, we report results of a 3-y interdisciplinary study of changing distributions, population genetic structure, and levels of pathogen infection in bum",
     "doi": "10.1073/pnas.1014743108",
     "url": "https://doi.org/10.1073/pnas.1014743108",
-    "citacoes": 1985,
+    "citacoes": 1987,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -84335,7 +84859,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1985
+     "citacoes": 1987
     }
    },
    {
@@ -84362,7 +84886,7 @@
     "resumo": "Bad News for Bees Neonicotinoid insecticides were introduced in the early 1990s and have become one of the most widely used crop pesticides in the world. These compounds act on the insect central nervous system, and they have been shown to be persistent in the environment and in plant tissues. Recently, there have been controversial connections made between neonicotinoids and pollinator deaths, but the mechanisms underlying these potential deaths have remained unknown. Whitehorn et al. (p. 351, published online 29 March) exposed developing colonies of bumble bees to low levels of the neonicoti",
     "doi": "10.1126/science.1215039",
     "url": "https://doi.org/10.1126/science.1215039",
-    "citacoes": 1902,
+    "citacoes": 1903,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -84408,7 +84932,7 @@
       "pesticide",
       "neonicotinoid"
      ],
-     "citacoes": 1902
+     "citacoes": 1903
     }
    },
    {
@@ -84508,7 +85032,7 @@
     "resumo": "BACKGROUND: Recent declines in honey bees for crop pollination threaten fruit, nut, vegetable and seed production in the United States. A broad survey of pesticide residues was conducted on samples from migratory and other beekeepers across 23 states, one Canadian province and several agricultural cropping systems during the 2007-08 growing seasons. METHODOLOGY/PRINCIPAL FINDINGS: We have used LC/MS-MS and GC/MS to analyze bees and hive matrices for pesticide residues utilizing a modified QuEChERS method. We have found 121 different pesticides and metabolites within 887 wax, pollen, bee and as",
     "doi": "10.1371/journal.pone.0009754",
     "url": "https://doi.org/10.1371/journal.pone.0009754",
-    "citacoes": 1798,
+    "citacoes": 1799,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -84559,7 +85083,7 @@
       "crop pollination",
       "pesticide"
      ],
-     "citacoes": 1798
+     "citacoes": 1799
     }
    },
    {
@@ -84588,7 +85112,7 @@
     "resumo": "BACKGROUND: Over the last two winters, there have been large-scale, unexplained losses of managed honey bee (Apis mellifera L.) colonies in the United States. In the absence of a known cause, this syndrome was named Colony Collapse Disorder (CCD) because the main trait was a rapid loss of adult worker bees. We initiated a descriptive epizootiological study in order to better characterize CCD and compare risk factor exposure between populations afflicted by and not afflicted by CCD. METHODS AND PRINCIPAL FINDINGS: Of 61 quantified variables (including adult bee physiology, pathogen loads, and p",
     "doi": "10.1371/journal.pone.0006481",
     "url": "https://doi.org/10.1371/journal.pone.0006481",
-    "citacoes": 1733,
+    "citacoes": 1734,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -84631,7 +85155,7 @@
      "contexto": [
       "pesticide"
      ],
-     "citacoes": 1733
+     "citacoes": 1734
     }
    },
    {
@@ -84941,7 +85465,7 @@
     "resumo": "",
     "doi": "10.1051/apido/2010012",
     "url": "https://doi.org/10.1051/apido/2010012",
-    "citacoes": 1451,
+    "citacoes": 1453,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -84985,7 +85509,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1451
+     "citacoes": 1453
     }
    },
    {
@@ -85007,7 +85531,7 @@
     "resumo": "Pollinators may be declining globally, a matter of concern because animal pollination is required by most of the world's plant species, including many crop plants. Human land use and the loss of native habitats is thought to be an important driver of decline for wild, native pollinators, yet the findings of published studies on this topic have never been quantitatively synthesized. Here we use meta-analysis to synthesize the literature on how bees, the most important group of pollinators, are affected by human disturbances such as habitat loss, grazing, logging, and agriculture. We obtained 13",
     "doi": "10.1890/08-1245.1",
     "url": "https://doi.org/10.1890/08-1245.1",
-    "citacoes": 1369,
+    "citacoes": 1370,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -85051,7 +85575,7 @@
      "contexto": [
       "agriculture"
      ],
-     "citacoes": 1369
+     "citacoes": 1370
     }
    },
    {
@@ -85120,7 +85644,7 @@
     "resumo": "Wild and managed bees are well documented as effective pollinators of global crops of economic importance. However, the contributions by pollinators other than bees have been little explored despite their potential to contribute to crop production and stability in the face of environmental change. Non-bee pollinators include flies, beetles, moths, butterflies, wasps, ants, birds, and bats, among others. Here we focus on non-bee insects and synthesize 39 field studies from five continents that directly measured the crop pollination services provided by non-bees, honey bees, and other bees to co",
     "doi": "10.1073/pnas.1517092112",
     "url": "https://doi.org/10.1073/pnas.1517092112",
-    "citacoes": 1361,
+    "citacoes": 1362,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -85163,7 +85687,7 @@
       "pollination service",
       "crop pollination"
      ],
-     "citacoes": 1361
+     "citacoes": 1362
     }
    },
    {
@@ -85191,7 +85715,7 @@
     "resumo": "",
     "doi": "10.1038/nature14420",
     "url": "https://doi.org/10.1038/nature14420",
-    "citacoes": 1329,
+    "citacoes": 1330,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -85239,7 +85763,7 @@
      "contexto": [
       "neonicotinoid"
      ],
-     "citacoes": 1329
+     "citacoes": 1330
     }
    },
    {
@@ -85260,7 +85784,7 @@
     "resumo": "Neonicotinoid insecticides are successfully applied to control pests in a variety of agricultural crops; however, they may not only affect pest insects but also non-target organisms such as pollinators. This review summarizes, for the first time, 15 years of research on the hazards of neonicotinoids to bees including honey bees, bumble bees and solitary bees. The focus of the paper is on three different key aspects determining the risks of neonicotinoid field concentrations for bee populations: (1) the environmental neonicotinoid residue levels in plants, bees and bee products in relation to p",
     "doi": "10.1007/s10646-012-0863-x",
     "url": "https://doi.org/10.1007/s10646-012-0863-x",
-    "citacoes": 1315,
+    "citacoes": 1319,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -85311,7 +85835,7 @@
       "pesticide",
       "neonicotinoid"
      ],
-     "citacoes": 1315
+     "citacoes": 1319
     }
    },
    {
@@ -85415,7 +85939,7 @@
     "resumo": "",
     "doi": "10.1038/nature11585",
     "url": "https://doi.org/10.1038/nature11585",
-    "citacoes": 1282,
+    "citacoes": 1283,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -85458,7 +85982,7 @@
      "contexto": [
       "pesticide"
      ],
-     "citacoes": 1282
+     "citacoes": 1283
     }
    },
    {
@@ -85807,7 +86331,7 @@
     "resumo": "Gordon Allen‐Wardell, BeeMaster, Inc., 1665, E. 18th St., #209, Tucson, AZ 85719, U.S.A. Peter Bernhardt, Department of Biology, St. Louis University, 3507, LaClede, St. Louis, MO 63101‐2010, U.S.A. Ron Bitner, International Pollination Systems, 16645, Plum Rd., Caldwell, ID 83605, U.S.A. Alberto Burquez, Instituto de Ecologia, Unam, Apartado Postal Hermosilo, Sonora 83000, Mexico Stephen Buchmann, USDA/ARS, 2000, E. Allen Rd., Tucson, AZ 85719, U.S.A. James Cane, USDA/ARS Bee Biology and Systematics Lab, Utah State University, Logan, UT 84322‐5310, U.S.A. Paul Allen Cox, National Tropical Bot",
     "doi": "10.1111/j.1523-1739.1998.97154.x",
     "url": "https://doi.org/10.1111/j.1523-1739.1998.97154.x",
-    "citacoes": 1208,
+    "citacoes": 1209,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -85852,7 +86376,7 @@
       "pesticide",
       "agriculture"
      ],
-     "citacoes": 1208
+     "citacoes": 1209
     }
    },
    {
@@ -85877,7 +86401,7 @@
     "resumo": "Honey bee colonies are highly dependent upon the availability of floral resources from which they get the nutrients (notably pollen) necessary to their development and survival. However, foraging areas are currently affected by the intensification of agriculture and landscape alteration. Bees are therefore confronted to disparities in time and space of floral resource abundance, type and diversity, which might provide inadequate nutrition and endanger colonies. The beneficial influence of pollen availability on bee health is well-established but whether quality and diversity of pollen diets ca",
     "doi": "10.1371/journal.pone.0072016",
     "url": "https://doi.org/10.1371/journal.pone.0072016",
-    "citacoes": 1179,
+    "citacoes": 1180,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -85924,7 +86448,7 @@
      "contexto": [
       "agriculture"
      ],
-     "citacoes": 1179
+     "citacoes": 1180
     }
    },
    {
@@ -85944,7 +86468,7 @@
     "resumo": "",
     "doi": "10.1038/nature05429",
     "url": "https://doi.org/10.1038/nature05429",
-    "citacoes": 1165,
+    "citacoes": 1167,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -85985,7 +86509,7 @@
      "tema": "Polinização e agroecossistemas",
      "termos": [],
      "contexto": [],
-     "citacoes": 1165
+     "citacoes": 1167
     }
    },
    {
@@ -86150,7 +86674,7 @@
     "resumo": "1. Agricultural intensification reduces ecological resilience of land-use systems, whereas paradoxically, environmental change and climate extremes require a higher response capacity than ever. Adaptation strategies to environmental change include maintenance of shade trees in tropical agroforestry, but conversion of shaded to unshaded systems is common practice to increase short-term yield. 2. In this paper, we review the short-term and long-term ecological benefits of shade trees in coffee Coffea arabica, C. canephora and cacao Theobroma cacao agroforestry and emphasize the poorly understood",
     "doi": "10.1111/j.1365-2664.2010.01939.x",
     "url": "https://doi.org/10.1111/j.1365-2664.2010.01939.x",
-    "citacoes": 1055,
+    "citacoes": 1056,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -86201,7 +86725,7 @@
      "contexto": [
       "pesticide"
      ],
-     "citacoes": 1055
+     "citacoes": 1056
     }
    }
   ],
@@ -88172,7 +88696,7 @@
     "resumo": "",
     "doi": "10.1051/apido:2000102",
     "url": "https://doi.org/10.1051/apido:2000102",
-    "citacoes": 1723,
+    "citacoes": 1722,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -88208,7 +88732,7 @@
      "contexto": [
       "propolis"
      ],
-     "citacoes": 1723
+     "citacoes": 1722
     }
    },
    {
@@ -88500,7 +89024,7 @@
     "resumo": "The use of natural honey (NH) as a nutraceutical agent is associated with nutritional benefits and therapeutic promises. NH is widely accepted as food and medicine by all generations, traditions and civilizations, both ancient and modern. The nutritional profiles, including its use in infant and children feeding reported in different literatures as well as health indices and biomarkers observed by various researchers are illustrated in this manuscript. The review documents folk medicine, experimentation with animal models, and orthodox medical practices shown by clinical trials. This covers vi",
     "doi": "10.1186/1743-7075-9-61",
     "url": "https://doi.org/10.1186/1743-7075-9-61",
-    "citacoes": 478,
+    "citacoes": 479,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -88540,7 +89064,7 @@
      "contexto": [
       "honey"
      ],
-     "citacoes": 478
+     "citacoes": 479
     }
    },
    {
@@ -89837,7 +90361,7 @@
      "Insect and Arachnid Ecology and Behavior"
     ],
     "oa": true,
-    "oa_url": "https://doi.org/10.1016/j.foodres.2019.108756",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0963996919306428/pdf",
     "criado": "2019-12-05T00:00:00",
     "fonte_id": "S38919146",
     "key": "doi:10.1016/j.foodres.2019.108756",
@@ -90013,7 +90537,7 @@
     "resumo": "The physicochemical characteristics, antioxidant properties and botanical discrimination according to the organic acid content in Malaysian stingless bee honey were investigated. The results showed that the botanical origin and bee species significantly influenced the physicochemical characteristics and antioxidant properties of stingless bee honey. Principle component analysis (PCA) revealed that stingless bee honey was differentiable from Apis mellifera honey by acetic, citric, D-malic and tartaric. Starfruit could be distinguished from gelam and acacia honeys by lactic. Whereas the gluconic",
     "doi": "10.1080/10942912.2019.1576730",
     "url": "https://doi.org/10.1080/10942912.2019.1576730",
-    "citacoes": 223,
+    "citacoes": 224,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -90060,7 +90584,7 @@
      "contexto": [
       "honey"
      ],
-     "citacoes": 223
+     "citacoes": 224
     }
    },
    {
@@ -90283,7 +90807,7 @@
     "resumo": "To enhance the photovoltaic (PV) power-generation conversion, maximum power point tracking (MPPT) is the foremost constituent. This article introduces an adaptive neuro-fuzzy inference system-particle swarm optimization (ANFIS-PSO)-based hybrid MPPT method to acquire rapid and maximal PV power with zero oscillation tracking. The inverter control strategy is implemented by a space vector modulation hysteresis current controller to get quality inverter current by tracking accurate reference sine-shaped current. The ANFIS-PSO-based MPPT method has no extra sensor requirement for measurement of ir",
     "doi": "10.1109/jsyst.2019.2949083",
     "url": "https://doi.org/10.1109/jsyst.2019.2949083",
-    "citacoes": 468,
+    "citacoes": 469,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -90326,7 +90850,7 @@
      "contexto": [
       "sensor"
      ],
-     "citacoes": 468
+     "citacoes": 469
     }
    },
    {
@@ -90536,7 +91060,7 @@
     "resumo": "Previous article Next article Adaptation in Natural and Artificial Systems (John H. Holland)Jeffrey R. SampsonJeffrey R. Sampsonhttps://doi.org/10.1137/1018105PDFBibTexSections ToolsAdd to favoritesExport CitationTrack CitationsEmail SectionsAbout\"Adaptation in Natural and Artificial Systems (John H. Holland).\" SIAM Review, 18(3), pp. 529–530 Previous article Next article FiguresRelatedReferencesCited byDetails Multi-Modal Haptic Rendering Based on Genetic Algorithm24 November 2022 | Electronics, Vol. 11, No. 23 Cross Ref Intelligent injury prediction for traumatic airway obstruction4 November",
     "doi": "10.1137/1018105",
     "url": "https://doi.org/10.1137/1018105",
-    "citacoes": 427,
+    "citacoes": 428,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -90583,7 +91107,7 @@
       "IoT",
       "sensor"
      ],
-     "citacoes": 427
+     "citacoes": 428
     }
    },
    {
@@ -91435,7 +91959,7 @@
     "resumo": "",
     "doi": "10.1016/j.compag.2008.05.010",
     "url": "https://doi.org/10.1016/j.compag.2008.05.010",
-    "citacoes": 235,
+    "citacoes": 236,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -91471,7 +91995,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 235
+     "citacoes": 236
     }
    },
    {
@@ -91495,7 +92019,7 @@
     "resumo": "",
     "doi": "10.1016/j.swevo.2020.100762",
     "url": "https://doi.org/10.1016/j.swevo.2020.100762",
-    "citacoes": 233,
+    "citacoes": 234,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -91538,7 +92062,7 @@
      "tema": "Monitoramento eletrônico de colmeias",
      "termos": [],
      "contexto": [],
-     "citacoes": 233
+     "citacoes": 234
     }
    },
    {
@@ -92110,7 +92634,7 @@
     "resumo": "The importance of intellectual talent to achievement in all professional domains is well established, but less is known about other individual differences that predict success. The authors tested the importance of 1 noncognitive trait: grit. Defined as perseverance and passion for long-term goals, grit accounted for an average of 4% of the variance in success outcomes, including educational attainment among 2 samples of adults (N=1,545 and N=690), grade point average among Ivy League undergraduates (N=138), retention in 2 classes of United States Military Academy, West Point, cadets (N=1,218 a",
     "doi": "10.1037/0022-3514.92.6.1087",
     "url": "https://doi.org/10.1037/0022-3514.92.6.1087",
-    "citacoes": 10212,
+    "citacoes": 10220,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -92151,7 +92675,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 10212
+     "citacoes": 10220
     }
    },
    {
@@ -92177,7 +92701,7 @@
     "resumo": "The extent of our reliance on animal pollination for world crop production for human food has not previously been evaluated and the previous estimates for countries or continents have seldom used primary data. In this review, we expand the previous estimates using novel primary data from 200 countries and found that fruit, vegetable or seed production from 87 of the leading global food crops is dependent upon animal pollination, while 28 crops do not rely upon animal pollination. However, global production volumes give a contrasting perspective, since 60% of global production comes from crops ",
     "doi": "10.1098/rspb.2006.3721",
     "url": "https://doi.org/10.1098/rspb.2006.3721",
-    "citacoes": 9856,
+    "citacoes": 9864,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -92217,7 +92741,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 9856
+     "citacoes": 9864
     }
    },
    {
@@ -92236,7 +92760,7 @@
     "resumo": "",
     "doi": "10.1007/s10898-007-9149-x",
     "url": "https://doi.org/10.1007/s10898-007-9149-x",
-    "citacoes": 8565,
+    "citacoes": 8567,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -92274,7 +92798,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 8565
+     "citacoes": 8567
     }
    },
    {
@@ -92292,7 +92816,7 @@
     "resumo": "",
     "doi": "10.1016/0006-3207(92)91201-3",
     "url": "https://doi.org/10.1016/0006-3207(92)91201-3",
-    "citacoes": 6548,
+    "citacoes": 6551,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -92332,7 +92856,7 @@
      "tema": "Outros temas de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 6548
+     "citacoes": 6551
     }
    },
    {
@@ -92354,7 +92878,7 @@
     "resumo": "Bees are subject to numerous pressures in the modern world. The abundance and diversity of flowers has declined; bees are chronically exposed to cocktails of agrochemicals, and they are simultaneously exposed to novel parasites accidentally spread by humans. Climate change is likely to exacerbate these problems in the future. Stressors do not act in isolation; for example, pesticide exposure can impair both detoxification mechanisms and immune responses, rendering bees more susceptible to parasites. It seems certain that chronic exposure to multiple interacting stressors is driving honey bee c",
     "doi": "10.1126/science.1255957",
     "url": "https://doi.org/10.1126/science.1255957",
-    "citacoes": 5039,
+    "citacoes": 5042,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -92397,7 +92921,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 5039
+     "citacoes": 5042
     }
    },
    {
@@ -92416,7 +92940,7 @@
     "resumo": "In this article, we introduce brief self-report and informant-report versions of the Grit Scale, which measures trait-level perseverance and passion for long-term goals. The Short Grit Scale (Grit–S) retains the 2-factor structure of the original Grit Scale (Duckworth, Peterson, Matthews, & Kelly, 2007 Duckworth, A. L., Peterson, C., Matthews, M. D. and Kelly, D. R. 2007. Grit: Perseverance and passion for long-term goals. Journal of Personality and Social Psychology., 92: 1087–1101. [Crossref], [PubMed], [Web of Science ®] , [Google Scholar]) with 4 fewer items and improved psychometric prope",
     "doi": "10.1080/00223890802634290",
     "url": "https://doi.org/10.1080/00223890802634290",
-    "citacoes": 4679,
+    "citacoes": 4684,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -92460,7 +92984,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 4679
+     "citacoes": 4684
     }
    },
    {
@@ -92613,7 +93137,7 @@
     "resumo": "",
     "doi": "10.1038/nature10947",
     "url": "https://doi.org/10.1038/nature10947",
-    "citacoes": 3926,
+    "citacoes": 3930,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -92657,7 +93181,7 @@
      "tema": "Outros temas de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 3926
+     "citacoes": 3930
     }
    },
    {
@@ -92785,7 +93309,7 @@
     "resumo": "Honeybees Can't Do It Alone The majority of food crops require pollination to set fruit with the honeybee providing a pollination workhorse, with both feral and managed populations an integral component of crop management (see the Perspective by Tylianakis, published online 28 February). Garibaldi et al. (p. 1608, published online 28 February) now show that wild pollinators are also a vital part of our crop systems. In more than 40 important crops grown worldwide, wild pollinators improved pollination efficiency, increasing fruit set by twice that facilitated by honeybees. Burkle et al. (p. 16",
     "doi": "10.1126/science.1230200",
     "url": "https://doi.org/10.1126/science.1230200",
-    "citacoes": 3533,
+    "citacoes": 3537,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -92826,7 +93350,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 3533
+     "citacoes": 3537
     }
    },
    {
@@ -92844,7 +93368,7 @@
     "resumo": "",
     "doi": "10.1016/s0163-7258(02)00298-x",
     "url": "https://doi.org/10.1016/s0163-7258(02)00298-x",
-    "citacoes": 3444,
+    "citacoes": 3445,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -92887,7 +93411,7 @@
      "tema": "Outros temas de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 3444
+     "citacoes": 3445
     }
    },
    {
@@ -92906,7 +93430,7 @@
     "resumo": "Insect guts present distinctive environments for microbial colonization, and bacteria in the gut potentially provide many beneficial services to their hosts. Insects display a wide range in degree of dependence on gut bacteria for basic functions. Most insect guts contain relatively few microbial species as compared to mammalian guts, but some insects harbor large gut communities of specialized bacteria. Others are colonized only opportunistically and sparsely by bacteria common in other environments. Insect digestive tracts vary extensively in morphology and physicochemical properties, factor",
     "doi": "10.1111/1574-6976.12025",
     "url": "https://doi.org/10.1111/1574-6976.12025",
-    "citacoes": 2965,
+    "citacoes": 2969,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -92951,7 +93475,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 2965
+     "citacoes": 2969
     }
    },
    {
@@ -93033,7 +93557,7 @@
     "resumo": "Ecosystem services are critical to human survival; in selected cases, maintaining these services provides a powerful argument for conserving biodiversity. Yet, the ecological and economic underpinnings of most services are poorly understood, impeding their conservation and management. For centuries, farmers have imported colonies of European honey bees (Apis mellifera) to fields and orchards for pollination services. These colonies are becoming increasingly scarce, however, because of diseases, pesticides, and other impacts. Native bee communities also provide pollination services, but the amo",
     "doi": "10.1073/pnas.262413599",
     "url": "https://doi.org/10.1073/pnas.262413599",
-    "citacoes": 2475,
+    "citacoes": 2477,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -93077,7 +93601,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 2475
+     "citacoes": 2477
     }
    },
    {
@@ -93164,7 +93688,7 @@
     "resumo": "",
     "doi": "10.1007/s00442-007-0752-9",
     "url": "https://doi.org/10.1007/s00442-007-0752-9",
-    "citacoes": 2207,
+    "citacoes": 2208,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -93203,7 +93727,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 2207
+     "citacoes": 2208
     }
    },
    {
@@ -93283,7 +93807,7 @@
     "resumo": "",
     "doi": "10.1016/s0278-6915(97)00145-2",
     "url": "https://doi.org/10.1016/s0278-6915(97)00145-2",
-    "citacoes": 2155,
+    "citacoes": 2157,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -93325,7 +93849,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 2155
+     "citacoes": 2157
     }
    },
    {
@@ -93345,7 +93869,7 @@
     "resumo": "",
     "doi": "10.1016/j.jip.2009.07.016",
     "url": "https://doi.org/10.1016/j.jip.2009.07.016",
-    "citacoes": 2141,
+    "citacoes": 2143,
     "fonte": "OpenAlex",
     "tipo": "review",
     "palavras": [
@@ -93386,7 +93910,7 @@
      "tema": "Outros temas de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 2141
+     "citacoes": 2143
     }
    },
    {
@@ -93503,7 +94027,7 @@
     "resumo": "",
     "doi": "10.1038/nature05260",
     "url": "https://doi.org/10.1038/nature05260",
-    "citacoes": 2111,
+    "citacoes": 2112,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -93554,7 +94078,7 @@
      "tema": "Outros temas de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 2111
+     "citacoes": 2112
     }
    },
    {
@@ -93715,7 +94239,7 @@
     "resumo": "Bumble bees (Bombus) are vitally important pollinators of wild plants and agricultural crops worldwide. Fragmentary observations, however, have suggested population declines in several North American species. Despite rising concern over these observations in the United States, highlighted in a recent National Academy of Sciences report, a national assessment of the geographic scope and possible causal factors of bumble bee decline is lacking. Here, we report results of a 3-y interdisciplinary study of changing distributions, population genetic structure, and levels of pathogen infection in bum",
     "doi": "10.1073/pnas.1014743108",
     "url": "https://doi.org/10.1073/pnas.1014743108",
-    "citacoes": 1985,
+    "citacoes": 1987,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -93757,7 +94281,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1985
+     "citacoes": 1987
     }
    },
    {
@@ -93784,7 +94308,7 @@
     "resumo": "Bad News for Bees Neonicotinoid insecticides were introduced in the early 1990s and have become one of the most widely used crop pesticides in the world. These compounds act on the insect central nervous system, and they have been shown to be persistent in the environment and in plant tissues. Recently, there have been controversial connections made between neonicotinoids and pollinator deaths, but the mechanisms underlying these potential deaths have remained unknown. Whitehorn et al. (p. 351, published online 29 March) exposed developing colonies of bumble bees to low levels of the neonicoti",
     "doi": "10.1126/science.1215039",
     "url": "https://doi.org/10.1126/science.1215039",
-    "citacoes": 1902,
+    "citacoes": 1903,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -93827,7 +94351,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1902
+     "citacoes": 1903
     }
    },
    {
@@ -93846,7 +94370,7 @@
     "resumo": "Dirichlet process (DP) mixture models are the cornerstone of nonparametric Bayesian statistics, and the development of Monte-Carlo Markov chain (MCMC) sampling methods for DP mixtures has enabled the application of nonparametric Bayesian methods to a variety of practical data analysis problems. However, MCMC sampling can be prohibitively slow, and it is important to explore alternatives. One class of alternatives is provided by variational methods, a class of deterministic algorithms that convert inference problems into optimization problems (Opper and Saad 2001; Wainwright and Jordan 2003). T",
     "doi": "10.1214/06-ba104",
     "url": "https://doi.org/10.1214/06-ba104",
-    "citacoes": 1835,
+    "citacoes": 1836,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -93881,7 +94405,7 @@
      "tema": "Outros temas de abelhas",
      "termos": [],
      "contexto": [],
-     "citacoes": 1835
+     "citacoes": 1836
     }
    },
    {
@@ -93978,7 +94502,7 @@
     "resumo": "BACKGROUND: Recent declines in honey bees for crop pollination threaten fruit, nut, vegetable and seed production in the United States. A broad survey of pesticide residues was conducted on samples from migratory and other beekeepers across 23 states, one Canadian province and several agricultural cropping systems during the 2007-08 growing seasons. METHODOLOGY/PRINCIPAL FINDINGS: We have used LC/MS-MS and GC/MS to analyze bees and hive matrices for pesticide residues utilizing a modified QuEChERS method. We have found 121 different pesticides and metabolites within 887 wax, pollen, bee and as",
     "doi": "10.1371/journal.pone.0009754",
     "url": "https://doi.org/10.1371/journal.pone.0009754",
-    "citacoes": 1798,
+    "citacoes": 1799,
     "fonte": "OpenAlex",
     "tipo": "article",
     "palavras": [
@@ -94026,7 +94550,7 @@
       "bee"
      ],
      "contexto": [],
-     "citacoes": 1798
+     "citacoes": 1799
     }
    },
    {
@@ -94140,7 +94664,7 @@
    }
   ]
  },
- "classicos_hash": "[{\"ativo\": false, \"bloqueadas\": [], \"permitidas\": [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Journal of Chemical Ecology\", \"Ecological Entomology\", \"Neotropical Entomology\", \"Sociobiology\", \"Biological Conservation\", \"=Science\", \"=Nature\", \"Proceedings of the Royal Society B\", \"Current Biology\"]}, {\"manter_se_no_titulo\": [\"stingless\", \"Meliponini\", \"meliponine\", \"meliponiculture\"], \"onde\": \"titulo\", \"termos\": []}, {\"ate_ano\": null, \"por_topico\": 30}, [{\"contexto\": [\"thermoregulation\", \"thermal tolerance\", \"thermal limit\", \"heat stress\", \"heat wave\", \"cold tolerance\", \"critical temperature\", \"nest temperature\", \"brood temperature\", \"nest cooling\", \"fanning\", \"diapause\", \"climate change\", \"global warming\", \"urban heat island\"], \"nome\": \"Termorregulação, tolerância térmica e clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"division of labor\", \"division of labour\", \"caste\", \"queen\", \"worker reproduction\", \"eusociality\", \"eusocial\", \"sex determination\", \"age polyethism\", \"task allocation\", \"reproductive conflict\", \"haplodiploidy\", \"social evolution\"], \"nome\": \"Comportamento social, castas e divisão de trabalho\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"communication\", \"pheromone\", \"chemical communication\", \"cuticular hydrocarbons\", \"recruitment\", \"learning\", \"cognition\", \"memory\", \"olfactory\", \"sensory\", \"ethology\", \"collective behavior\", \"collective behaviour\"], \"nome\": \"Comunicação, cognição e comportamento\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"foraging\", \"foraging range\", \"flight distance\", \"flight range\", \"pollen collection\", \"pollen load\", \"pollen analysis\", \"palynology\", \"nectar\", \"floral resources\", \"floral preference\", \"host plant\", \"plant-bee interactions\", \"pollen specialization\", \"oligolectic\"], \"nome\": \"Forrageamento e recursos florais\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"nest architecture\", \"nest entrance\", \"nest defense\", \"nest defence\", \"guard bees\", \"robber\", \"cleptoparasitism\", \"cleptobiosis\", \"nest site\", \"nesting biology\", \"nest structure\", \"brood cell\", \"soldier\"], \"nome\": \"Nidificação, defesa e parasitismo\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"phylogeny\", \"phylogenetic\", \"systematics\", \"taxonomy\", \"biogeography\", \"classification\", \"species delimitation\", \"historical biogeography\", \"divergence\", \"checklist\"], \"nome\": \"Filogenia, sistemática e biogeografia\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"urban\", \"urbanization\", \"urbanisation\", \"city\", \"cities\", \"green space\", \"urban agriculture\", \"urban planning\", \"habitat fragmentation\", \"landscape ecology\"], \"nome\": \"Ecologia urbana de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nest\", \"nest box\", \"bee hotel\", \"artificial nest\", \"nesting structure\", \"solitary bee\", \"ground-nesting\", \"mason bee\"], \"nome\": \"Ninhos-isca e abelhas solitárias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\"]}, {\"contexto\": [\"biodiversity\", \"species richness\", \"bee diversity\", \"bee community\", \"sampling\", \"pan trap\", \"monitoring\", \"conservation\", \"wild bee\", \"native bee\", \"pollinator decline\", \"functional traits\", \"functional diversity\", \"species composition\", \"restoration\"], \"nome\": \"Diversidade, amostragem e conservação\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pollination service\", \"crop pollination\", \"agroecosystem\", \"greenhouse\", \"orchard\", \"buzz pollination\", \"managed pollinator\", \"pesticide\", \"neonicotinoid\", \"agriculture\"], \"nome\": \"Polinização e agroecossistemas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"species distribution model\", \"ecological niche model\", \"niche overlap\", \"range shift\", \"habitat suitability\", \"climate suitability\", \"future climate\", \"MaxEnt\"], \"nome\": \"Modelagem de distribuição e mudanças no clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pot-honey\", \"pot honey\", \"pot-pollen\", \"pot pollen\", \"bee bread\", \"honey\", \"propolis\", \"geopropolis\", \"fermentation\", \"microbiota\", \"microbial\", \"yeast\", \"lactic acid bacteria\", \"artificial diet\", \"colony management\", \"rearing\"], \"nome\": \"Meliponicultura, mel e pólen\", \"termos\": [\"stingless bee\", \"Meliponini\", \"meliponiculture\", \"stingless beekeeping\"]}, {\"contexto\": [\"Internet of Things\", \"IoT\", \"sensor\", \"sensors\", \"precision beekeeping\", \"precision bee farming\", \"hive monitoring\", \"colony monitoring\", \"remote monitoring\", \"bee counting\", \"automated monitoring\", \"activity recording\"], \"nome\": \"Monitoramento eletrônico de colmeias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"max\": 60, \"min\": 1, \"nome\": \"Outros temas de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}], [{\"nome\": \"Abelha\", \"opcoes\": [{\"nome\": \"Sem ferrão (Meliponini)\", \"termos\": [\"stingless bee\", \"Meliponini\", \"Meliponinae\", \"meliponine\", \"meliponiculture\", \"Melipona\", \"Trigona\", \"Tetragonula\", \"Tetragonisca\", \"Scaptotrigona\", \"Plebeia\", \"Frieseomelitta\", \"Nannotrigona\", \"Partamona\", \"Geotrigona\", \"Lestrimelitta\", \"Heterotrigona\", \"Austroplebeia\", \"Leurotrigona\", \"Friesella\", \"Meliponula\", \"Axestotrigona\", \"Cephalotrigona\", \"Oxytrigona\", \"Paratrigona\", \"Schwarziana\", \"Scaptotrigona\", \"Trigonisca\", \"Plebeina\", \"Dactylurina\", \"Lisotrigona\", \"Tetrigona\", \"Geniotrigona\", \"Lepidotrigona\", \"Homotrigona\", \"Hypotrigona\"]}, {\"nome\": \"Mamangavas (Bombini)\", \"termos\": [\"Bombus\", \"bumble bee\", \"bumblebee\", \"Bombini\"]}, {\"nome\": \"Apis (Apini)\", \"termos\": [\"Apini\", \"Apis mellifera\", \"Apis cerana\", \"Apis dorsata\", \"Apis florea\", \"Apis laboriosa\", \"Apis andreniformis\", \"Apis koschevnikovi\", \"honey bee\", \"honeybee\"]}, {\"nome\": \"Solitárias\", \"termos\": [\"solitary bee\", \"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nesting\", \"ground-nesting\", \"mason bee\", \"leafcutter bee\", \"leaf-cutter bee\", \"carpenter bee\", \"mining bee\", \"bee hotel\", \"Osmia\", \"Megachile\", \"Xylocopa\", \"Andrena\", \"Anthophora\", \"Centris\"]}, {\"nome\": \"Abelhas das orquídeas (Euglossini)\", \"termos\": [\"orchid bee\", \"Euglossini\", \"Euglossa\", \"Eulaema\", \"Eufriesea\", \"Exaerete\"]}], \"rotulo_sem\": \"Sem grupo identificado\"}, {\"nome\": \"Tipo de estudo\", \"opcoes\": [{\"nome\": \"Revisão ou síntese\", \"termos\": [\"systematic review\", \"literature review\", \"meta-analysis\", \"metaanalysis\", \"meta-analytic\", \"bibliometric\", \"state of the art\"], \"termos_titulo\": [\"review\", \"overview\", \"synthesis\", \"primer\", \"perspective\"]}, {\"nome\": \"Experimento ou campo\", \"termos\": [\"field experiment\", \"field study\", \"field survey\", \"laboratory experiment\", \"experimental\", \"in situ\", \"field observations\", \"we measured\", \"we tested\"]}, {\"nome\": \"Modelagem ou simulação\", \"termos\": [\"species distribution model\", \"niche model\", \"mathematical model\", \"agent-based\", \"simulation\", \"modelling\", \"modeling\", \"MaxEnt\"]}, {\"nome\": \"Filogenia e taxonomia\", \"termos\": [\"phylogeny\", \"phylogenetic\", \"taxonomy\", \"systematics\", \"new species\", \"species delimitation\", \"molecular phylogeny\", \"biogeography\"]}, {\"nome\": \"Genética e molecular\", \"termos\": [\"genome\", \"genomic\", \"transcriptome\", \"transcriptomic\", \"RNA-seq\", \"microsatellite\", \"DNA barcoding\", \"metabarcoding\", \"proteomic\", \"epigenetic\", \"genetic\"]}, {\"nome\": \"Tecnologia e monitoramento\", \"termos\": [\"sensor\", \"Internet of Things\", \"IoT\", \"machine learning\", \"deep learning\", \"computer vision\", \"monitoring system\", \"RFID\"]}], \"rotulo_sem\": \"Não identificado\"}, {\"nome\": \"Região\", \"opcoes\": [{\"nome\": \"Brasil\", \"termos\": [\"Brazil\", \"Brazilian\", \"Brasil\", \"brasileira\", \"São Paulo\", \"Amazon\", \"Amazonia\", \"Atlantic Forest\", \"Mata Atlântica\", \"Cerrado\", \"Caatinga\", \"Pantanal\"]}, {\"nome\": \"Neotrópico (fora do Brasil)\", \"termos\": [\"Neotropical\", \"Neotropics\", \"Mexico\", \"Colombia\", \"Costa Rica\", \"Argentina\", \"Peru\", \"Ecuador\", \"Venezuela\", \"Central America\", \"South America\", \"Latin America\", \"Panama\", \"Bolivia\", \"Paraguay\", \"Chile\", \"Guatemala\", \"French Guiana\"]}, {\"nome\": \"América do Norte\", \"termos\": [\"North America\", \"United States\", \"Canada\", \"California\", \"Florida\", \"Texas\"]}, {\"nome\": \"Europa\", \"termos\": [\"Europe\", \"European\", \"Germany\", \"France\", \"Spain\", \"Italy\", \"United Kingdom\", \"Britain\", \"Netherlands\", \"Sweden\", \"Poland\", \"Switzerland\", \"Portugal\"]}, {\"nome\": \"Ásia e Oceania\", \"termos\": [\"Asia\", \"Asian\", \"China\", \"Japan\", \"India\", \"Malaysia\", \"Thailand\", \"Indonesia\", \"Australia\", \"New Zealand\", \"Vietnam\", \"Philippines\", \"Taiwan\", \"Korea\", \"Borneo\", \"Sri Lanka\"]}, {\"nome\": \"África\", \"termos\": [\"Africa\", \"African\", \"Kenya\", \"South Africa\", \"Tanzania\", \"Nigeria\", \"Ethiopia\", \"Uganda\", \"Ghana\", \"Cameroon\"]}], \"rotulo_sem\": \"Região não citada\"}], {\"arquivo\": \"scopus.csv\", \"ativo\": true, \"somente_ativas\": true, \"tipos\": [\"Journal\"]}, [1798131510.3715577, 3191406], \"amplo\", [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Sociobiology\", \"Journal of Apicultural Research\", \"Neotropical Entomology\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Biological Conservation\", {\"nome\": \"Science\", \"so_abelhas\": true}, {\"nome\": \"Nature\", \"so_abelhas\": true}, {\"nome\": \"Current Biology\", \"so_abelhas\": true}, {\"nome\": \"Proceedings of the Royal Society B\", \"so_abelhas\": true}]]",
+ "classicos_hash": "[{\"ativo\": false, \"bloqueadas\": [], \"permitidas\": [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Journal of Chemical Ecology\", \"Ecological Entomology\", \"Neotropical Entomology\", \"Sociobiology\", \"Biological Conservation\", \"=Science\", \"=Nature\", \"Proceedings of the Royal Society B\", \"Current Biology\"]}, {\"manter_se_no_titulo\": [\"stingless\", \"Meliponini\", \"meliponine\", \"meliponiculture\"], \"onde\": \"titulo\", \"termos\": []}, {\"ate_ano\": null, \"por_topico\": 30}, [{\"contexto\": [\"thermoregulation\", \"thermal tolerance\", \"thermal limit\", \"heat stress\", \"heat wave\", \"cold tolerance\", \"critical temperature\", \"nest temperature\", \"brood temperature\", \"nest cooling\", \"fanning\", \"diapause\", \"climate change\", \"global warming\", \"urban heat island\"], \"nome\": \"Termorregulação, tolerância térmica e clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"division of labor\", \"division of labour\", \"caste\", \"queen\", \"worker reproduction\", \"eusociality\", \"eusocial\", \"sex determination\", \"age polyethism\", \"task allocation\", \"reproductive conflict\", \"haplodiploidy\", \"social evolution\"], \"nome\": \"Comportamento social, castas e divisão de trabalho\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"communication\", \"pheromone\", \"chemical communication\", \"cuticular hydrocarbons\", \"recruitment\", \"learning\", \"cognition\", \"memory\", \"olfactory\", \"sensory\", \"ethology\", \"collective behavior\", \"collective behaviour\"], \"nome\": \"Comunicação, cognição e comportamento\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"foraging\", \"foraging range\", \"flight distance\", \"flight range\", \"pollen collection\", \"pollen load\", \"pollen analysis\", \"palynology\", \"nectar\", \"floral resources\", \"floral preference\", \"host plant\", \"plant-bee interactions\", \"pollen specialization\", \"oligolectic\"], \"nome\": \"Forrageamento e recursos florais\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"nest architecture\", \"nest entrance\", \"nest defense\", \"nest defence\", \"guard bees\", \"robber\", \"cleptoparasitism\", \"cleptobiosis\", \"nest site\", \"nesting biology\", \"nest structure\", \"brood cell\", \"soldier\"], \"nome\": \"Nidificação, defesa e parasitismo\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"phylogeny\", \"phylogenetic\", \"systematics\", \"taxonomy\", \"biogeography\", \"classification\", \"species delimitation\", \"historical biogeography\", \"divergence\", \"checklist\"], \"nome\": \"Filogenia, sistemática e biogeografia\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"urban\", \"urbanization\", \"urbanisation\", \"city\", \"cities\", \"green space\", \"urban agriculture\", \"urban planning\", \"habitat fragmentation\", \"landscape ecology\"], \"nome\": \"Ecologia urbana de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nest\", \"nest box\", \"bee hotel\", \"artificial nest\", \"nesting structure\", \"solitary bee\", \"ground-nesting\", \"mason bee\"], \"nome\": \"Ninhos-isca e abelhas solitárias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\"]}, {\"contexto\": [\"biodiversity\", \"species richness\", \"bee diversity\", \"bee community\", \"sampling\", \"pan trap\", \"monitoring\", \"conservation\", \"wild bee\", \"native bee\", \"pollinator decline\", \"functional traits\", \"functional diversity\", \"species composition\", \"restoration\"], \"nome\": \"Diversidade, amostragem e conservação\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pollination service\", \"crop pollination\", \"agroecosystem\", \"greenhouse\", \"orchard\", \"buzz pollination\", \"managed pollinator\", \"pesticide\", \"neonicotinoid\", \"agriculture\"], \"nome\": \"Polinização e agroecossistemas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"species distribution model\", \"ecological niche model\", \"niche overlap\", \"range shift\", \"habitat suitability\", \"climate suitability\", \"future climate\", \"MaxEnt\"], \"nome\": \"Modelagem de distribuição e mudanças no clima\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"contexto\": [\"pot-honey\", \"pot honey\", \"pot-pollen\", \"pot pollen\", \"bee bread\", \"honey\", \"propolis\", \"geopropolis\", \"fermentation\", \"microbiota\", \"microbial\", \"yeast\", \"lactic acid bacteria\", \"artificial diet\", \"colony management\", \"rearing\"], \"nome\": \"Meliponicultura, mel e pólen\", \"termos\": [\"stingless bee\", \"Meliponini\", \"meliponiculture\", \"stingless beekeeping\"]}, {\"contexto\": [\"Internet of Things\", \"IoT\", \"sensor\", \"sensors\", \"precision beekeeping\", \"precision bee farming\", \"hive monitoring\", \"colony monitoring\", \"remote monitoring\", \"bee counting\", \"automated monitoring\", \"activity recording\"], \"nome\": \"Monitoramento eletrônico de colmeias\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}, {\"max\": 60, \"min\": 1, \"nome\": \"Outros temas de abelhas\", \"termos\": [\"bee\", \"Anthophila\", \"Apoidea\", \"Meliponini\"]}], [{\"nome\": \"Abelha\", \"opcoes\": [{\"nome\": \"Sem ferrão (Meliponini)\", \"termos\": [\"stingless bee\", \"Meliponini\", \"Meliponinae\", \"meliponine\", \"meliponiculture\", \"Melipona\", \"Trigona\", \"Tetragonula\", \"Tetragonisca\", \"Scaptotrigona\", \"Plebeia\", \"Frieseomelitta\", \"Nannotrigona\", \"Partamona\", \"Geotrigona\", \"Lestrimelitta\", \"Heterotrigona\", \"Austroplebeia\", \"Leurotrigona\", \"Friesella\", \"Meliponula\", \"Axestotrigona\", \"Cephalotrigona\", \"Oxytrigona\", \"Paratrigona\", \"Schwarziana\", \"Scaptotrigona\", \"Trigonisca\", \"Plebeina\", \"Dactylurina\", \"Lisotrigona\", \"Tetrigona\", \"Geniotrigona\", \"Lepidotrigona\", \"Homotrigona\", \"Hypotrigona\"]}, {\"nome\": \"Mamangavas (Bombini)\", \"termos\": [\"Bombus\", \"bumble bee\", \"bumblebee\", \"Bombini\"]}, {\"nome\": \"Apis (Apini)\", \"termos\": [\"Apini\", \"Apis mellifera\", \"Apis cerana\", \"Apis dorsata\", \"Apis florea\", \"Apis laboriosa\", \"Apis andreniformis\", \"Apis koschevnikovi\", \"honey bee\", \"honeybee\"]}, {\"nome\": \"Solitárias\", \"termos\": [\"solitary bee\", \"trap nest\", \"trap-nest\", \"trap-nesting\", \"cavity-nesting\", \"cavity nesting\", \"ground-nesting\", \"mason bee\", \"leafcutter bee\", \"leaf-cutter bee\", \"carpenter bee\", \"mining bee\", \"bee hotel\", \"Osmia\", \"Megachile\", \"Xylocopa\", \"Andrena\", \"Anthophora\", \"Centris\"]}, {\"nome\": \"Abelhas das orquídeas (Euglossini)\", \"termos\": [\"orchid bee\", \"Euglossini\", \"Euglossa\", \"Eulaema\", \"Eufriesea\", \"Exaerete\"]}], \"rotulo_sem\": \"Sem grupo identificado\"}, {\"nome\": \"Tipo de estudo\", \"opcoes\": [{\"nome\": \"Revisão ou síntese\", \"termos\": [\"systematic review\", \"literature review\", \"meta-analysis\", \"metaanalysis\", \"meta-analytic\", \"bibliometric\", \"state of the art\"], \"termos_titulo\": [\"review\", \"overview\", \"synthesis\", \"primer\", \"perspective\"]}, {\"nome\": \"Experimento ou campo\", \"termos\": [\"field experiment\", \"field study\", \"field survey\", \"laboratory experiment\", \"experimental\", \"in situ\", \"field observations\", \"we measured\", \"we tested\"]}, {\"nome\": \"Modelagem ou simulação\", \"termos\": [\"species distribution model\", \"niche model\", \"mathematical model\", \"agent-based\", \"simulation\", \"modelling\", \"modeling\", \"MaxEnt\"]}, {\"nome\": \"Filogenia e taxonomia\", \"termos\": [\"phylogeny\", \"phylogenetic\", \"taxonomy\", \"systematics\", \"new species\", \"species delimitation\", \"molecular phylogeny\", \"biogeography\"]}, {\"nome\": \"Genética e molecular\", \"termos\": [\"genome\", \"genomic\", \"transcriptome\", \"transcriptomic\", \"RNA-seq\", \"microsatellite\", \"DNA barcoding\", \"metabarcoding\", \"proteomic\", \"epigenetic\", \"genetic\"]}, {\"nome\": \"Tecnologia e monitoramento\", \"termos\": [\"sensor\", \"Internet of Things\", \"IoT\", \"machine learning\", \"deep learning\", \"computer vision\", \"monitoring system\", \"RFID\"]}], \"rotulo_sem\": \"Não identificado\"}, {\"nome\": \"Região\", \"opcoes\": [{\"nome\": \"Brasil\", \"termos\": [\"Brazil\", \"Brazilian\", \"Brasil\", \"brasileira\", \"São Paulo\", \"Amazon\", \"Amazonia\", \"Atlantic Forest\", \"Mata Atlântica\", \"Cerrado\", \"Caatinga\", \"Pantanal\"]}, {\"nome\": \"Neotrópico (fora do Brasil)\", \"termos\": [\"Neotropical\", \"Neotropics\", \"Mexico\", \"Colombia\", \"Costa Rica\", \"Argentina\", \"Peru\", \"Ecuador\", \"Venezuela\", \"Central America\", \"South America\", \"Latin America\", \"Panama\", \"Bolivia\", \"Paraguay\", \"Chile\", \"Guatemala\", \"French Guiana\"]}, {\"nome\": \"América do Norte\", \"termos\": [\"North America\", \"United States\", \"Canada\", \"California\", \"Florida\", \"Texas\"]}, {\"nome\": \"Europa\", \"termos\": [\"Europe\", \"European\", \"Germany\", \"France\", \"Spain\", \"Italy\", \"United Kingdom\", \"Britain\", \"Netherlands\", \"Sweden\", \"Poland\", \"Switzerland\", \"Portugal\"]}, {\"nome\": \"Ásia e Oceania\", \"termos\": [\"Asia\", \"Asian\", \"China\", \"Japan\", \"India\", \"Malaysia\", \"Thailand\", \"Indonesia\", \"Australia\", \"New Zealand\", \"Vietnam\", \"Philippines\", \"Taiwan\", \"Korea\", \"Borneo\", \"Sri Lanka\"]}, {\"nome\": \"África\", \"termos\": [\"Africa\", \"African\", \"Kenya\", \"South Africa\", \"Tanzania\", \"Nigeria\", \"Ethiopia\", \"Uganda\", \"Ghana\", \"Cameroon\"]}], \"rotulo_sem\": \"Região não citada\"}], {\"arquivo\": \"scopus.csv\", \"ativo\": true, \"somente_ativas\": true, \"tipos\": [\"Journal\"]}, [1798217930.136798, 3191406], \"amplo\", [\"Apidologie\", \"Insectes Sociaux\", \"Journal of Insect Behavior\", \"Sociobiology\", \"Journal of Apicultural Research\", \"Neotropical Entomology\", \"Behavioral Ecology\", \"Animal Behaviour\", \"Biological Conservation\", {\"nome\": \"Science\", \"so_abelhas\": true}, {\"nome\": \"Nature\", \"so_abelhas\": true}, {\"nome\": \"Current Biology\", \"so_abelhas\": true}, {\"nome\": \"Proceedings of the Royal Society B\", \"so_abelhas\": true}]]",
  "nomes_topicos": [
   "Comportamento social, castas e divisão de trabalho",
   "Comunicação, cognição e comportamento",
